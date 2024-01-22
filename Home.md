@@ -1,7 +1,7 @@
 ***
 **Welcome to the Wiki Journal!**
 ***
-> # Technology
+> ## Technology
 >>  ### [Cybersecurity](https://github.com/Rian010/Journal/wiki/Cybersecurity)
 ***
 
