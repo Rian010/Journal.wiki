@@ -1,8 +1,12 @@
-
-![IMG-20210610-WA0001](https://github.com/Rian010/wiki/assets/89960876/d2852110-bbd5-4a65-a42b-a1fa6fdb19ec)
-![600px-Cyber-security-model](https://github.com/Rian010/wiki/assets/89960876/d6569911-813f-4d35-bd2f-0ddd00c21e95)
-![600px-Screenshot_from_2023-05-19_13-52-34](https://github.com/Rian010/wiki/assets/89960876/7af757f9-aab8-421b-bee8-2d89cd2f4280)
+***
 ![Cybersecurity-domain-map](https://github.com/Rian010/wiki/assets/89960876/a5fc0d00-e356-4fcb-bbb9-d29be15b4761)
+***
+![600px-Screenshot_from_2023-05-19_13-52-34](https://github.com/Rian010/wiki/assets/89960876/7af757f9-aab8-421b-bee8-2d89cd2f4280)
+***
+![600px-Cyber-security-model](https://github.com/Rian010/wiki/assets/89960876/d6569911-813f-4d35-bd2f-0ddd00c21e95)
+***
+![IMG-20210610-WA0001](https://github.com/Rian010/wiki/assets/89960876/d2852110-bbd5-4a65-a42b-a1fa6fdb19ec)
+***
 # Apa Itu Cybersecurity
 Cybersecurity adalah praktik melindungi sistem komputer, jaringan, dan data dari serangan digital. Serangan digital dapat berupa akses tidak sah, pencurian data, atau kerusakan sistem.
 
