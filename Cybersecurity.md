@@ -7,6 +7,8 @@
 ![Cyber-security-model](https://github.com/Rian010/wiki/assets/89960876/fc633cc7-6f24-47d9-b3a4-a9eb30200e2f)
 ***
 ![IMG-20210610-WA0001](https://github.com/Rian010/wiki/assets/89960876/d2852110-bbd5-4a65-a42b-a1fa6fdb19ec)
+**Source**
+https://onnocenter.or.id/wiki/index.php/Cyber_security
 ***
 # Apa Itu Cybersecurity
 Cybersecurity adalah praktik melindungi sistem komputer, jaringan, dan data dari serangan digital. Serangan digital dapat berupa akses tidak sah, pencurian data, atau kerusakan sistem.
