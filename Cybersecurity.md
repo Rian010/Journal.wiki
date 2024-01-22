@@ -25,4 +25,4 @@ Berikut adalah beberapa tips untuk meningkatkan cybersecurity:
 
 Dengan mengikuti tips-tips di atas, Anda dapat membantu melindungi diri dari ancaman digital.
 
-[Cybersecurity](https://onnocenter.or.id/wiki/index.php/Cyber_security)
+![](https://onnocenter.or.id/wiki/images/e/e5/Cybersecurity-domain-map.jpeg)
