@@ -46,3 +46,6 @@ Berikut adalah beberapa tips untuk meningkatkan cybersecurity:
 Dengan mengikuti tips-tips di atas, Anda dapat membantu melindungi diri dari ancaman digital.
 > **_`Source`_**
 _https://bard.google.com/chat_
+***
+> **_`Source`_**
+_https://onnocenter.or.id/wiki/index.php/Framework_Cybersecurity_
