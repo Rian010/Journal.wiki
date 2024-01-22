@@ -24,3 +24,5 @@ Berikut adalah beberapa tips untuk meningkatkan cybersecurity:
 * **Lakukan backup data Anda secara teratur:** Backup data Anda akan membantu Anda memulihkan data Anda jika terjadi serangan.
 
 Dengan mengikuti tips-tips di atas, Anda dapat membantu melindungi diri dari ancaman digital.
+
+[Cybersecurity](https://onnocenter.or.id/wiki/index.php/Cyber_security)
