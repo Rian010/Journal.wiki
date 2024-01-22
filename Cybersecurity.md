@@ -1,9 +1,9 @@
 ***
 ![Cybersecurity-domain-map](https://github.com/Rian010/wiki/assets/89960876/a5fc0d00-e356-4fcb-bbb9-d29be15b4761)
 ***
-![600px-Screenshot_from_2023-05-19_13-52-34](https://github.com/Rian010/wiki/assets/89960876/7af757f9-aab8-421b-bee8-2d89cd2f4280)
+![Screenshot_from_2023-05-19_13-52-34](https://github.com/Rian010/wiki/assets/89960876/cfef5926-6376-4230-8388-6bd91ca44209)
 ***
-![600px-Cyber-security-model](https://github.com/Rian010/wiki/assets/89960876/d6569911-813f-4d35-bd2f-0ddd00c21e95)
+![Cyber-security-model](https://github.com/Rian010/wiki/assets/89960876/fc633cc7-6f24-47d9-b3a4-a9eb30200e2f)
 ***
 ![IMG-20210610-WA0001](https://github.com/Rian010/wiki/assets/89960876/d2852110-bbd5-4a65-a42b-a1fa6fdb19ec)
 ***
