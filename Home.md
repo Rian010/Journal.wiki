@@ -1,1 +1,1 @@
-# Welcome to the Wiki Project!
+Welcome to the Wiki Project!
