@@ -1,5 +1,5 @@
 ***
-**Welcome to the Wiki Project!**
+**Welcome to the Wiki Journal!**
 ***
 > **Technology**
 * [Cybersecurity](https://github.com/Rian010/wiki/wiki/Cybersecurity)
