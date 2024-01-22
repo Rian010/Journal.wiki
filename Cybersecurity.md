@@ -1,20 +1,22 @@
-# Apa Itu Cybersecurity
+> # Apa Itu Cybersecurity
 Cybersecurity adalah praktik melindungi sistem komputer, jaringan, dan data dari serangan digital. Serangan digital dapat berupa akses tidak sah, pencurian data, atau kerusakan sistem.
 
-## Cybersecurity penting untuk melindungi individu, bisnis, dan organisasi dari berbagai ancaman digital. Ancaman digital dapat berdampak negatif pada kehidupan sehari-hari, termasuk:
+
+***
+Cybersecurity penting untuk melindungi individu, bisnis, dan organisasi dari berbagai ancaman digital. Ancaman digital dapat berdampak negatif pada kehidupan sehari-hari, termasuk:
 
 * **Kehilangan privasi:** Data pribadi dapat dicuri dan digunakan untuk penipuan atau aktivitas kriminal lainnya.
 * **Kehilangan uang:** Uang dapat dicuri dari rekening bank atau kartu kredit.
 * **Kehilangan produktivitas:** Sistem komputer yang rusak dapat mengganggu bisnis atau organisasi.
 
-## Cybersecurity mencakup berbagai praktik dan teknologi, termasuk:
+Cybersecurity mencakup berbagai praktik dan teknologi, termasuk:
 
 * **Keamanan perangkat keras:** Keamanan perangkat keras melindungi perangkat fisik dari serangan, seperti serangan fisik atau serangan elektromagnetik.
 * **Keamanan perangkat lunak:** Keamanan perangkat lunak melindungi perangkat lunak dari serangan, seperti serangan malware atau serangan jaringan.
 * **Keamanan jaringan:** Keamanan jaringan melindungi jaringan dari serangan, seperti serangan denial-of-service (DoS) atau serangan man-in-the-middle (MITM).
 * **Keamanan data:** Keamanan data melindungi data dari serangan, seperti serangan penyadapan atau serangan pencurian data.
 
-## Cybersecurity adalah bidang yang terus berkembang, seiring dengan munculnya ancaman digital baru. Oleh karena itu, penting untuk tetap mengikuti perkembangan terbaru dalam cybersecurity untuk melindungi diri dari ancaman digital.
+Cybersecurity adalah bidang yang terus berkembang, seiring dengan munculnya ancaman digital baru. Oleh karena itu, penting untuk tetap mengikuti perkembangan terbaru dalam cybersecurity untuk melindungi diri dari ancaman digital.
 
 Berikut adalah beberapa tips untuk meningkatkan cybersecurity:
 
