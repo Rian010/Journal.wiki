@@ -88,12 +88,24 @@ LinkedIn Learning Instructor Malcolm Shore
 
 botnet
 
+A network of compromised computers controllec as a group
+***
 Cyber Kill Chain
 
+A concept that views an attack in seven stages: reconnaissance, weaponization, delivery, exploitation, installation, command and control, and action
+***
 denial-of-service
 
+An attack in which a remote attacker compromises IT systems by exploiting vulnerabilities
+***
 phishing
 
+An attack that exploits a user through an email containing a malicious attachment or link to click on
+***
 rootkit
 
+Malware that is in the core, or kernel, of the operating system
+***
 spear phishing
+
+An attack that exploits a specific user through a custom-crafted email containing a malicious attachment or link to click on
