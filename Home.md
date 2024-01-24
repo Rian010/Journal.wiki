@@ -5,7 +5,6 @@
 > > * ## [Cybersecurity](https://github.com/Rian010/Journal/wiki/Cybersecurity)
 > > * * ### [Cybersecurity Foundations](https://github.com/Rian010/Journal/wiki/Cybersecurity-Foundations)
 > > * * ### [Cybersecurity Fundamentals](https://github.com/Rian010/Journal/wiki/Cybersecurity-Fundamentals)
-> > * * ### [IT Security Foundations: Core Concepts](https://github.com/Rian010/Journal/wiki/IT-Security-Foundations:-Core-Concepts)
 > * ##
 ***
 # **ITTS (Open Course)**
