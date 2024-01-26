@@ -70,8 +70,32 @@ Computer Science Principles: The Internet
 
 Cybersecurity Foundations: Security Architecture
 
+1. Developing Your Identity Management Program
+
+
+2. Developing Your Vulnerability Management Program
+
+
+3. Developing Your Threat Management Program
+
+
+4. Developing Your Trust Management Program
+
+5. Developing Security Architecture Patterns
+***
 Security Frameworks Fundamentals
 
+1. Frameworks, Regulation, and Risk
+
+
+2. Security Framework Deep Dive
+
+
+3. Framework Comparison
+
+
+4. The Core Security Set
+***
 IT Security Foundations: Operating System Security
 
 IT Security Foundations: Network Security
