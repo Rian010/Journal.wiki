@@ -4,3 +4,5 @@ https://github.com/CSEA-IITB/IITBreachers-wiki
 ***
 https://github.com/screetsec/Cybersecurity-Indonesia
 ***
+https://github.com/farhanashrafdev/90DaysOfCyberSecurity
+***
