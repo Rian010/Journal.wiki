@@ -1,0 +1,15 @@
+ **Blokchain** adalah sistem rekaman data distribusi yang aman dan transparan. Ini merupakan teknologi dasar dari Bitcoin dan beberapa jenis cryptocurrency lainnya. Blokchain terdiri dari rantai blok-blok data yang saling terhubung dan menyimpan informasi tentang transaksi yang telah dilakukan.
+
+Berikut beberapa ciri utama dari teknologi blokchain:
+
+1. Distribusi: Data pada blokchain disimpan pada server yang terdistribusi luas, yang mana setiap node (komputer) memiliki salinan data tersebut. Tidak ada satu entitas atau organisasi yang memiliki control total terhadap data. Sebaliknya, setiap orang dapat mendownload dan menjalankannya di komputer pribadinya.
+2. Transparansi: Semua transaksi yang terdapat pada blokchain dapat divalidasi oleh siapa saja tanpa harus meminta persetujuan dari apapun. Dalam hal ini, identitas para peserta transaction ditrace menggunakan alamat virtual, bukan nama atau identitas nyata.
+3. Keamanan: Blokchain mengandalkan enkripsi data agar hanya dapat diubah oleh pemilik data tersebut. Setiap blok pada chain memiliki tanda tangani unik, yang akan rusak jika terdapat pergeseran data. Untuk mengurangi risiko serangan, blokchain menggunakan consensus algorithm seperti Proof of Work (PoW) atau Proof of Stake (PoS).
+4. Permanen: Setelah data dimasukkan ke blokchain, data tersebut tidak dapat diubah atau dihapus. Dengan demikian, catatan transaksi yang permanen akan menghindari manipulasi data dan fraud.
+5. Otomatis: Sistem blokchain dapat bekerja otomatis dan independen tanpa adanya intervensi manusia. Misalnya, ketika terjadi transaksi, sistem akan secara automatis memverifikasi validitas transaksi tersebut dan menambahkannya ke blokbaru.
+6. Desentralisasi: Terdapat banyak node yang tersebar luas, yang mana tiap node mempunyai copy dari data yang sama. Dengan desentralisasi ini, blokchain menjadi lebih aman dan tidak tergantung pada satu node atau institusi.
+7. Skala global: Blokchain dapat digunakan oleh orang-orang di seluruh dunia. Tiap negara dapat mengimplementasikannya sesuai dengan standar internasional.
+8. Open source: Kode sumber dari blokchain dibagikan secara terbuka dan dapat diperbaiki oleh developer community secara berkolaborasi. Hal ini akan meningkatkan daya tahan dan keandalan dari sistem blokchain.
+9. Smart contract: Beberapa jenis blokchain mendukung smart contract, yang merupakan program komputer yang dieksekusi secara otomatis ketika syarat-syarat yang ditentukan tercapai. Smart contract dapat digunakan untuk menciptakan aplikasi dekontrol atau trustless application.
+
+Demikianlah penjelasan singkat mengenai teknologi blokchain. Blokchain memiliki potensi besar dalam mengembangkan solusi kebutuhan fintech, supply chain management, identity verification, dan lain-lain. Namun, blokchain masih dalam tahap awal pengembangannya, dan masih banyak tantangan teknis dan nonteknis yang harus diselesaikan.
