@@ -1,4 +1,4 @@
-Dalam konteks Python, "request" dapat merujuk pada dua hal:
+Dalam konteks Python, "requests" dapat merujuk pada dua hal:
 
 **1. Permintaan HTTP:**
 
