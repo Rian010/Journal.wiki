@@ -1,0 +1,10 @@
+Komputasi kuantum adalah bidang multidisiplin yang memanfaatkan prinsip-prinsip mekanika kuantum untuk melakukan perhitungan. Berbeda dengan komputer klasik yang menggunakan bit sebagai unit informasi, komputer kuantum menggunakan qubit, yang dapat berada dalam keadaan superposisi dan entangled, memungkinkan mereka untuk melakukan perhitungan secara eksponensial lebih cepat daripada komputer klasik. Salah satu aplikasi penting dari komputasi kuantum adalah dalam mengeksploitasi sistem kriptografi yang saat ini digunakan, seperti faktorisasi bilangan bulat dalam algoritma Shor, yang dapat mengancam keamanan sistem kriptografi saat ini. Meskipun masih dalam tahap pengembangan, komputasi kuantum memiliki potensi untuk memberikan manfaat besar di berbagai bidang, seperti simulasi molekuler, optimisasi, dan kecerdasan buatan. Beberapa perusahaan dan lembaga penelitian, seperti IBM, Google, dan Microsoft, telah berkomitmen untuk mengembangkan teknologi komputasi kuantum yang lebih kuat dan stabil. Namun, masih ada tantangan yang harus diatasi, seperti stabilitas qubit, koreksi kesalahan, dan peningkatan jumlah qubit. Meskipun demikian, potensi manfaat dari komputasi kuantum menjadikannya sebagai bidang minat yang signifikan dan terus mendapat penelitian berkelanjutan.
+
+Citations:
+[1] Quantum computing - Wikipedia https://en.wikipedia.org/wiki/Quantum_computing
+[2] Quantum Computing: Pengertian, Sejarah, dan Manfaat https://www.dicoding.com/blog/quantum-computing-pengertian-sejarah-dan-manfaat/
+[3] Mengenal Quantum Computing, Teknologi Canggih Masa Depan https://dcs.binus.ac.id/2022/06/10/mengenal-quantum-computing-teknologi-canggih-masa-depan/
+[4] Mengenali Quantum Computing, Teknologi Computer Science Terkini https://binus.ac.id/2022/05/mengenali-quantum-computing-teknologi-computer-science-terkini/
+[5] Apa itu Komputasi Kuantum? Penjelasan tentang Komputasi Kuantum - AWS https://aws.amazon.com/id/what-is/quantum-computing/
+
+By Perplexity at https://www.perplexity.ai/search/360c2084-35d3-4f61-bda3-2269210e5e49?s=m
