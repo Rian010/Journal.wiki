@@ -1,0 +1,12 @@
+Solar Superstorms: Planning for an Internet Apocalypse adalah sebuah studi yang membahas tentang ancaman badai matahari terhadap infrastruktur internet. Badai matahari dapat menyebabkan gangguan internet dalam skala besar yang meliputi seluruh dunia dan berlangsung selama beberapa bulan. Badai matahari terjadi ketika terjadi pelepasan massa magnetik yang besar dari matahari, yang dikenal sebagai coronal mass ejection (CME). Jika CME dengan skala Carrington mengenai bumi, maka dapat menyebabkan kerusakan yang signifikan pada infrastruktur internet, termasuk kabel internet, satelit, dan jaringan listrik. Dampak badai matahari pada berbagai wilayah sangat bervariasi, dan Amerika Serikat sangat rentan terhadap pemutusan koneksi dibandingkan dengan negara-negara Asia. Untuk mengurangi dampak badai matahari, para peneliti sedang mempelajari matahari dan memodelkan flare untuk memberikan peringatan dini kepada operator satelit, manajer jaringan listrik, dan perusahaan telekomunikasi untuk menonaktifkan sistem mereka sementara atau memindahkan satelit ke lokasi yang lebih aman. [1][2]
+
+Citations:
+[1] Solar Superstorms: Planning for an Internet Apocalypse https://ics.uci.edu/~sabdujyo/papers/sigcomm21-cme.pdf
+[2] Solar superstorm could 'wipe out the internet' for weeks or months, scientist says https://www.foxweather.com/earth-space/solar-storm-wipe-out-internet
+[3] Yes, solar storms are increasing, but don't lose sleep over an 'internet apocalypse.' https://www.space.com/sun-solar-storm-internet-apocalypse-debunking
+[4] Solar superstorms | Proceedings of the 2021 ACM SIGCOMM 2021 Conference https://dl.acm.org/doi/10.1145/3452296.3472916
+[5] nasa: Speculations of solar storms causing "internet apocalypse" spark ... https://economictimes.com/news/new-updates/speculations-of-solar-storms-causing-internet-apocalypse-spark-confusion-nasa-offers-clarification/articleshow/101728250.cms
+[6] Should you be worried about solar storms? Debunking the viral myth of an ‘internet apocalypse’ https://www.hindustantimes.com/environment/should-you-be-worried-about-solar-storms-debunking-the-viral-myth-of-an-internet-apocalypse-101688973136968.html
+[7] Is the ‘internet apocalypse’ nigh? Breaking down the solar-storm science. https://www.washingtonpost.com/technology/2023/06/28/solar-storm-internet-apocalypse/
+
+By Perplexity at https://www.perplexity.ai/search/9ab3ea55-c2da-43aa-b2eb-ecdb4f9790b8?s=m
