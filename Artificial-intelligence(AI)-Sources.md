@@ -10,3 +10,4 @@ https://platform.openai.com/api-keys
 ***
 https://www.producthunt.com/
 ***
+https://openchat.team/
