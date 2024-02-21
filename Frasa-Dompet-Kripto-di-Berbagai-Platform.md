@@ -33,11 +33,6 @@ Frasa dompet kripto, yang juga dikenal sebagai frasa benih atau frasa pemulihan,
 
 Frasa dompet kripto Anda adalah alat yang kuat yang memungkinkan Anda mengakses dana Anda di berbagai platform. Penting untuk memahami cara kerja frasa ini dan menyimpannya dengan aman.
 
-**Sumber Daya:**
-
-* Metamask Help Center: [http://repository.unika.ac.id/13294/5/12.60.0248%20Christina%20Thiveny%20Putrianti%20BAB%20IV.pdf](http://repository.unika.ac.id/13294/5/12.60.0248%20Christina%20Thiveny%20Putrianti%20BAB%20IV.pdf)
-* Trust Wallet Support: [http://repository.unika.ac.id/13294/5/12.60.0248%20Christina%20Thiveny%20Putrianti%20BAB%20IV.pdf](http://repository.unika.ac.id/13294/5/12.60.0248%20Christina%20Thiveny%20Putrianti%20BAB%20IV.pdf)
-
 **Peringatan:**
 
 * Berhati-hatilah terhadap penipuan yang menjanjikan untuk membantu Anda membuat atau memulihkan dompet kripto Anda.
