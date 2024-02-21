@@ -8,3 +8,5 @@ https://aistudio.google.com/app/apikey
 ***
 https://platform.openai.com/api-keys
 ***
+https://www.producthunt.com/
+***
