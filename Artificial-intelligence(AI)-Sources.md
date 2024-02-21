@@ -4,3 +4,7 @@ https://huggingface.co/
 ***
 https://chathub.gg/
 ***
+https://aistudio.google.com/app/apikey
+***
+https://platform.openai.com/api-keys
+***
