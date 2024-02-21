@@ -9,6 +9,9 @@
 > * ##
 > > * ## [Artificial intelligence(AI)](https://github.com/Rian010/Journal/wiki/Artificial-intelligence(AI))
 > > * * ### [Artificial intelligence(AI) Sources](https://github.com/Rian010/Journal/wiki/Artificial-intelligence(AI)-Sources)
+> * ##
+> > * ## [Blockchain](https://github.com/Rian010/Journal/wiki/Blockchain)
+> > * * ### [Blockchain Sources](https://github.com/Rian010/Journal/wiki/Blockchain-Sources)
 ***
 # **ITTS (Open Course)**
 > * ## [Teknik Menulis Buku/Jurnal](https://github.com/Rian010/Journal/wiki/ITTS-Teknik-Menulis-Buku%E2%80%90Jurnal)
