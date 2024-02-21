@@ -1,12 +1,14 @@
 ***
-# **Welcome to the Wiki Journal!**
+# **Welcome to the Wiki Journal! Documentation**
 ***
-# **Technology**
+# **[Technology](https://github.com/Rian010/Journal/wiki/Teknologi)**
 > > * ## [Cybersecurity](https://github.com/Rian010/Journal/wiki/Cybersecurity)
-> > * * ### [Cybersecurity Source](https://github.com/Rian010/Journal/wiki/Cybersecurity-Source)
+> > * * ### [Cybersecurity Sources](https://github.com/Rian010/Journal/wiki/Cybersecurity-Sources)
 > > * * ### [Cybersecurity Foundations](https://github.com/Rian010/Journal/wiki/Cybersecurity-Foundations)
 > > * * ### [Cybersecurity Fundamentals](https://github.com/Rian010/Journal/wiki/Cybersecurity-Fundamentals)
 > * ##
+> > * ## [Artificial intelligence(AI)](https://github.com/Rian010/Journal/wiki/Artificial-intelligence(AI))
+> > * * ### [Artificial intelligence(AI) Sources](https://github.com/Rian010/Journal/wiki/Artificial-intelligence(AI)-Sources)
 ***
 # **ITTS (Open Course)**
 > * ## [Teknik Menulis Buku/Jurnal](https://github.com/Rian010/Journal/wiki/ITTS-Teknik-Menulis-Buku%E2%80%90Jurnal)
