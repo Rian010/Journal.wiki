@@ -6,3 +6,4 @@ https://platform.openai.com/api-keys
 https://www.producthunt.com/
 https://openchat.team/
 https://www.phind.com/search?home=true
+https://youtube.com/@intheworldofai?si=7qIFiDp4-DlB8__e
