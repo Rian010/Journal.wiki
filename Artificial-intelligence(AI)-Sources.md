@@ -42,6 +42,8 @@ https://start.me/p/1kAP0b/osint-resources
 
 https://start.me/p/wMrA5z/cyber-threat-intelligence?locale=id
 
+https://github.com/reorproject/reor?tab=readme-ov-file
+
 https://github.com/ggerganov/llama.cpp
 
 https://huggingface.co/models?sort=downloads&search=gguf
