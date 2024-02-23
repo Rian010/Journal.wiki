@@ -52,3 +52,5 @@ https://huggingface.co/models?sort=downloads&search=gguf
 https://huggingface.co/dreamgen/opus-v1-34b-gguf/tree/main
 
 https://erichartford.com/uncensored-models
+
+https://lmstudio.ai/
