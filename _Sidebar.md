@@ -1,11 +1,10 @@
-## [Wiki Home](https://github.com/Rian010/Journal/wiki)
+# [Wiki Home](https://github.com/Rian010/Journal/wiki)
 
 ## [[Cybersecurity]]
-* [Cybersecurity Sources](https://github.com/Rian010/Journal/wiki/Cybersecurity-Sources)
+* [[Cybersecurity Sources]]
   * [[O]]
 * [[O]]
-* [[O]]
 
-## Advanced Topics
-* [[O]]
+## [[Artificial intelligence(AI)]]
+* [[Artificial intelligence(AI) Sources]]
 
