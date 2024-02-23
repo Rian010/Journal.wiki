@@ -41,3 +41,7 @@ https://start.me/pages/us?locale=en
 https://start.me/p/1kAP0b/osint-resources
 
 https://start.me/p/wMrA5z/cyber-threat-intelligence?locale=id
+
+https://github.com/ggerganov/llama.cpp
+
+https://huggingface.co/models?sort=downloads&search=gguf
