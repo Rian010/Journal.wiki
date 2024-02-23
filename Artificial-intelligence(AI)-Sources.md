@@ -16,6 +16,7 @@ https://www.phind.com/search?home=true
 
 https://youtube.com/@intheworldofai?si=7qIFiDp4-DlB8__e
 
+https://huggingface.co/docs/hub/models-downloading
 https://start.me/p/xb4Npa/ai
 
 https://start.me/p/GEgppm/ai-tools-and-resources
