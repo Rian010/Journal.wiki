@@ -15,3 +15,17 @@ https://start.me/p/8yN1wM/cyber-investigations-research?locale=id
 https://start.me/p/MED9PA/cybersecurity
 
 https://start.me/p/ADwq1n/getting-started-in-information-security?locale=id
+
+https://start.me/p/OmOrJb/threat-hunting?locale=id
+
+https://start.me/p/vj10jM/t2024
+
+https://start.me/p/WE09yZ/security-network?locale=id
+
+https://start.me/p/6rDRpa/cybersecurity-resources
+
+https://start.me/p/KMqznE/it-cyber-security
+
+https://start.me/p/b5epnR/free-or-near-cybersecurity-training
+
+https://start.me/p/PwAJqj/cyber-for-watch
