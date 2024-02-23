@@ -45,3 +45,5 @@ https://start.me/p/wMrA5z/cyber-threat-intelligence?locale=id
 https://github.com/ggerganov/llama.cpp
 
 https://huggingface.co/models?sort=downloads&search=gguf
+
+https://huggingface.co/dreamgen/opus-v1-34b-gguf/tree/main
