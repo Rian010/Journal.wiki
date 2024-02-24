@@ -2,8 +2,6 @@
 
 ## [[Cybersecurity]]
 * [[Cybersecurity Sources]]
-  * [[O]]
-* [[O]]
 
 ## [[Artificial intelligence(AI)]]
 * [[Artificial intelligence(AI) Sources]]
