@@ -1,3 +1,5 @@
+https://devhunt.org/
+***
 DevHunt.org, yang terkadang disingkat menjadi DevHunt, adalah platform peluncuran open-source khusus untuk developer tools, dibuat oleh developer untuk developer. Ini pada dasarnya bisa dianggap sebagai "Product Hunt" untuk developer. Berikut beberapa hal penting tentang DevHunt:
 
 **Fokus:** DevHunt berfokus pada showcasing dan meluncurkan developer tools, seperti libraries, frameworks, extensions, dan lainnya. Ini berbeda dari platform umum seperti Product Hunt yang mencakup berbagai jenis produk digital.
