@@ -38,3 +38,54 @@ Penting untuk dicatat bahwa tidak ada pemindai yang sempurna dan selalu disarank
 * Remix: [https://github.com/ethereum/remix](https://github.com/ethereum/remix)
 * ChainSecurity: [https://chainsecurity.com/](https://chainsecurity.com/)
 * CertiK: [https://www.certik.org/](https://www.certik.org/)
+
+
+
+
+
+
+## Daftar Scanner Open Source Kerentanan Blockchain
+
+Berikut adalah daftar scanner open source untuk menemukan kerentanan di berbagai lapisan blockchain:
+
+**Lapisan Konsensus:**
+
+* **Bitcoin Core:** Memverifikasi transaksi dan blok baru di jaringan Bitcoin.
+* **Erigon:** Klien Ethereum yang ringan dan efisien.
+* **Parity:** Klien Ethereum yang lengkap dengan banyak fitur.
+
+**Lapisan Smart Contract:**
+
+* **MythX:** Alat analisis statis untuk menemukan kerentanan dalam smart contract.
+* **Slither:** Alat analisis statis untuk menemukan kerentanan dalam smart contract.
+* **Oyster:** Alat analisis statis untuk menemukan kerentanan dalam smart contract.
+
+**Lapisan Aplikasi:**
+
+* **Web3.js:** Perpustakaan JavaScript untuk berinteraksi dengan jaringan Ethereum.
+* **Truffle:** Kerangka kerja untuk pengembangan dan pengujian smart contract.
+* **Embark:** Kerangka kerja untuk pengembangan dan pengujian aplikasi blockchain.
+
+**Daftar Lengkap Scanner Open Source:**
+
+* **[https://www.ibm.com/topics/blockchain-security](https://www.ibm.com/topics/blockchain-security)**: Daftar komprehensif alat dan sumber daya keamanan blockchain, termasuk scanner.
+* **[https://github.com/bkrem/awesome-solidity](https://github.com/bkrem/awesome-solidity)**: Daftar pustaka, alat, dan sumber daya Solidity, termasuk scanner.
+* **[https://ethereum.org/developers/docs/smart-contracts/security](https://ethereum.org/developers/docs/smart-contracts/security)**: Daftar sumber daya keamanan smart contract, termasuk scanner.
+
+**Contoh Scanner dan Manfaatnya:**
+
+* **MythX:** MythX dapat digunakan untuk menemukan berbagai kerentanan dalam smart contract, seperti overflow buffer, reentrancy attack, dan integer underflow. Hal ini dapat membantu developer untuk memperbaiki kerentanan sebelum mereka dieksploitasi oleh penyerang.
+* **Slither:** Slither dapat digunakan untuk menemukan berbagai kerentanan dalam smart contract, seperti kode yang tidak terpakai, variabel yang tidak diinisialisasi, dan fungsi yang tidak aman. Hal ini dapat membantu developer untuk meningkatkan kualitas kode mereka dan membuatnya lebih aman.
+* **Web3.js:** Web3.js dapat digunakan untuk berinteraksi dengan jaringan Ethereum dan memungkinkan developer untuk membangun aplikasi yang aman dan terdesentralisasi.
+
+**Catatan:**
+
+* Daftar ini tidak lengkap dan scanner baru terus dikembangkan.
+* Penting untuk menggunakan berbagai scanner untuk menemukan berbagai jenis kerentanan.
+* Penting untuk meninjau hasil scan dengan cermat dan menindaklanjuti temuan yang relevan.
+
+## Referensi
+
+* [https://www.ibm.com/topics/blockchain-security](https://www.ibm.com/topics/blockchain-security)
+* [https://github.com/bkrem/awesome-solidity](https://github.com/bkrem/awesome-solidity)
+* [https://ethereum.org/developers/docs/smart-contracts/security](https://ethereum.org/developers/docs/smart-contracts/security)
