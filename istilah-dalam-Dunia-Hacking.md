@@ -106,7 +106,7 @@
 
 **X**
 
-* **XSS (Cross-site scripting):** Serangan yang menyuntik script
+* **XSS (Cross-site scripting):** Serangan yang menyuntikkan kode JavaScript berbahaya ke dalam website.
 
 **Y**
 
