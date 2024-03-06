@@ -37,3 +37,4 @@
 * [https://www.namecheap.com/support/payment/bitcoin/](https://www.namecheap.com/support/payment/bitcoin/)
 * [https://filecoin.io/blog/posts/introducing-nft.storage-free-decentralized-storage-for-nfts/](https://filecoin.io/blog/posts/introducing-nft.storage-free-decentralized-storage-for-nfts/)
 * [https://www.arweave.org/](https://www.arweave.org/)
+* https://forum.conflux.fun/t/ipfs-quick-start-tutorial/16841
