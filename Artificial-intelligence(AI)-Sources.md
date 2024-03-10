@@ -1,5 +1,7 @@
 https://openai.com/
 
+https://ollama.com/
+
 https://huggingface.co/
 
 https://chathub.gg/
