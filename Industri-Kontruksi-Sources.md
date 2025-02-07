@@ -1,4 +1,11 @@
 https://lpjk.pu.go.id/
 
-Professional Certificate
-https://www.linkedin.com/learning/certificates/02a5fc9e507020672b9fd06eb3953f56bdc1e967019fd26cc91be906e6379c61
+https://github.com/Rian010/Journal/wiki/LPPK-dalam-Konteks-Konstruksi
+
+https://github.com/Rian010/Journal/wiki/dokumentasi-dan-pembelajaran-di-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/perencanaan-dan-desain-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/Manajemen-Proyek-dalam-Industri-Konstruksi
+
+https://github.com/Rian010/Journal/wiki/Konstruksi-dan-Pelaksanaan-dalam-Industri-Konstruksi
