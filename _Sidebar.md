@@ -1,6 +1,6 @@
 # [Wiki Home](https://github.com/Rian010/Journal/wiki)
 
-## [[Industri Konteuksi]]
+## [[Industri Kontruksi]]
 * [[Industri Kontruksi Sources]]
 
 ## [[Cybersecurity]]
