@@ -51,3 +51,21 @@ https://github.com/Rian010/Journal/wiki/struktur-organisasi-pemerintahan-Indones
 https://github.com/Rian010/Journal/wiki/struktur-organisasi-pemerintahan-Indonesia-di-Kalimantan-Selatan-yang-berfokus-pada-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/daftar-sumber-web-pemerintahan-Indonesia,-khususnya-di-Kalimantan-Selatan
+
+https://github.com/Rian010/Journal/wiki/daftar-sumber-web-dan-platform-dashboard
+
+https://github.com/Rian010/Journal/wiki/daftar-subkategori-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/daftar-spesialis-atau-profesi
+
+https://github.com/Rian010/Journal/wiki/sertifikasi-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/industri-konstruksi-di-Indonesia
+
+https://github.com/Rian010/Journal/wiki/jenjang-karir-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/membangun-dan-menerapkan-jenjang-karir-di-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/struktur-organisasi-pemerintahan
+
+https://github.com/Rian010/Journal/wiki/membuat-database-tokoh%E2%80%90tokoh-kunci-dalam-industri-konstruksi
