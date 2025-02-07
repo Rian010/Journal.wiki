@@ -15,3 +15,5 @@ https://github.com/Rian010/Journal/wiki/regulasi-dan-standar-dalam-industri-kons
 https://github.com/Rian010/Journal/wiki/teknologi-dan-inovasi-dalam-industri-konstruksi
 
 [pemeliharaan dan perawatan dalam industri konstruksi](https://github.com/Rian010/Journal/wiki/pemeliharaan-dan-perawatan-dalam-industri-konstruksi)
+
+https://github.com/Rian010/Journal/wiki/pendidikan-dan-sertifikasi-dalam-industri-konstruksi
