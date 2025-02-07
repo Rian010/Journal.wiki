@@ -31,3 +31,9 @@ https://github.com/Rian010/Journal/wiki/keterampilan-komunikasi-dan-kepemimpinan
 https://github.com/Rian010/Journal/wiki/Portofolio-dan-dokumentasi-dalam-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/Pembelajaran-Berkelanjutan-dalam-Industri-Konstruksi
+
+https://github.com/Rian010/Journal/wiki/berbicara-dan-komunikasi-dalam-industri-kontruksi
+
+https://github.com/Rian010/Journal/wiki/perbedaan-arsitek,-insinyur,-kontraktor,-sub-kontraktor
+
+https://github.com/Rian010/Journal/wiki/perbedaan-arsitek,-insinyur,-kontraktor,-sub-kontraktor
