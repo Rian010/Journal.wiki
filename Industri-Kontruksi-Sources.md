@@ -43,3 +43,11 @@ https://github.com/Rian010/Journal/wiki/struktur-organisasi-dalam-industri-konst
 https://github.com/Rian010/Journal/wiki/teknis-dalam-industri-kontruksi
 
 https://github.com/Rian010/Journal/wiki/sumber-referensi,-standar,-dan-pihak-terkait-yang-umum-digunakan-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/Struktur-organisasi-pemerintahan-Indonesia-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/struktur-organisasi-pemerintahan-Indonesia-di-Kalimantan-Selatan-dalam-industri-kontruksi
+
+https://github.com/Rian010/Journal/wiki/struktur-organisasi-pemerintahan-Indonesia-di-Kalimantan-Selatan-yang-berfokus-pada-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/daftar-sumber-web-pemerintahan-Indonesia,-khususnya-di-Kalimantan-Selatan
