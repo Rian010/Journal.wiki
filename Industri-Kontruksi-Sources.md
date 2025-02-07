@@ -37,3 +37,9 @@ https://github.com/Rian010/Journal/wiki/berbicara-dan-komunikasi-dalam-industri-
 https://github.com/Rian010/Journal/wiki/perbedaan-arsitek,-insinyur,-kontraktor,-sub-kontraktor
 
 https://github.com/Rian010/Journal/wiki/perbedaan-arsitek,-insinyur,-kontraktor,-sub-kontraktor
+
+https://github.com/Rian010/Journal/wiki/struktur-organisasi-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/teknis-dalam-industri-kontruksi
+
+https://github.com/Rian010/Journal/wiki/sumber-referensi,-standar,-dan-pihak-terkait-yang-umum-digunakan-dalam-industri-konstruksi
