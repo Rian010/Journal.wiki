@@ -1,1 +1,1 @@
-https://youtu.be/ojPJv96toIc?si=mk8Kwhf6R-_5TZzh
+https://youtu.be/ojPJv96toIc?si=mk8Kwhf6R-_5TZzh (Video ini membahas pentingnya public speaking. Pembicara berpendapat bahwa public speaking adalah keterampilan yang berharga untuk semua orang, tidak hanya untuk mereka yang ingin menjadi presenter atau MC. Dia membagikan pengalamannya sendiri dan memberikan tips tentang cara meningkatkan keterampilan public speaking Anda. Dia juga berbicara tentang pentingnya storytelling dan bagaimana menggunakannya untuk melibatkan audiens Anda.)
