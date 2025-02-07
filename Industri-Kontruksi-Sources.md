@@ -25,3 +25,9 @@ https://github.com/Rian010/Journal/wiki/pengalaman-praktis-dalam-industri-konstr
 https://github.com/Rian010/Journal/wiki/pemahaman-regulasi-dan-kebijakan-dalam-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/keterampilan-manajemen-proyek-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/keterampilan-komunikasi-dan-kepemimpinan-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/Portofolio-dan-dokumentasi-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/Pembelajaran-Berkelanjutan-dalam-Industri-Konstruksi
