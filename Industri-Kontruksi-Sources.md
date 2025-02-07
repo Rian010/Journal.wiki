@@ -71,3 +71,5 @@ https://github.com/Rian010/Journal/wiki/struktur-organisasi-pemerintahan
 https://github.com/Rian010/Journal/wiki/membuat-database-tokoh%E2%80%90tokoh-kunci-dalam-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/template-siap-pakai
+
+https://github.com/Rian010/Journal/wiki/contoh-data-terstruktur
