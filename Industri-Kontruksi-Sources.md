@@ -17,3 +17,11 @@ https://github.com/Rian010/Journal/wiki/teknologi-dan-inovasi-dalam-industri-kon
 [pemeliharaan dan perawatan dalam industri konstruksi](https://github.com/Rian010/Journal/wiki/pemeliharaan-dan-perawatan-dalam-industri-konstruksi)
 
 https://github.com/Rian010/Journal/wiki/pendidikan-dan-sertifikasi-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/networking-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/pengalaman-praktis-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/pemahaman-regulasi-dan-kebijakan-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/keterampilan-manajemen-proyek-dalam-industri-konstruksi
