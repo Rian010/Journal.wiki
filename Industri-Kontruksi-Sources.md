@@ -86,3 +86,5 @@ https://lpse.banjarmasinkota.go.id/eproc4/nontender/10216024/jadwal
 https://binakonstruksi.pu.go.id/unit-kerja/bjkw-v-banjarmasin/#tusi-bjkw
 https://github.com/Rian010/Journal/wiki/kata-kunci-industri-konstruksi-Kalimantan-Selatan-dan-Banjarmasin
 https://www.datalpse.com/kldi/lpse-provinsi-kalimantan-selatan
+
+https://github.com/Rian010/Journal/wiki/kendala-industri-konstruksi
