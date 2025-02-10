@@ -96,3 +96,5 @@ https://github.com/Rian010/Journal/wiki/APBN-APBD-SWAKELOLA
 https://github.com/Rian010/Journal/wiki/Satuan-Kerja-Perangkat-Daerah-(SKPD)
 
 https://github.com/Rian010/Journal/wiki/Satuan-Kerja-Perangkat-Daerah-(SKPD)-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/Relasi
