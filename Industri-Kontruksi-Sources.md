@@ -88,3 +88,11 @@ https://github.com/Rian010/Journal/wiki/kata-kunci-industri-konstruksi-Kalimanta
 https://www.datalpse.com/kldi/lpse-provinsi-kalimantan-selatan
 
 https://github.com/Rian010/Journal/wiki/kendala-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/strategi-dan-langkah%E2%80%90langkah-untuk-mendapatkan-penunjukan-langsung
+
+https://github.com/Rian010/Journal/wiki/APBN-APBD-SWAKELOLA
+
+https://github.com/Rian010/Journal/wiki/Satuan-Kerja-Perangkat-Daerah-(SKPD)
+
+https://github.com/Rian010/Journal/wiki/Satuan-Kerja-Perangkat-Daerah-(SKPD)-industri-konstruksi
