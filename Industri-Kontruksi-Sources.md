@@ -100,3 +100,9 @@ https://github.com/Rian010/Journal/wiki/Satuan-Kerja-Perangkat-Daerah-(SKPD)
 https://github.com/Rian010/Journal/wiki/Satuan-Kerja-Perangkat-Daerah-(SKPD)-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/Relasi
+
+https://github.com/Rian010/Journal/wiki/website-resmi-Satuan-Kerja-Perangkat-Daerah-(SKPD)
+
+https://github.com/Rian010/Journal/wiki/daftar-lengkap-struktur-Satuan-Kerja-Perangkat-Daerah-(SKPD)
+
+https://github.com/Rian010/Journal/wiki/daftar-jabatan,-struktur,-alamat,-nama-pejabat,-dan-strategi-membangun-relasi
