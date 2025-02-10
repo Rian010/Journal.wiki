@@ -1,3 +1,5 @@
+https://pupr.banjarmasinkota.go.id/?m=1
+https://bappeda.kalselprov.go.id/
 https://lpjk.pu.go.id/
 
 https://github.com/Rian010/Journal/wiki/LPPK-dalam-Konteks-Konstruksi
