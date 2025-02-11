@@ -113,3 +113,5 @@ https://github.com/Rian010/Journal/wiki/Berpitching
 
 https://github.com/Rian010/Journal/wiki/Bim-3d-dan-4d
 https://github.com/Rian010/Journal/wiki/Bim-5d
+
+https://github.com/Rian010/Journal/wiki/Pagu
