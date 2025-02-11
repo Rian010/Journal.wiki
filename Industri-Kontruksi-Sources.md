@@ -110,3 +110,6 @@ https://github.com/Rian010/Journal/wiki/daftar-jabatan,-struktur,-alamat,-nama-p
 https://github.com/Rian010/Journal/wiki/Informasi-masa-jabatan-pejabat-umumnya-mengikuti-periode-5-tahun
 
 https://github.com/Rian010/Journal/wiki/Berpitching
+
+https://github.com/Rian010/Journal/wiki/Bim-3d-dan-4d
+https://github.com/Rian010/Journal/wiki/Bim-5d
