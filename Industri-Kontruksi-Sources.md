@@ -108,3 +108,5 @@ https://github.com/Rian010/Journal/wiki/daftar-lengkap-struktur-Satuan-Kerja-Per
 https://github.com/Rian010/Journal/wiki/daftar-jabatan,-struktur,-alamat,-nama-pejabat,-dan-strategi-membangun-relasi
 
 https://github.com/Rian010/Journal/wiki/Informasi-masa-jabatan-pejabat-umumnya-mengikuti-periode-5-tahun
+
+https://github.com/Rian010/Journal/wiki/Berpitching
