@@ -127,3 +127,7 @@ https://github.com/Rian010/Journal/wiki/Bim-3d-dan-4d
 https://github.com/Rian010/Journal/wiki/Bim-5d
 
 https://github.com/Rian010/Journal/wiki/Pagu
+
+https://github.com/Rian010/Journal/wiki/daftar-lengkap-material-yang-umum-digunakan-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/informasi-mengenai-vendor-atau-penyedia-material
