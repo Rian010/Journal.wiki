@@ -94,11 +94,16 @@ https://kalsel.bps.go.id/id
 http://siap.dpmptsp.banjarmasinkota.go.id/perizinan_online/home
 
 https://lpse.banjarmasinkota.go.id/eproc4/amel/amel.dashboard.perencanaanctr/exportperencanaan?activeSatker=102737&activeInstansi=D214&activeYear=2024
+
 https://lpse.banjarmasinkota.go.id/eproc4/amel/
 https://lpse.banjarmasinkota.go.id/eproc4/
+
 https://lpse.banjarmasinkota.go.id/eproc4/nontender/10216024/jadwal
+
 https://binakonstruksi.pu.go.id/unit-kerja/bjkw-v-banjarmasin/#tusi-bjkw
+
 https://github.com/Rian010/Journal/wiki/kata-kunci-industri-konstruksi-Kalimantan-Selatan-dan-Banjarmasin
+
 https://www.datalpse.com/kldi/lpse-provinsi-kalimantan-selatan
 
 https://github.com/Rian010/Journal/wiki/kendala-industri-konstruksi
