@@ -148,3 +148,5 @@ https://github.com/Rian010/Journal/wiki/konsep-penting-dalam-industri-konstruksi
 https://github.com/Rian010/Journal/wiki/daftar-pelajaran-atau-bidang-ilmu-yang-relevan-dalam-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/strategi-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/teknologi-dalam-industri-konstruksi
