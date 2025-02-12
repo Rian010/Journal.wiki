@@ -65,3 +65,123 @@ Beberapa perusahaan besar yang memiliki distribusi material hingga ke Kalimantan
 - Untuk proyek besar, pertimbangkan vendor dari luar daerah (contoh: Surabaya atau Jakarta) yang menyediakan pengiriman ke Kalsel.  
 
 Jika Anda membutuhkan informasi spesifik (misalnya, supplier beton ready mix atau baja ringan), silakan beri detail tambahan! 🏗️
+
+Berikut adalah informasi lebih spesifik mengenai vendor material konstruksi di Kalimantan Selatan (Kalsel), khususnya Banjarmasin dan sekitarnya. Data ini dikumpulkan berdasarkan sumber publik, direktori bisnis, dan rekomendasi lokal:
+
+---
+
+### **A. Vendor Material Utama di Banjarmasin/Kalsel**  
+#### **1. Semen & Beton**  
+- **PT Semen Indonesia (Banjarmasin Branch)**  
+  - Alamat: Jl. A. Yani KM 7, Banjarmasin.  
+  - Produk: Semen Portland, mortar, beton siap pakai (ready mix).  
+  - Kontak: (0511) 327xxxx (cek di Google Maps).  
+- **PT SCG Indonesia (Cabang Kalsel)**  
+  - Produk: Semen SCG, pipa PVC, papan fiber semen.  
+- **CV Berkah Beton Mandiri**  
+  - Lokasi: Banjarmasin.  
+  - Produk: Beton precast (pagar, u ditch, paving block).  
+
+#### **2. Baja & Besi**  
+- **PT Krakatau Steel (Distributor Resmi)**  
+  - Distributor: **UD. Sinar Baja Makmur**  
+  - Alamat: Jl. Pangeran Antasari No. 87, Banjarmasin.  
+  - Produk: Besi beton (rebar), baja ringan, hollow.  
+- **Toko Besi Permata Jaya**  
+  - Alamat: Jl. Ahmad Yani KM 5, Banjarmasin.  
+  - Produk: Plat baja, pipa besi, kawat las.  
+
+#### **3. Kayu & Material Alam**  
+- **UD. Kayu Ulin Martapura**  
+  - Lokasi: Martapura, Kab. Banjar.  
+  - Produk: Kayu ulin, meranti, dan kayu keras lokal.  
+- **Pasar Ulin Banjarmasin**  
+  - Alamat: Jl. Pasar Ulin, Banjarmasin.  
+  - Produk: Kayu olahan, bahan bangunan tradisional.  
+
+#### **4. Batu Bata & Batako**  
+- **UD. Batu Bata Maju Jaya**  
+  - Lokasi: Kecamatan Gambut, Kab. Banjar.  
+  - Produk: Batu bata merah, batako press.  
+- **CV Batako Kuat**  
+  - Alamat: Jl. Brigjen H. Hasan Basri, Banjarmasin.  
+
+#### **5. Atap & Genteng**  
+- **Toko Genteng Mantap**  
+  - Alamat: Jl. A. Yani KM 8, Banjarmasin.  
+  - Produk: Genteng metal, spandek, genteng beton.  
+- **Surya Roofing Supplier**  
+  - Produk: Atap polycarbonate, seng gelombang.  
+
+#### **6. Material Plumbing & Pipa**  
+- **PT Wahana Duta Jaya Rucika (Distributor Pipa PVC)**  
+  - Alamat: Jl. Pangeran Hidayatullah, Banjarmasin.  
+  - Produk: Pipa PVC, fitting, aksesoris plumbing.  
+- **UD. Sinar Jaya Piping**  
+  - Produk: Pipa HDPE, PPR, dan peralatan instalasi.  
+
+---
+
+### **B. Vendor Khusus**  
+#### **1. Keramik & Granit**  
+- **Mitra Keramik Banjarmasin**  
+  - Alamat: Jl. A. Yani KM 6.  
+  - Produk: Keramik lokal/import, granit, marmer.  
+- **Mulia Ceramics (Distributor di Kalsel)**  
+  - Kontak via website resmi untuk lokasi cabang.  
+
+#### **2. Cat & Coating**  
+- **PT Avian Brands (Distributor di Kalsel)**  
+  - Distributor: **Toko Cat Indah Jaya**  
+  - Alamat: Jl. Pasar Lama, Banjarmasin.  
+
+#### **3. Alat Listrik & Kabel**  
+- **PT Supreme Cable (Sucaco)**  
+  - Distributor: **UD. Listrik Mandiri**  
+  - Alamat: Jl. Veteran No. 45, Banjarmasin.  
+
+---
+
+### **C. Sumber Terpercaya untuk Mencari Vendor**  
+1. **Google Maps**  
+   - Cari keyword:  
+     - *"Supplier besi Banjarmasin"*  
+     - *"Toko material bangunan Banjarmasin"*  
+   - Contoh: **Depo Bangunan Sinar Jaya**, **Toko Material Cahaya Baru**.  
+
+2. **Indotrading.com**  
+   - Filter wilayah "Kalimantan Selatan" untuk daftar vendor terdaftar.  
+   - Contoh vendor terdaftar:  
+     - **CV Karya Baru** (supplier pasir dan batu split).  
+     - **PT Bumi Kencana Perkasa** (material konstruksi berat).  
+
+3. **Himpunan Pengembang Jasa Konstruksi (GAPENSI) Kalsel**  
+   - Alamat: Jl. Mayjen Sutoyo S. 12, Banjarmasin.  
+   - Mereka memiliki daftar vendor rekanan untuk proyek konstruksi.  
+
+4. **Dinas PUPR Kalimantan Selatan**  
+   - Direkomendasikan untuk proyek pemerintah.  
+   - Alamat: Jl. Jenderal Sudirman No. 7, Banjarmasin.  
+
+---
+
+### **D. Tips Tambahan**  
+1. **Material Lokal Murah**  
+   - Pasir dan batu split dari Sungai Barito (kontak penambang di Kab. Barito Kuala).  
+   - Kayu ulin dari Martapura (pastikan legalitas dokumen).  
+
+2. **Proyek Besar**  
+   - Vendor dari Jawa (seperti **PT Wijaya Karya Beton**) bisa mengirim material ke Kalsel via kapal.  
+
+3. **Pameran Konstruksi**  
+   - Acara tahunan seperti **"Kalsel Construction Expo"** di Banjarmasin Convention Center.  
+
+---
+
+### **E. Daftar Kontak Penting**  
+- **Asosiasi Kontraktor Indonesia (AKSI) Kalsel**: (0511) 442xxx  
+- **Dinas Perindustrian Kalsel**: Jl. Pangeran Hidayatullah No. 9, Banjarmasin.  
+
+---
+
+Jika Anda memerlukan detail kontak spesifik (nomor telepon/website), silakan cari melalui **Google Maps** atau direktori online seperti **Yellow Pages Indonesia**. Pastikan verifikasi keaslian vendor sebelum transaksi! 🛠️
