@@ -1,3 +1,11 @@
+https://docs.google.com/document/d/1EJAaGGshGXgEflqy2DrBbqcrH9gIUrYuhAowmHaSHdo/edit?usp=drivesdk
+
+https://docs.google.com/document/d/1ur24q_obbTIVQi5yWoywuKcM8mzUxl0T7Qrjygls1-c/edit?usp=drivesdk
+
+https://docs.google.com/document/d/1TC5BjX7vuEtaV-s-IoRZeFlOTUpftgAZZSejAN2KeUI/edit?usp=drivesdk
+
+https://docs.google.com/document/d/1u1g97Kyl0Am0VMig_1sUsV8ndWoznpUhSy87wqIT8EM/edit?usp=drivesdk
+
 https://pupr.banjarmasinkota.go.id/?m=1
 https://bappeda.kalselprov.go.id/
 https://lpjk.pu.go.id/
