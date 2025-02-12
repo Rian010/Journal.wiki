@@ -136,3 +136,9 @@ https://github.com/Rian010/Journal/wiki/Pagu
 https://github.com/Rian010/Journal/wiki/daftar-lengkap-material-yang-umum-digunakan-dalam-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/informasi-mengenai-vendor-atau-penyedia-material
+
+https://github.com/Rian010/Journal/wiki/YouTube-channel-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/tokoh-berpengaruh-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/daftar-buku%E2%80%90buku-terkait-industri-konstruksi
