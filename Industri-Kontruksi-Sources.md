@@ -142,3 +142,5 @@ https://github.com/Rian010/Journal/wiki/YouTube-channel-industri-konstruksi
 https://github.com/Rian010/Journal/wiki/tokoh-berpengaruh-dalam-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/daftar-buku%E2%80%90buku-terkait-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/konsep-penting-dalam-industri-konstruksi
