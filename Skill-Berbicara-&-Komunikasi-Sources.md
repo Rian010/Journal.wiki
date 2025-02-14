@@ -5,3 +5,5 @@ https://youtu.be/ojPJv96toIc?si=mk8Kwhf6R-_5TZzh (Video ini membahas pentingnya 
 https://github.com/Rian010/Journal/wiki/program-belajar-Ilmu-Komunikasi-yang-terstruktur
 
 https://github.com/Rian010/Journal/wiki/Sistem-Komunikasi
+
+https://github.com/Rian010/Journal/wiki/PROGRAM-LANCAR-BERKOMUNIKASI-TANPA-RASA-GUGUP,-GAGAP,-BELIBET
