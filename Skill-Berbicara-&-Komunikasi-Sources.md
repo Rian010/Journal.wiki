@@ -23,3 +23,13 @@ https://github.com/Rian010/Journal/wiki/skill-wajib-yang-perlu-dikuasai-di-era-m
 https://github.com/Rian010/Journal/wiki/Seni-Mencuri
 
 https://github.com/Rian010/Journal/wiki/analisis-mendalam-tentang-buku-The-Magic-of-Thinking-Big-(1959)-karya-David-J.-Schwartz
+
+https://github.com/Rian010/Journal/wiki/Buku-The-ONE-Thing-(2013)-oleh-Gary-Keller-(pendiri-Keller-Williams-Realty)-dan-Jay-Papasan
+
+https://github.com/Rian010/Journal/wiki/buku-As-a-Man-Thinketh-(1903)-karya-James-Allen,-sebuah-karya-klasik-yang-membongkar-kekuatan-pikiran-dalam-membentuk-takdir-manusia
+
+https://github.com/Rian010/Journal/wiki/buku-The-Mountain-is-You-karya-Brianna-Wiest
+
+https://github.com/Rian010/Journal/wiki/membongkar-krisis-mental-generasi-muda-akibat-revolusi-digital-dan-media-sosial
+
+https://github.com/Rian010/Journal/wiki/The-Power-of-Regret-karya-Daniel-H.-Pink-penyesalan-sebagai-alat-untuk-pertumbuhan-dan-kebijaksanaan:
