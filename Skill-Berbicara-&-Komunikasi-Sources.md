@@ -17,3 +17,5 @@ https://github.com/Rian010/Journal/wiki/kisah-inspiratif-George-Eastman,-pendiri
 https://github.com/Rian010/Journal/wiki/penjabaran-filosofi-komunikasi-dan-seni-public-speaking
 
 https://github.com/Rian010/Journal/wiki/berbicara-seperti-pemimpin
+
+https://github.com/Rian010/Journal/wiki/skill-wajib-yang-perlu-dikuasai-di-era-modern
