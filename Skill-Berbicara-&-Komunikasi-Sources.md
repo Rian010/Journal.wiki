@@ -9,3 +9,5 @@ https://github.com/Rian010/Journal/wiki/Sistem-Komunikasi
 https://github.com/Rian010/Journal/wiki/PROGRAM-LANCAR-BERKOMUNIKASI-TANPA-RASA-GUGUP,-GAGAP,-BELIBET
 
 https://github.com/Rian010/Journal/wiki/48-hukum-kekuasaan
+
+https://github.com/Rian010/Journal/wiki/Bagaimana-Mencari-Kawan-dan-Mempengaruhi-Orang-Lain
