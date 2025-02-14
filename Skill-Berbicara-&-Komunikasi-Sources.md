@@ -7,3 +7,5 @@ https://github.com/Rian010/Journal/wiki/program-belajar-Ilmu-Komunikasi-yang-ter
 https://github.com/Rian010/Journal/wiki/Sistem-Komunikasi
 
 https://github.com/Rian010/Journal/wiki/PROGRAM-LANCAR-BERKOMUNIKASI-TANPA-RASA-GUGUP,-GAGAP,-BELIBET
+
+https://github.com/Rian010/Journal/wiki/48-hukum-kekuasaan
