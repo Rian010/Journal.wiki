@@ -21,3 +21,5 @@ https://github.com/Rian010/Journal/wiki/berbicara-seperti-pemimpin
 https://github.com/Rian010/Journal/wiki/skill-wajib-yang-perlu-dikuasai-di-era-modern
 
 https://github.com/Rian010/Journal/wiki/Seni-Mencuri
+
+https://github.com/Rian010/Journal/wiki/analisis-mendalam-tentang-buku-The-Magic-of-Thinking-Big-(1959)-karya-David-J.-Schwartz
