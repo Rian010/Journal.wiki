@@ -11,3 +11,5 @@ https://github.com/Rian010/Journal/wiki/PROGRAM-LANCAR-BERKOMUNIKASI-TANPA-RASA-
 https://github.com/Rian010/Journal/wiki/48-hukum-kekuasaan
 
 https://github.com/Rian010/Journal/wiki/Bagaimana-Mencari-Kawan-dan-Mempengaruhi-Orang-Lain
+
+https://github.com/Rian010/Journal/wiki/kisah-inspiratif-George-Eastman,-pendiri-Kodak
