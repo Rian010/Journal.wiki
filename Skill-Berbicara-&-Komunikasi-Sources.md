@@ -15,3 +15,5 @@ https://github.com/Rian010/Journal/wiki/Bagaimana-Mencari-Kawan-dan-Mempengaruhi
 https://github.com/Rian010/Journal/wiki/kisah-inspiratif-George-Eastman,-pendiri-Kodak
 
 https://github.com/Rian010/Journal/wiki/penjabaran-filosofi-komunikasi-dan-seni-public-speaking
+
+https://github.com/Rian010/Journal/wiki/berbicara-seperti-pemimpin
