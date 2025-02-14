@@ -33,3 +33,17 @@ https://github.com/Rian010/Journal/wiki/buku-The-Mountain-is-You-karya-Brianna-W
 https://github.com/Rian010/Journal/wiki/membongkar-krisis-mental-generasi-muda-akibat-revolusi-digital-dan-media-sosial
 
 https://github.com/Rian010/Journal/wiki/The-Power-of-Regret-karya-Daniel-H.-Pink-penyesalan-sebagai-alat-untuk-pertumbuhan-dan-kebijaksanaan:
+
+https://github.com/Rian010/Journal/wiki/overthinking-(ruminasi)
+
+https://github.com/Rian010/Journal/wiki/The-Magic-of-Speaking
+
+https://github.com/Rian010/Journal/wiki/Limitless-Mind
+
+https://github.com/Rian010/Journal/wiki/The-Unfair-Advantage
+
+https://github.com/Rian010/Journal/wiki/5-Level-Kepemimpinan-John-C.-Maxwell
+
+https://github.com/Rian010/Journal/wiki/Menguasai-Deep-Work
+
+https://github.com/Rian010/Journal/wiki/Hidden-Potential
