@@ -19,3 +19,5 @@ https://github.com/Rian010/Journal/wiki/penjabaran-filosofi-komunikasi-dan-seni-
 https://github.com/Rian010/Journal/wiki/berbicara-seperti-pemimpin
 
 https://github.com/Rian010/Journal/wiki/skill-wajib-yang-perlu-dikuasai-di-era-modern
+
+https://github.com/Rian010/Journal/wiki/Seni-Mencuri
