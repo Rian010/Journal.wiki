@@ -1,3 +1,7 @@
+"WHEN YOU TALK YOU LOOK AND YOU SOUND GREAT"
+
+"SAAT KAMU BERBICARA, KAMU TERLIHAT DAN TERDENGAR HEBAT"
+
 Perbedaan utama antara berbicara dan komunikasi terletak pada tujuan dan efektivitas penyampaian pesan.
 
 1. Berbicara → Sekadar mengeluarkan kata-kata atau suara tanpa memastikan apakah pesan dipahami oleh pendengar. Bisa berupa monolog, pidato, atau percakapan biasa tanpa memperhatikan respons.
