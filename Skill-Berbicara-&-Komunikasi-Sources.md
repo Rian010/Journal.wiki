@@ -13,3 +13,5 @@ https://github.com/Rian010/Journal/wiki/48-hukum-kekuasaan
 https://github.com/Rian010/Journal/wiki/Bagaimana-Mencari-Kawan-dan-Mempengaruhi-Orang-Lain
 
 https://github.com/Rian010/Journal/wiki/kisah-inspiratif-George-Eastman,-pendiri-Kodak
+
+https://github.com/Rian010/Journal/wiki/penjabaran-filosofi-komunikasi-dan-seni-public-speaking
