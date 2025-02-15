@@ -47,3 +47,5 @@ https://github.com/Rian010/Journal/wiki/5-Level-Kepemimpinan-John-C.-Maxwell
 https://github.com/Rian010/Journal/wiki/Menguasai-Deep-Work
 
 https://github.com/Rian010/Journal/wiki/Hidden-Potential
+
+https://github.com/Rian010/Journal/wiki/The-Fifth-Discipline-organisasi-pembelajar
