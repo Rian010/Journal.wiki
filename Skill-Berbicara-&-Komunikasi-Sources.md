@@ -49,3 +49,5 @@ https://github.com/Rian010/Journal/wiki/Menguasai-Deep-Work
 https://github.com/Rian010/Journal/wiki/Hidden-Potential
 
 https://github.com/Rian010/Journal/wiki/The-Fifth-Discipline-organisasi-pembelajar
+
+https://github.com/Rian010/Journal/wiki/Niccol%C3%B2-Machiavelli
