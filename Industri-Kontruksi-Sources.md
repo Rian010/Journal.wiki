@@ -150,3 +150,5 @@ https://github.com/Rian010/Journal/wiki/daftar-pelajaran-atau-bidang-ilmu-yang-r
 https://github.com/Rian010/Journal/wiki/strategi-dalam-industri-konstruksi
 
 https://github.com/Rian010/Journal/wiki/teknologi-dalam-industri-konstruksi
+
+https://github.com/Rian010/Journal/wiki/prompt-engineering-untuk-menguasai-industri-konstruksi
