@@ -1,0 +1,1 @@
+https://quran.com/id/1?startingVerse=1
