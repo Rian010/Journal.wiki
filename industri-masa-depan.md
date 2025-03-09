@@ -1,7 +1,7 @@
 Berikut adalah daftar industri masa depan yang diprediksi berkembang pesat, didorong oleh kemajuan teknologi, perubahan sosial, dan kebutuhan global:
 
 1. Teknologi & Komputasi 
-- Kecerdasan Buatan (AI) & Machine Learning**: Otomatisasi, analisis data, robotika, dan sistem otonom.  
+- Kecerdasan Buatan (AI) & Machine Learning: Otomatisasi, analisis data, robotika, dan sistem otonom.  
 - Komputasi Kuantum: Pemrosesan data supercepat untuk riset ilmiah, kriptografi, dan optimisasi.  
 - Blockchain & Web3: DeFi (Keuangan Terdesentralisasi), NFT, dan sistem terdistribusi.  
 - Metaverse & Realitas Virtual/Augmented (VR/AR): Platform imersif untuk kerja, hiburan, dan edukasi.  
