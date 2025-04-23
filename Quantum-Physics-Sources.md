@@ -1,0 +1,1 @@
+https://github.com/Rian010/Journal/wiki/Masa-depan-fisika
