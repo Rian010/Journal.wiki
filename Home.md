@@ -13,6 +13,9 @@
 >  * ## [[Blockchain]]
 >    * [[Blockchain Sources]]
 >
+>  * ## [[Quantum Physics]]
+>    * [[Quantum Physics Sources]]
+>
  # ITTS (Open Course)
 >    * [[ITTS-Teknik-Menulis-Buku‐Jurnal]]
 >    * [[ITTS--Operating-System]]
