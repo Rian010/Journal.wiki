@@ -1,3 +1,5 @@
+https://g.co/gemini/share/b5a499765b5a
+
 Membangun Kecerdasan Finansial: Panduan Komprehensif untuk Mengelola Keuangan dan Mencapai Kesejahteraan
 I. Pendahuluan: Memahami Esensi Kecerdasan Finansial
 Kecerdasan finansial merupakan salah satu aspek krusial dalam kehidupan modern, yang memengaruhi kemampuan individu untuk mencapai kesejahteraan dan mewujudkan tujuan hidup. Secara definitif, kecerdasan finansial adalah kemampuan seseorang dalam memahami pentingnya mengelola dan merencanakan keuangan dengan baik, serta mengimplementasikan pemahaman tersebut dalam kehidupan sehari-hari sehingga kebutuhan dapat terpenuhi secara efektif. Ini bukan sekadar tentang memiliki banyak uang, melainkan tentang bagaimana seseorang mengelola sumber daya finansial yang dimiliki, baik yang berasal dari dalam diri maupun dari luar, untuk menghasilkan nilai lebih dan mencapai tujuan yang diharapkan.
