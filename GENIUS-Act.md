@@ -19,3 +19,20 @@ Kutipan:
 [6] From Bappebti To OJK: Indonesia's Crypto Regulation Just Changed https://www.mondaq.com/fin-tech/1582562/from-bappebti-to-ojk-indonesias-crypto-regulation-just-changed
 [7] The Genius of the GENIUS Act - Banking Exchange https://www.bankingexchange.com/news-feed/item/10304-the-genius-of-the-genius-act?Itemid=256
 [8] [PDF] Cryptocurrency Regulations in ASEAN, East Asia, & America https://journals.library.wustl.edu/globalstudies/article/id/8684/download/pdf/
+
+
+Apa tujuan utama dari GENIUS Act
+
+Tujuan utama dari **GENIUS Act** adalah **menciptakan kerangka regulasi yang jelas dan komprehensif bagi penerbit stablecoin di Amerika Serikat**. Undang-undang ini bertujuan memastikan penerbit stablecoin-seperti USDT dan USDC-memiliki cadangan aset yang cukup, memenuhi persyaratan likuiditas, dan berada dalam pengawasan otoritas keuangan. Selain itu, GENIUS Act memperketat aturan anti pencucian uang (AML), pemeriksaan sanksi, serta perlindungan konsumen, sehingga ekosistem stablecoin menjadi lebih aman, transparan, dan terpercaya[1][2]. 
+
+Dengan demikian, GENIUS Act diharapkan dapat memberikan kepastian hukum, meningkatkan keamanan sistem keuangan, dan mendorong inovasi yang bertanggung jawab di industri aset kripto, khususnya stablecoin[1][2].
+
+Kutipan:
+[1] Bagaimana Undang-Undang GENIUS Akan Mengubah Regulasi ... https://www.bitrue.com/id/blog/how-genius-act-change-stablecoin-regulation-in-us
+[2] RUU GENIUS Stablecoin: CBDC Terselubung atau Solusi? https://indodax.com/academy/ruu-genius-stablecoin-cbdc-atau-solusi/
+[3] Stable Genius Act - Wikipedia https://en.wikipedia.org/wiki/Stable_Genius_Act
+[4] GENIUS ACT Introduction - YouTube https://www.youtube.com/watch?v=A75bpKgCzIU
+[5] [PDF] Pendistribusian Dana ZIS Melalui Program Genius Perspektif UU No ... http://repository.iainkediri.ac.id/398/1/Pendistribusian%20Dana%20ZIS%20Melalui%20Program%20Genius%20Perspektif%20UU%20No.%2023%20Tahun%202011%20Tentang%20Pengelolaan%20Zakat%20(Studi%20Kasus%20Yatim%20Mandiri%20Kediri).pdf
+[6] Penerapan metode genius learning strategy sebagai upaya ... https://journal.unu-jogja.ac.id/fip/index.php/JONED/article/view/1
+[7] GENIUS Act CONCLUSION! What's Next? - YouTube https://www.youtube.com/watch?v=uUIyxWOr0fE
+[8] Ringkasan Buku Negotiation Genius oleh Deepak Malhotra 2025 https://blog.myskill.id/rangkuman-buku/negotiation-genius-how-to-overcome-obstacles-and-achieve-brilliant-results-at-the-bargaining-table-and-beyond/
