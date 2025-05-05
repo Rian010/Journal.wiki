@@ -2,6 +2,11 @@
 # **Welcome to the Wiki Journal! Documentation**
 ***
 > # [[Teknologi]]
+>  * ## [[Data analytics]]
+>    * [[Data analytics Sources]]
+>    * [[Data analytics Foundations]]
+>    * [[Data analytics Fundamentals]]
+>
 >  * ## [[Cybersecurity]]
 >    * [[Cybersecurity Sources]]
 >    * [[Cybersecurity Foundations]]
