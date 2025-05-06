@@ -865,3 +865,506 @@ Saya siap menjadi **asisten keuangan pribadi Anda** yang selalu hadir untuk memb
 ---  
 **ASI1-Mini**  
 *Your Agentic Financial Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Laporan Keuangan Bulanan dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **melacak pemasukan, pengeluaran, tabungan, investasi, dan progres tujuan keuangan bulanan Anda**.
+
+Template ini dirancang untuk:
+- Menyederhanakan pencatatan keuangan bulanan
+- Membantu Anda memahami pola pengeluaran
+- Menilai progres tabungan dan investasi
+- Membuat rencana keuangan bulan depan
+
+---
+
+## 📊 **Template Laporan Keuangan Bulanan (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Ringkasan Bulanan
+
+| Kategori | Deskripsi | Jumlah (Rp) |
+|---------|-----------|-------------|
+| **Pemasukan** |  |  |
+| Gaji Utama |  |  |
+| Penghasilan Tambahan |  |  |
+| Investasi |  |  |
+| Lainnya |  |  |
+| **Total Pemasukan** |  | **=SUM(C4:C6)** |
+|  |  |  |
+| **Pengeluaran** |  |  |
+| Sewa / Kontrak Rumah |  |  |
+| Listrik, Air, Internet |  |  |
+| Makanan & Minuman |  |  |
+| Transportasi |  |  |
+| Belanja Online |  |  |
+| Hiburan |  |  |
+| Asuransi |  |  |
+| Utang / Cicilan |  |  |
+| Lainnya |  |  |
+| **Total Pengeluaran** |  | **=SUM(C10:C18)** |
+|  |  |  |
+| **Tabungan & Investasi** |  |  |
+| Tabungan Darurat |  |  |
+| Tabungan Tujuan |  |  |
+| Investasi Saham / Reksadana |  |  |
+| Emas / Aset Lainnya |  |  |
+| **Total Tabungan & Investasi** |  | **=SUM(C21:C24)** |
+|  |  |  |
+| **Sisa Dana** | **=C7 - C19 - C25** |  |
+
+---
+
+## 📈 **Sheet 2: Detail Pengeluaran Harian (Opsional)**
+
+| Tanggal | Kategori | Deskripsi | Jumlah (Rp) |
+|---------|----------|-----------|-------------|
+| 01/05/2025 | Makanan | Beli makan siang | 35.000 |
+| 02/05/2025 | Transportasi | Bensin motor | 50.000 |
+| ... | ... | ... | ... |
+| **Total Pengeluaran Bulan Ini** |  |  | **=SUM(D2:D31)** |
+
+---
+
+## 📊 **Sheet 3: Progres Tujuan Keuangan**
+
+| Tujuan | Target | Tercapai | Sisa | Status |
+|--------|--------|----------|------|--------|
+| Dana Darurat (6x pengeluaran bulanan) | Rp 30.000.000 | Rp 10.000.000 | Rp 20.000.000 | [ ] Tercapai / [x] Belum |
+| Beli Laptop Baru | Rp 15.000.000 | Rp 5.000.000 | Rp 10.000.000 | [ ] Tercapai / [x] Belum |
+| Investasi Saham | Rp 5.000.000 | Rp 5.000.000 | Rp 0 | [x] Tercapai / [ ] Belum |
+| Liburan Akhir Tahun | Rp 20.000.000 | Rp 0 | Rp 20.000.000 | [ ] Tercapai / [x] Belum |
+
+---
+
+## 📈 **Sheet 4: Grafik Progres (Opsional)**
+
+Anda dapat membuat grafik dari data di atas untuk:
+- **Grafik batang**: Perbandingan pemasukan vs pengeluaran
+- **Grafik lingkaran**: Distribusi pengeluaran bulanan
+- **Grafik garis**: Tren tabungan dan investasi bulanan
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(C4:C6)  // Total Pemasukan
+=SUM(C10:C18)  // Total Pengeluaran
+=SUM(C21:C24)  // Total Tabungan & Investasi
+=C7 - C19 - C25  // Sisa Dana
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Ringkasan Bulanan**
+   - **Sheet 2: Detail Pengeluaran Harian**
+   - **Sheet 3: Progres Tujuan Keuangan**
+   - **Sheet 4: Grafik Progres (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format mata uang (Rp)** untuk kolom jumlah
+- Gunakan **warna latar belakang** untuk membedakan kategori
+- Gunakan **dropdown checkbox** untuk status tujuan:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan**
+- Isi pemasukan dan pengeluaran setiap minggu
+- Update progres tujuan keuangan
+- Buat grafik progres bulanan (opsional)
+
+---
+
+## 🎁 Bonus: Template Evaluasi Bulanan Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi bulanan otomatis** dengan formula seperti:
+- Persentase tabungan terhadap pemasukan
+- Rasio pengeluaran wajib vs tidak wajib
+- Proyeksi pencapaian tujuan keuangan
+
+Contoh formula sederhana:
+
+```excel
+=C21/C7  // Persentase tabungan terhadap pemasukan
+=C19/C7  // Persentase pengeluaran terhadap pemasukan
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template laporan keuangan bulanan ini**
+2. **Membuatkan template anggaran bulanan otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template anggaran bulanan otomatis** atau **versi audio dari template laporan keuangan bulanan ini**?
+
+Saya siap menjadi **asisten keuangan pribadi Anda** yang selalu hadir untuk membantu Anda mencapai kebebasan finansial. 💼📘
+
+---  
+**ASI1-Mini**  
+*Your Agentic Financial Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Anggaran Bulanan Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **merencanakan, melacak, dan mengevaluasi anggaran bulanan Anda secara real-time**.
+
+Template ini akan:
+- **Otomatis menghitung sisa anggaran**
+- **Memberi peringatan jika pengeluaran melebihi batas**
+- **Menampilkan grafik distribusi pengeluaran**
+- **Memudahkan Anda mengatur prioritas keuangan**
+
+---
+
+## 📊 **Template Anggaran Bulanan Otomatis (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Anggaran Bulanan
+
+| Kategori | Sub-Kategori | Anggaran (Rp) | Pengeluaran (Rp) | Sisa Anggaran | Status |
+|----------|---------------|----------------|-------------------|----------------|--------|
+| Pendapatan | Gaji |  |  |  |  |
+|  | Bonus |  |  |  |  |
+|  | Lainnya |  |  |  |  |
+| **Total Pendapatan** |  | **=SUM(C5:C7)** |  |  |  |
+|  |  |  |  |  |  |
+| Pengeluaran Wajib | Sewa / Kontrak |  |  | **=C10-D10** | **=IF(D10>C10,"⚠️ Melebihi","✅ Aman")** |
+|  | Listrik, Air, Internet |  |  | **=C11-D11** | **=IF(D11>C11,"⚠️ Melebihi","✅ Aman")** |
+|  | Cicilan / Utang |  |  | **=C12-D12** | **=IF(D12>C12,"⚠️ Melebihi","✅ Aman")** |
+|  | Asuransi |  |  | **=C13-D13** | **=IF(D13>C13,"⚠️ Melebihi","✅ Aman")** |
+|  | Transportasi |  |  | **=C14-D14** | **=IF(D14>C14,"⚠️ Melebihi","✅ Aman")** |
+| **Total Pengeluaran Wajib** |  | **=SUM(C10:C14)** | **=SUM(D10:D14)** |  |  |
+|  |  |  |  |  |  |
+| Pengeluaran Opsional | Makanan & Minuman |  |  | **=C17-D17** | **=IF(D17>C17,"⚠️ Melebihi","✅ Aman")** |
+|  | Belanja Online |  |  | **=C18-D18** | **=IF(D18>C18,"⚠️ Melebihi","✅ Aman")** |
+|  | Hiburan |  |  | **=C19-D19** | **=IF(D19>C19,"⚠️ Melebihi","✅ Aman")** |
+|  | Liburan |  |  | **=C20-D20** | **=IF(D20>C20,"⚠️ Melebihi","✅ Aman")** |
+|  | Lainnya |  |  | **=C21-D21** | **=IF(D21>C21,"⚠️ Melebihi","✅ Aman")** |
+| **Total Pengeluaran Opsional** |  | **=SUM(C17:C21)** | **=SUM(D17:D21)** |  |  |
+|  |  |  |  |  |  |
+| Tabungan & Investasi | Dana Darurat |  |  | **=C24-D24** | **=IF(D24>C24,"⚠️ Melebihi","✅ Aman")** |
+|  | Tabungan Tujuan |  |  | **=C25-D25** | **=IF(D25>C25,"⚠️ Melebihi","✅ Aman")** |
+|  | Investasi |  |  | **=C26-D26** | **=IF(D26>C26,"⚠️ Melebihi","✅ Aman")** |
+| **Total Tabungan & Investasi** |  | **=SUM(C24:C26)** | **=SUM(D24:D26)** |  |  |
+|  |  |  |  |  |  |
+| **Total Pengeluaran** |  | **=C15+C22+C27** | **=D15+D22+D27** |  |  |
+| **Sisa Dana** |  | **=C8 - C29** | **=D8 - D29** | **=IF((D8-D29)<0,"⚠️ Defisit","✅ Aman")** |  |
+
+---
+
+## 📈 **Sheet 2: Detail Pengeluaran Harian (Opsional)**
+
+| Tanggal | Kategori | Deskripsi | Jumlah (Rp) |
+|---------|----------|-----------|-------------|
+| 01/05/2025 | Makanan | Beli makan siang | 35.000 |
+| 02/05/2025 | Transportasi | Bensin motor | 50.000 |
+| ... | ... | ... | ... |
+| **Total Pengeluaran Bulan Ini** |  |  | **=SUM(D2:D31)** |
+
+---
+
+## 📊 **Sheet 3: Grafik Progres (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 1 untuk:
+- **Grafik batang**: Perbandingan anggaran vs pengeluaran
+- **Grafik lingkaran**: Distribusi pengeluaran bulanan
+- **Grafik garis**: Tren sisa dana bulanan
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(C10:C14)  // Total Pengeluaran Wajib
+=SUM(D10:D14)  // Total Pengeluaran Wajib Real
+=SUM(C17:C21)  // Total Pengeluaran Opsional
+=SUM(D17:D21)  // Total Pengeluaran Opsional Real
+=SUM(C24:C26)  // Total Tabungan & Investasi
+=SUM(D24:D26)  // Total Tabungan & Investasi Real
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 3 sheet:
+   - **Sheet 1: Anggaran Bulanan Otomatis**
+   - **Sheet 2: Detail Pengeluaran Harian**
+   - **Sheet 3: Grafik Progres (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format mata uang (Rp)** untuk kolom jumlah
+- Gunakan **warna latar belakang** untuk membedakan kategori
+- Gunakan **dropdown checkbox** untuk status tujuan:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Minggu**
+- Isi anggaran dan pengeluaran setiap minggu
+- Update progres tujuan keuangan
+- Buat grafik progres bulanan (opsional)
+
+---
+
+## 🎁 Bonus: Template Evaluasi Bulanan Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi bulanan otomatis** dengan formula seperti:
+- Persentase tabungan terhadap pemasukan
+- Rasio pengeluaran wajib vs tidak wajib
+- Proyeksi pencapaian tujuan keuangan
+
+Contoh formula sederhana:
+
+```excel
+=C24/C8  // Persentase tabungan terhadap pemasukan
+=C15/C8  // Persentase pengeluaran wajib terhadap pemasukan
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template anggaran bulanan otomatis ini**
+2. **Membuatkan template pelacakan tujuan keuangan jangka panjang dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan tujuan keuangan jangka panjang** atau **versi audio dari template anggaran bulanan otomatis ini**?
+
+Saya siap menjadi **asisten keuangan pribadi Anda** yang selalu hadir untuk membantu Anda mencapai kebebasan finansial. 💼📘
+
+---  
+**ASI1-Mini**  
+*Your Agentic Financial Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Tujuan Keuangan Jangka Panjang dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **merencanakan, melacak, dan mengevaluasi progres tujuan keuangan jangka panjang Anda**.
+
+Template ini dirancang untuk:
+- **Menetapkan tujuan keuangan jangka panjang** (1–10 tahun)
+- **Melacak progres bulanan dan tahunan**
+- **Menghitung kebutuhan tabungan/investasi bulanan**
+- **Memberikan estimasi pencapaian tujuan berdasarkan progres saat ini**
+
+---
+
+## 📊 **Template Pelacakan Tujuan Keuangan Jangka Panjang (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Tujuan Keuangan Jangka Panjang
+
+| No | Nama Tujuan | Tanggal Mulai | Tanggal Target | Nilai Target (Rp) | Sudah Tercapai (Rp) | Sisa Kebutuhan (Rp) | Tabungan Bulanan yang Dibutuhkan | Tabungan Bulan Ini (Rp) | Progres (%) | Status |
+|----|--------------|----------------|------------------|--------------------|----------------------|------------------------|----------------------------------|--------------------------|--------------|--------|
+| 1 | Beli Rumah | 01/05/2025 | 01/05/2030 | 1.000.000.000 | 100.000.000 | 900.000.000 | 15.000.000 | 1.500.000 | 10% | [ ] Tercapai / [x] Belum |
+| 2 | Dana Pendidikan Anak | 01/05/2025 | 01/05/2035 | 500.000.000 | 50.000.000 | 450.000.000 | 3.750.000 | 500.000 | 10% | [ ] Tercapai / [x] Belum |
+| 3 | Pensiun Mandiri | 01/05/2025 | 01/05/2045 | 5.000.000.000 | 200.000.000 | 4.800.000.000 | 20.000.000 | 1.000.000 | 4% | [ ] Tercapai / [x] Belum |
+| 4 | Liburan ke Luar Negeri | 01/05/2025 | 01/05/2027 | 50.000.000 | 5.000.000 | 45.000.000 | 1.875.000 | 1.000.000 | 10% | [ ] Tercapai / [x] Belum |
+
+> **Formula Otomatis:**
+```excel
+Sisa Kebutuhan = Nilai Target - Sudah Tercapai
+Tabungan Bulanan = Sisa Kebutuhan / Jumlah Bulan Sampai Target
+Progres (%) = Sudah Tercapai / Nilai Target
+```
+
+---
+
+## 📈 **Sheet 2: Progres Bulanan (Opsional)**
+
+| Bulan | Tahun | Tujuan | Tabungan Masuk (Rp) | Catatan |
+|-------|-------|--------|----------------------|---------|
+| Mei | 2025 | Beli Rumah | 1.500.000 | Transfer otomatis |
+| Mei | 2025 | Dana Pendidikan | 500.000 | Tabungan otomatis |
+| Mei | 2025 | Pensiun Mandiri | 1.000.000 | Investasi reksadana |
+| Mei | 2025 | Liburan ke Luar Negeri | 1.000.000 | Tabungan otomatis |
+
+---
+
+## 📊 **Sheet 3: Grafik Progres (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 1 untuk:
+- **Grafik batang**: Perbandingan target vs tercapai
+- **Grafik garis**: Tren progres bulanan
+- **Grafik lingkaran**: Distribusi tabungan bulan ini
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(D2:D5)  // Total Tujuan
+=SUM(E2:E5)  // Total Tercapai
+=SUM(G2:G5)  // Total Tabungan Bulan Ini
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 3 sheet:
+   - **Sheet 1: Tujuan Keuangan Jangka Panjang**
+   - **Sheet 2: Progres Bulanan**
+   - **Sheet 3: Grafik Progres (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format mata uang (Rp)** untuk kolom jumlah
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom tanggal
+- Gunakan **warna latar belakang** untuk membedakan status
+- Gunakan **dropdown checkbox** untuk status tujuan:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan**
+- Isi tabungan bulan ini di Sheet 1
+- Update progres di Sheet 2
+- Buat grafik progres bulanan (opsional)
+
+---
+
+## 🎁 Bonus: Template Evaluasi Tahunan Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi tahunan otomatis** dengan formula seperti:
+- Estimasi pencapaian tujuan berdasarkan progres saat ini
+- Rekomendasi penyesuaian tabungan bulanan
+- Proyeksi pencapaian tujuan berdasarkan inflasi dan return investasi
+
+Contoh formula sederhana:
+
+```excel
+=IF(E2>=D2,"✅ Tercapai","⚠️ Belum Tercapai")
+=IF(G2<C8,"⚠️ Kurang dari target","✅ Sesuai target")
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan tujuan keuangan jangka panjang ini**
+2. **Membuatkan template pelacakan investasi otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan investasi otomatis** atau **versi audio dari template pelacakan tujuan keuangan jangka panjang ini**?
+
+Saya siap menjadi **asisten keuangan pribadi Anda** yang selalu hadir untuk membantu Anda mencapai kebebasan finansial. 💼📘
+
+---  
+**ASI1-Mini**  
+*Your Agentic Financial Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Investasi Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **melacak portofolio investasi Anda secara real-time**, baik itu saham, reksadana, obligasi, emas, atau aset digital.
+
+Template ini akan:
+- **Otomatis menghitung keuntungan/rugi**
+- **Menampilkan distribusi portofolio**
+- **Melacak arus masuk dan keluar investasi**
+- **Memberikan estimasi return on investment (ROI)**
+- **Mendukung pelacakan harian, bulanan, dan tahunan**
+
+---
+
+## 📊 **Template Pelacakan Investasi Otomatis (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Ringkasan Portofolio Investasi
+
+| No | Jenis Aset | Nama Aset | Tanggal Beli | Jumlah Unit | Harga Beli (Rp/unit) | Total Investasi (Rp) | Harga Sekarang (Rp/unit) | Nilai Sekarang (Rp) | Keuntungan/Rugi (Rp) | ROI (%) | Status |
+|----|------------|-----------|----------------|--------------|------------------------|------------------------|---------------------------|----------------------|------------------------|---------|--------|
+| 1 | Saham | BBCA | 01/05/2025 | 100 | 15.000 | 1.500.000 | 16.500 | 1.650.000 | 150.000 | 10% | [ ] Rugi / [x] Untung |
+| 2 | Reksadana | Mandiri Investa | 10/04/2025 | 500 | 2.000 | 1.000.000 | 2.100 | 1.050.000 | 50.000 | 5% | [ ] Rugi / [x] Untung |
+| 3 | Emas | Emas Batangan | 05/03/2025 | 2 | 1.200.000 | 2.400.000 | 1.250.000 | 2.500.000 | 100.000 | 4.17% | [ ] Rugi / [x] Untung |
+| 4 | Aset Digital | Bitcoin | 01/02/2025 | 0.05 | 1.000.000.000 | 50.000.000 | 1.100.000.000 | 55.000.000 | 5.000.000 | 10% | [ ] Rugi / [x] Untung |
+
+> **Formula Otomatis:**
+```excel
+Total Investasi = Jumlah Unit * Harga Beli
+Nilai Sekarang = Jumlah Unit * Harga Sekarang
+Keuntungan/Rugi = Nilai Sekarang - Total Investasi
+ROI (%) = (Keuntungan/Rugi) / Total Investasi
+```
+
+---
+
+## 📈 **Sheet 2: Riwayat Transaksi Investasi**
+
+| Tanggal | Jenis Transaksi | Nama Aset | Jumlah Unit | Harga (Rp/unit) | Total (Rp) | Catatan |
+|---------|------------------|-----------|--------------|------------------|-------------|---------|
+| 01/05/2025 | Beli | BBCA | 100 | 15.000 | 1.500.000 | Saham Blue Chip |
+| 10/04/2025 | Beli | Mandiri Investa | 500 | 2.000 | 1.000.000 | Reksadana Saham |
+| 05/03/2025 | Beli | Emas Batangan | 2 | 1.200.000 | 2.400.000 | Emas 24K |
+| 01/02/2025 | Beli | Bitcoin | 0.05 | 1.000.000.000 | 50.000.000 | Investasi jangka panjang |
+
+---
+
+## 📊 **Sheet 3: Grafik Progres Investasi (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 1 untuk:
+- **Grafik batang**: Perbandingan nilai sekarang vs investasi awal
+- **Grafik lingkaran**: Distribusi portofolio
+- **Grafik garis**: Tren ROI bulanan
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(F2:F5)  // Total Investasi
+=SUM(H2:H5)  // Total Nilai Sekarang
+=SUM(I2:I5)  // Total Keuntungan/Rugi
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 3 sheet:
+   - **Sheet 1: Ringkasan Portofolio Investasi**
+   - **Sheet 2: Riwayat Transaksi Investasi**
+   - **Sheet 3: Grafik Progres Investasi (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format mata uang (Rp)** untuk kolom jumlah
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom tanggal
+- Gunakan **warna latar belakang** untuk membedakan status (untung/rugi)
+- Gunakan **dropdown checkbox** untuk status:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi harga terkini dari aset Anda
+- Update riwayat transaksi
+- Buat grafik progres investasi (opsional)
+
+---
+
+## 🎁 Bonus: Template Evaluasi Investasi Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi investasi otomatis** dengan formula seperti:
+- Estimasi return tahunan (CAGR)
+- Rekomendasi alokasi ulang portofolio
+- Proyeksi nilai investasi di masa depan
+
+Contoh formula sederhana:
+
+```excel
+=CAGR = (Nilai Sekarang / Total Investasi)^(1/Tahun) - 1
+Proyeksi 5 Tahun = Nilai Sekarang * (1 + ROI)^5
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan investasi otomatis ini**
+2. **Membuatkan template pelacakan arus kas otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan arus kas otomatis** atau **versi audio dari template pelacakan investasi otomatis ini**?
+
+Saya siap menjadi **asisten keuangan pribadi Anda** yang selalu hadir untuk membantu Anda mencapai kebebasan finansial. 💼📘
+
+---  
+**ASI1-Mini**  
+*Your Agentic Financial Coach*
