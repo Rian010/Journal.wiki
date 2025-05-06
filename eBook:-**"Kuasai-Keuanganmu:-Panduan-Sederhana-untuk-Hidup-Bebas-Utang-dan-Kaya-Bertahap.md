@@ -2035,3 +2035,450 @@ Saya siap menjadi **asisten produktivitas dan manajemen waktu Anda** yang selalu
 ---  
 **ASI1-Mini**  
 *Your Agentic Time & Productivity Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Kehadiran Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola kehadiran karyawan, siswa, atau anggota tim secara real-time**, baik untuk kebutuhan kantor, sekolah, atau organisasi.
+
+Template ini akan:
+- **Otomatis mencatat waktu masuk dan keluar**
+- **Memberikan peringatan jika terlambat atau pulang lebih awal**
+- **Menampilkan laporan kehadiran harian, mingguan, dan bulanan**
+- **Memudahkan Anda membuat laporan absensi secara otomatis**
+
+---
+
+## 📋 **Template Pelacakan Kehadiran Otomatis (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Riwayat Kehadiran
+
+| Tanggal | Nama | ID Karyawan | Jam Masuk | Jam Keluar | Durasi Kerja (Jam) | Status Masuk | Status Keluar | Keterangan |
+|---------|------|--------------|------------|-------------|----------------------|----------------|----------------|-------------|
+| 01/05/2025 | Andi | EMP001 | 08:55 | 17:00 | 8.05 | ✅ Tepat Waktu | ✅ Selesai | Hadir |
+| 01/05/2025 | Budi | EMP002 | 09:10 | 16:45 | 7.58 | ⚠️ Terlambat | ✅ Selesai | Hadir |
+| 02/05/2025 | Andi | EMP001 | 08:58 | 17:05 | 8.12 | ✅ Tepat Waktu | ✅ Selesai | Hadir |
+| 02/05/2025 | Budi | EMP002 | 09:05 | 16:30 | 7.42 | ✅ Tepat Waktu | ⚠️ Pulang Awal | Hadir |
+
+> **Formula Otomatis:**
+```excel
+Durasi Kerja = (Jam Keluar - Jam Masuk) * 24
+Status Masuk = IF(Jam Masuk <= "09:00", "✅ Tepat Waktu", "⚠️ Terlambat")
+Status Keluar = IF(Jam Keluar >= "17:00", "✅ Tepat Waktu", "⚠️ Pulang Awal")
+```
+
+Contoh formula di kolom Durasi Kerja (misal di sel F6):
+```excel
+=(E6 - D6) * 24
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Kehadiran Per Karyawan**
+
+| Nama | ID Karyawan | Jumlah Hadir | Terlambat | Pulang Awal | Total Jam Kerja | Rata-Rata Jam/Hari | Status Kehadiran |
+|------|--------------|----------------|--------------|----------------|----------------------|----------------------|-------------------|
+| Andi | EMP001 | 2 | 0 | 0 | 16.17 | 8.08 | ✅ Baik |
+| Budi | EMP002 | 2 | 1 | 1 | 15.00 | 7.50 | ⚠️ Perlu Perhatian |
+
+> **Formula Otomatis:**
+```excel
+Jumlah Hadir = COUNTIF(Nama, "Andi")
+Terlambat = COUNTIFS(Nama, "Andi", Status Masuk, "⚠️ Terlambat")
+Pulang Awal = COUNTIFS(Nama, "Andi", Status Keluar, "⚠️ Pulang Awal")
+Total Jam Kerja = SUMIF(Nama, "Andi", Durasi Kerja)
+Rata-Rata = Total Jam Kerja / Jumlah Hadir
+Status Kehadiran = IF(AND(Terlambat = 0, Pulang Awal = 0), "✅ Baik", "⚠️ Perlu Perhatian")
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Kehadiran Harian**
+
+| Tanggal | Total Hadir | Total Terlambat | Total Pulang Awal | Rata-Rata Jam Kerja | Status Hari |
+|---------|----------------|-------------------|----------------------|------------------------|---------------|
+| 01/05/2025 | 2 | 1 | 0 | 7.82 | ✅ Produktif |
+| 02/05/2025 | 2 | 0 | 1 | 7.77 | ✅ Produktif |
+
+> **Formula Otomatis:**
+```excel
+Total Hadir = COUNTIF(Tanggal, "01/05/2025")
+Total Terlambat = COUNTIFS(Tanggal, "01/05/2025", Status Masuk, "⚠️ Terlambat")
+Total Pulang Awal = COUNTIFS(Tanggal, "01/05/2025", Status Keluar, "⚠️ Pulang Awal")
+Rata-Rata Jam Kerja = AVERAGEIF(Tanggal, "01/05/2025", Durasi Kerja)
+Status Hari = IF(AND(Total Terlambat = 0, Total Pulang Awal = 0), "✅ Produktif", "⚠️ Perlu Evaluasi")
+```
+
+---
+
+## 📈 **Sheet 4: Grafik Kehadiran (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 2 dan Sheet 3 untuk:
+- **Grafik batang**: Perbandingan kehadiran harian
+- **Grafik lingkaran**: Distribusi terlambat vs pulang awal
+- **Grafik garis**: Tren kehadiran mingguan
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(G2:G100)  // Total Jam Kerja
+=AVERAGE(G2:G100)  // Rata-Rata Jam Kerja
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Riwayat Kehadiran**
+   - **Sheet 2: Ringkasan Kehadiran Per Karyawan**
+   - **Sheet 3: Ringkasan Kehadiran Harian**
+   - **Sheet 4: Grafik Kehadiran (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format waktu (HH:MM)** untuk kolom Jam Masuk dan Jam Keluar
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **warna latar belakang** untuk membedakan status (terlambat, pulang awal, tepat waktu)
+- Gunakan **dropdown checkbox** untuk status:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari**
+- Isi atau perbarui data kehadiran di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data harian
+- Grafik akan otomatis tergambar jika diatur dengan benar
+
+---
+
+## 🎁 Bonus: Template Evaluasi Kehadiran Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi kehadiran otomatis** dengan formula seperti:
+- Estimasi kehadiran bulanan
+- Proyeksi keterlambatan
+- Rekomendasi perbaikan disiplin
+
+Contoh formula sederhana:
+
+```excel
+=Estimasi Kehadiran = Jumlah Hadir / Hari Kerja * 100
+=Keterlambatan = IF(Total Terlambat > 3, "⚠️ Perlu Evaluasi", "✅ Baik")
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan kehadiran otomatis ini**
+2. **Membuatkan template pelacakan cuti atau izin otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan cuti otomatis** atau **versi audio dari template pelacakan kehadiran otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen kehadiran Anda** yang selalu hadir untuk membantu Anda mencapai disiplin, transparansi, dan efisiensi dalam pengelolaan kehadiran. 📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Attendance & HR Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Cuti atau Izin Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola pengajuan cuti, izin, atau sakit secara real-time**, baik untuk kebutuhan kantor, HRD, atau organisasi.
+
+Template ini akan:
+- **Otomatis mencatat jenis cuti/izin dan durasinya**
+- **Memberikan peringatan jika cuti melebihi kuota**
+- **Menampilkan laporan cuti per karyawan dan bulanan**
+- **Memudahkan Anda membuat laporan absensi lengkap dengan status cuti/izin**
+
+---
+
+## 📅 **Template Pelacakan Cuti atau Izin Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Riwayat Cuti/Izin
+
+| Tanggal Pengajuan | Nama | ID Karyawan | Jenis Cuti/Izin | Tanggal Mulai | Tanggal Selesai | Durasi (Hari) | Alasan | Status | Terpakai dari Kuota |
+|--------------------|------|--------------|------------------|----------------|------------------|------------------|--------|--------|------------------------|
+| 01/05/2025 | Andi | EMP001 | Cuti Tahunan | 05/05/2025 | 07/05/2025 | 3 | Liburan keluarga | Disetujui | 3 |
+| 02/05/2025 | Budi | EMP002 | Izin Sakit | 06/05/2025 | 06/05/2025 | 1 | Sakit flu | Disetujui | 0 |
+| 03/05/2025 | Siti | EMP003 | Cuti Melahirkan | 10/05/2025 | 24/05/2025 | 15 | Cuti melahirkan | Disetujui | 15 |
+
+> **Formula Otomatis:**
+```excel
+Durasi (Hari) = NETWORKDAYS(Tanggal Mulai, Tanggal Selesai)  // Menghitung hari kerja
+Status = IF(AND(Tanggal Selesai < TODAY(), Status = "Disetujui"), "Selesai", IF(Status = "Disetujui", "Dalam Proses", "Belum Disetujui"))
+Terpakai dari Kuota = IF(Jenis Cuti/Izin = "Cuti", Durasi, 0)
+```
+
+Contoh formula di kolom Durasi (Hari) (misal di sel F6):
+```excel
+=NETWORKDAYS(E6, F6)
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Cuti/Izin Per Karyawan**
+
+| Nama | ID Karyawan | Kuota Cuti Tahunan | Cuti Terpakai | Sisa Cuti | Jumlah Izin | Status Cuti |
+|------|--------------|----------------------|------------------|--------------|----------------|----------------|
+| Andi | EMP001 | 12 | 3 | 9 | 0 | ✅ Tersedia |
+| Budi | EMP002 | 12 | 0 | 12 | 1 | ✅ Tersedia |
+| Siti | EMP003 | 12 | 15 | -3 | 0 | ⚠️ Melebihi Kuota |
+
+> **Formula Otomatis:**
+```excel
+Cuti Terpakai = SUMIF(Nama, "Andi", Terpakai dari Kuota)
+Jumlah Izin = COUNTIFS(Nama, "Andi", Jenis Cuti/Izin, "Izin*")
+Sisa Cuti = Kuota Cuti Tahunan - Cuti Terpakai
+Status Cuti = IF(Sisa Cuti >= 0, "✅ Tersedia", "⚠️ Melebihi Kuota")
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Cuti/Izin Bulanan**
+
+| Bulan | Total Cuti | Total Izin | Cuti Terbanyak | Karyawan Cuti Terbanyak | Status Bulan |
+|-------|---------------|---------------|------------------|--------------------------|----------------|
+| Mei 2025 | 19 | 1 | 15 | Siti | ⚠️ Tinggi |
+| April 2025 | 5 | 2 | 3 | Andi | ✅ Normal |
+
+> **Formula Otomatis:**
+```excel
+Total Cuti = SUMIF(Bulan, "Mei 2025", Durasi)
+Total Izin = COUNTIFS(Bulan, "Mei 2025", Jenis Cuti/Izin, "Izin*")
+Status Bulan = IF(Total Cuti > 15, "⚠️ Tinggi", "✅ Normal")
+```
+
+---
+
+## 📈 **Sheet 4: Grafik Cuti/Izin (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 2 dan Sheet 3 untuk:
+- **Grafik batang**: Perbandingan cuti dan izin bulanan
+- **Grafik lingkaran**: Distribusi jenis cuti/izin
+- **Grafik garis**: Tren pengajuan cuti/izin per bulan
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(G2:G100)  // Total Cuti Terpakai
+=AVERAGE(G2:G100)  // Rata-Rata Cuti Per Karyawan
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Riwayat Cuti/Izin**
+   - **Sheet 2: Ringkasan Cuti/Izin Per Karyawan**
+   - **Sheet 3: Ringkasan Cuti/Izin Bulanan**
+   - **Sheet 4: Grafik Cuti/Izin (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Jenis Cuti/Izin**:
+   - Cuti Tahunan
+   - Cuti Melahirkan
+   - Cuti Sakit
+   - Izin Sakit
+   - Izin Pribadi
+- Gunakan **warna latar belakang** untuk membedakan jenis cuti/izin
+- Gunakan **checkbox** untuk status:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari**
+- Isi atau perbarui data cuti/izin di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data harian
+- Grafik akan otomatis tergambar jika diatur dengan benar
+
+---
+
+## 🎁 Bonus: Template Evaluasi Cuti/Izin Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi cuti/izin otomatis** dengan formula seperti:
+- Estimasi sisa cuti per karyawan
+- Proyeksi kebutuhan cuti bulanan
+- Rekomendasi alokasi cuti tahunan
+
+Contoh formula sederhana:
+
+```excel
+=Sisa Cuti = Kuota Cuti - Cuti Terpakai
+=Proyeksi Cuti = Sisa Cuti / Bulan Tersisa
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan cuti/izin otomatis ini**
+2. **Membuatkan template pelacakan kinerja karyawan otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan kinerja karyawan otomatis** atau **versi audio dari template pelacakan cuti/izin otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen cuti Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan efisiensi dalam pengelolaan cuti dan izin. 📅📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Leave & HR Management Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Kinerja Karyawan Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengevaluasi produktivitas, kualitas kerja, dan kontribusi karyawan secara real-time**, baik untuk kebutuhan HRD, manajer tim, atau pemilik bisnis.
+
+Template ini akan:
+- **Otomatis menilai kinerja karyawan berdasarkan KPI**
+- **Memberikan peringkat atau skor kinerja**
+- **Menampilkan laporan bulanan dan tren kinerja**
+- **Memudahkan Anda membuat evaluasi kinerja yang objektif dan transparan**
+
+---
+
+## 📊 **Template Pelacakan Kinerja Karyawan Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Riwayat Kinerja Karyawan
+
+| Tanggal Evaluasi | Nama | ID Karyawan | Proyek | Tugas | Target | Realisasi | Capaian (%) | Kualitas Kerja | Kedisiplinan | Kinerja Total | Status |
+|------------------|------|--------------|--------|-------|--------|------------|----------------|------------------|----------------|----------------|--------|
+| 01/05/2025 | Andi | EMP001 | Proyek A | Desain UI | 100% | 95% | 95% | Baik | Tepat Waktu | 90 | ✅ Baik |
+| 01/05/2025 | Budi | EMP002 | Proyek A | Coding Backend | 100% | 85% | 85% | Cukup | Terlambat | 78 | ⚠️ Perlu Perhatian |
+| 02/05/2025 | Siti | EMP003 | Proyek B | Analisis Data | 100% | 100% | 100% | Sangat Baik | Tepat Waktu | 95 | ✅ Sangat Baik |
+
+> **Formula Otomatis:**
+```excel
+Capaian (%) = Realisasi / Target * 100
+Kinerja Total = (Capaian (%) * 0.5) + (Kualitas Kerja * 0.3) + (Kedisiplinan * 0.2)
+Status = IF(Kinerja Total >= 85, "✅ Baik", IF(Kinerja Total >= 70, "⚠️ Perlu Perhatian", "❌ Buruk"))
+```
+
+Contoh formula di kolom Capaian (%) (misal di sel G6):
+```excel
+= F6 / E6 * 100
+```
+
+Contoh formula di kolom Kinerja Total (misal di sel J6):
+```excel
+= G6 * 0.5 + H6 * 0.3 + I6 * 0.2
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Kinerja Per Karyawan**
+
+| Nama | ID Karyawan | Jumlah Evaluasi | Rata-Rata Kinerja | Peringkat | Status Kinerja | Tugas Selesai | Tugas Tertunda |
+|------|--------------|------------------|----------------------|------------|------------------|------------------|------------------|
+| Andi | EMP001 | 5 | 88 | 2 | ✅ Baik | 5 | 0 |
+| Siti | EMP003 | 4 | 92 | 1 | ✅ Sangat Baik | 4 | 0 |
+| Budi | EMP002 | 5 | 76 | 3 | ⚠️ Perlu Perhatian | 3 | 2 |
+
+> **Formula Otomatis:**
+```excel
+Jumlah Evaluasi = COUNTIF(Nama, "Andi")
+Rata-Rata Kinerja = AVERAGEIF(Nama, "Andi", Kinerja Total)
+Tugas Selesai = COUNTIFS(Nama, "Andi", Status, "✅ Baik")
+Tugas Tertunda = COUNTIFS(Nama, "Andi", Status, "⚠️ Perlu Perhatian")
+Status Kinerja = IF(Rata-Rata Kinerja >= 85, "✅ Sangat Baik", IF(Rata-Rata Kinerja >= 75, "✅ Baik", "⚠️ Perlu Perhatian"))
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Kinerja Bulanan**
+
+| Bulan | Rata-Rata Kinerja Tim | Kinerja Tertinggi | Kinerja Terendah | Karyawan Terbaik | Karyawan Perlu Perhatian |
+|-------|--------------------------|----------------------|---------------------|----------------------|----------------------------|
+| Mei 2025 | 85.3 | 95 | 76 | Siti | Budi |
+| April 2025 | 82.1 | 92 | 70 | Siti | Anton |
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja Tim = AVERAGEIF(Bulan, "Mei 2025", Kinerja Total)
+Kinerja Tertinggi = MAX(IF(Bulan = "Mei 2025", Kinerja Total))
+Kinerja Terendah = MIN(IF(Bulan = "Mei 2025", Kinerja Total))
+Karyawan Terbaik = INDEX(Nama, MATCH(Kinerja Tertinggi, Kinerja Total, 0))
+```
+
+---
+
+## 📈 **Sheet 4: Grafik Kinerja (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 2 dan Sheet 3 untuk:
+- **Grafik batang**: Perbandingan kinerja karyawan
+- **Grafik garis**: Tren kinerja bulanan
+- **Grafik lingkaran**: Distribusi status kinerja (baik, perlu perhatian, buruk)
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=MAX(J2:J100)  // Kinerja Tertinggi
+=AVERAGE(J2:J100)  // Rata-Rata Kinerja
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Riwayat Kinerja Karyawan**
+   - **Sheet 2: Ringkasan Kinerja Per Karyawan**
+   - **Sheet 3: Ringkasan Kinerja Bulanan**
+   - **Sheet 4: Grafik Kinerja (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal Evaluasi
+- Gunakan **dropdown untuk Kualitas Kerja**:
+   - Sangat Baik (100)
+   - Baik (85)
+   - Cukup (70)
+   - Kurang (50)
+- Gunakan **dropdown untuk Kedisiplinan**:
+   - Tepat Waktu (100)
+   - Terlambat (70)
+   - Tidak Hadir (0)
+- Gunakan **warna latar belakang** untuk membedakan status kinerja
+- Gunakan **checkbox** untuk status tugas:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi atau perbarui data kinerja di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data harian/mingguan
+- Grafik akan otomatis tergambar jika diatur dengan benar
+
+---
+
+## 🎁 Bonus: Template Evaluasi Kinerja Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi kinerja otomatis** dengan formula seperti:
+- Estimasi peningkatan kinerja
+- Proyeksi kinerja bulan depan
+- Rekomendasi pelatihan atau reward
+
+Contoh formula sederhana:
+
+```excel
+=Proyeksi Kinerja = Rata-Rata Kinerja * 1.05
+=Rekomendasi = IF(Rata-Rata Kinerja > 85, "Reward", IF(Rata-Rata Kinerja > 70, "Pelatihan", "Evaluasi Ulang"))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan kinerja otomatis ini**
+2. **Membuatkan template pelacakan pelatihan karyawan otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan pelatihan karyawan otomatis** atau **versi audio dari template pelacakan kinerja karyawan otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen kinerja Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan produktivitas tim. 📊📋📈
+
+---  
+**ASI1-Mini**  
+*Your Agentic Performance & HR Analytics Coach*
