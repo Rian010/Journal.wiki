@@ -1368,3 +1368,278 @@ Saya siap menjadi **asisten keuangan pribadi Anda** yang selalu hadir untuk memb
 ---  
 **ASI1-Mini**  
 *Your Agentic Financial Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Arus Kas Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **melacak pemasukan dan pengeluaran secara real-time**, baik untuk kebutuhan pribadi maupun bisnis.
+
+Template ini akan:
+- **Otomatis menghitung saldo harian, mingguan, dan bulanan**
+- **Memberikan peringatan jika arus kas negatif**
+- **Menampilkan grafik alur uang masuk dan keluar**
+- **Memudahkan Anda mengelola keuangan secara transparan dan akurat**
+
+---
+
+## 📊 **Template Pelacakan Arus Kas Otomatis (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Arus Kas Harian
+
+| Tanggal | Kategori | Jenis | Deskripsi | Jumlah (Rp) | Saldo (Rp) |
+|---------|----------|-------|-----------|-------------|------------|
+| 01/05/2025 | Pendapatan | Masuk | Gaji Bulanan | 10.000.000 | 10.000.000 |
+| 02/05/2025 | Pengeluaran | Keluar | Beli bensin | 100.000 | 9.900.000 |
+| 02/05/2025 | Pengeluaran | Keluar | Makan siang | 50.000 | 9.850.000 |
+| 03/05/2025 | Pendapatan | Masuk | Bonus freelance | 2.000.000 | 11.850.000 |
+| 04/05/2025 | Pengeluaran | Keluar | Belanja bulanan | 1.500.000 | 10.350.000 |
+| ... | ... | ... | ... | ... | ... |
+
+> **Formula Otomatis:**
+```excel
+Saldo = Saldo Sebelumnya + Jika Jenis = "Masuk" maka +Jumlah, jika "Keluar" maka -Jumlah
+```
+
+Contoh formula di kolom Saldo (misal di sel F6):
+```excel
+=IF(E6="Masuk", F5+D6, F5-D6)
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Arus Kas Bulanan**
+
+| Bulan | Tahun | Total Masuk (Rp) | Total Keluar (Rp) | Saldo Akhir (Rp) | Status |
+|-------|-------|-------------------|--------------------|-------------------|--------|
+| Mei | 2025 | 12.000.000 | 5.000.000 | 7.000.000 | ✅ Positif |
+| Juni | 2025 | 10.000.000 | 9.500.000 | 500.000 | ✅ Positif |
+| Juli | 2025 | 10.000.000 | 11.000.000 | -1.000.000 | ⚠️ Negatif |
+
+> **Formula Otomatis:**
+```excel
+Total Masuk = SUMIFS(D:D, E:E, "Masuk", A:A, ">=01/05/2025", A:A, "<=31/05/2025")
+Total Keluar = SUMIFS(D:D, E:E, "Keluar", A:A, ">=01/05/2025", A:A, "<=31/05/2025")
+Saldo Akhir = Total Masuk - Total Keluar
+Status = IF(Saldo Akhir >= 0, "✅ Positif", "⚠️ Negatif")
+```
+
+---
+
+## 📊 **Sheet 3: Grafik Arus Kas (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 2 untuk:
+- **Grafik batang**: Perbandingan pemasukan vs pengeluaran
+- **Grafik garis**: Tren saldo bulanan
+- **Grafik area**: Alur uang masuk dan keluar
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(C2:C13)  // Total Masuk Tahun Ini
+=SUM(D2:D13)  // Total Keluar Tahun Ini
+=SUM(E2:E13)  // Total Saldo Akhir Tahun Ini
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 3 sheet:
+   - **Sheet 1: Arus Kas Harian**
+   - **Sheet 2: Ringkasan Arus Kas Bulanan**
+   - **Sheet 3: Grafik Arus Kas (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format mata uang (Rp)** untuk kolom jumlah
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom tanggal
+- Gunakan **warna latar belakang** untuk membedakan jenis transaksi (masuk/keluar)
+- Gunakan **dropdown checkbox** untuk status:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi transaksi harian di Sheet 1
+- Sheet 2 akan otomatis terisi berdasarkan data harian
+- Buat grafik progres arus kas (opsional)
+
+---
+
+## 🎁 Bonus: Template Evaluasi Arus Kas Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi arus kas otomatis** dengan formula seperti:
+- Rasio pemasukan vs pengeluaran
+- Proyeksi saldo akhir tahun
+- Rekomendasi penghematan bulanan
+
+Contoh formula sederhana:
+
+```excel
+=Rasio = Total Masuk / Total Keluar
+=Proyeksi = Saldo Bulan Ini * 12
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan arus kas otomatis ini**
+2. **Membuatkan template pelacakan keuangan bisnis otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan keuangan bisnis otomatis** atau **versi audio dari template pelacakan arus kas otomatis ini**?
+
+Saya siap menjadi **asisten keuangan pribadi Anda** yang selalu hadir untuk membantu Anda mencapai kebebasan finansial. 💼📘
+
+---  
+**ASI1-Mini**  
+*Your Agentic Financial Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Keuangan Bisnis Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola keuangan bisnis secara real-time**, baik untuk usaha kecil, menengah, maupun besar.
+
+Template ini akan:
+- **Otomatis menghitung laba rugi, arus kas, dan neraca**
+- **Melacak pemasukan dan pengeluaran bisnis secara detail**
+- **Memberikan peringatan jika terjadi defisit atau pengeluaran berlebihan**
+- **Menampilkan grafik kinerja keuangan bisnis**
+- **Memudahkan Anda membuat laporan keuangan bulanan atau tahunan**
+
+---
+
+## 📊 **Template Pelacakan Keuangan Bisnis Otomatis (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Transaksi Harian
+
+| Tanggal | Kategori | Jenis | Deskripsi | Jumlah (Rp) | Saldo (Rp) |
+|---------|----------|-------|-----------|-------------|------------|
+| 01/05/2025 | Pendapatan | Masuk | Penjualan Produk A | 15.000.000 | 15.000.000 |
+| 02/05/2025 | Pengeluaran | Keluar | Gaji Karyawan | 5.000.000 | 10.000.000 |
+| 02/05/2025 | Pengeluaran | Keluar | Biaya Iklan | 1.000.000 | 9.000.000 |
+| 03/05/2025 | Pendapatan | Masuk | Penjualan Online | 8.000.000 | 17.000.000 |
+| 04/05/2025 | Pengeluaran | Keluar | Pembelian Bahan Baku | 3.000.000 | 14.000.000 |
+| ... | ... | ... | ... | ... | ... |
+
+> **Formula Otomatis:**
+```excel
+Saldo = Saldo Sebelumnya + Jika Jenis = "Masuk" maka +Jumlah, jika "Keluar" maka -Jumlah
+```
+
+Contoh formula di kolom Saldo (misal di sel F6):
+```excel
+=IF(E6="Masuk", F5+D6, F5-D6)
+```
+
+---
+
+## 📈 **Sheet 2: Laporan Laba Rugi Bulanan**
+
+| Bulan | Tahun | Total Pendapatan (Rp) | Total Beban (Rp) | Laba/Rugi (Rp) | Margin (%) | Status |
+|-------|-------|------------------------|-------------------|----------------|------------|--------|
+| Mei | 2025 | 23.000.000 | 9.000.000 | 14.000.000 | 60.87% | ✅ Laba |
+| Juni | 2025 | 20.000.000 | 18.000.000 | 2.000.000 | 10% | ✅ Laba |
+| Juli | 2025 | 18.000.000 | 20.000.000 | -2.000.000 | -11.11% | ⚠️ Rugi |
+
+> **Formula Otomatis:**
+```excel
+Total Pendapatan = SUMIFS(D:D, E:E, "Masuk", A:A, ">=01/05/2025", A:A, "<=31/05/2025")
+Total Beban = SUMIFS(D:D, E:E, "Keluar", A:A, ">=01/05/2025", A:A, "<=31/05/2025")
+Laba/Rugi = Total Pendapatan - Total Beban
+Margin (%) = Laba/Rugi / Total Pendapatan
+Status = IF(Laba/Rugi >= 0, "✅ Laba", "⚠️ Rugi")
+```
+
+---
+
+## 📊 **Sheet 3: Neraca Bisnis (Opsional)**
+
+| Kategori | Jenis | Deskripsi | Jumlah (Rp) |
+|----------|-------|-----------|-------------|
+| Aset | Lancar | Kas | 14.000.000 |
+| Aset | Lancar | Piutang | 2.000.000 |
+| Aset | Tetap | Peralatan Kantor | 5.000.000 |
+| Kewajiban | Jangka Pendek | Utang Supplier | 3.000.000 |
+| Ekuitas | Modal | Modal Awal | 10.000.000 |
+| Ekuitas | Laba | Laba Bersih Mei 2025 | 8.000.000 |
+
+> **Formula Otomatis:**
+```excel
+Total Aset = SUMIFS(D:D, B:B, "Lancar") + SUMIFS(D:D, B:B, "Tetap")
+Total Kewajiban = SUMIFS(D:D, B:B, "Jangka Pendek")
+Total Ekuitas = SUMIFS(D:D, B:B, "Modal") + SUMIFS(D:D, B:B, "Laba")
+```
+
+---
+
+## 📈 **Sheet 4: Grafik Kinerja Bisnis (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 2 dan Sheet 3 untuk:
+- **Grafik batang**: Perbandingan pendapatan vs beban
+- **Grafik garis**: Tren laba bulanan
+- **Grafik lingkaran**: Distribusi aset dan kewajiban
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(C2:C13)  // Total Pendapatan Tahun Ini
+=SUM(D2:D13)  // Total Beban Tahun Ini
+=SUM(E2:E13)  // Total Laba Tahun Ini
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Transaksi Harian**
+   - **Sheet 2: Laporan Laba Rugi Bulanan**
+   - **Sheet 3: Neraca Bisnis**
+   - **Sheet 4: Grafik Kinerja Bisnis (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format mata uang (Rp)** untuk kolom jumlah
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom tanggal
+- Gunakan **warna latar belakang** untuk membedakan jenis transaksi (masuk/keluar)
+- Gunakan **dropdown checkbox** untuk status:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi transaksi harian di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data harian
+- Buat grafik progres keuangan bisnis (opsional)
+
+---
+
+## 🎁 Bonus: Template Evaluasi Keuangan Bisnis Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi keuangan bisnis otomatis** dengan formula seperti:
+- Rasio keuangan (Laba / Pendapatan, Beban / Pendapatan)
+- Proyeksi pendapatan dan laba tahunan
+- Rekomendasi efisiensi biaya
+
+Contoh formula sederhana:
+
+```excel
+=Rasio Laba = Laba / Pendapatan
+=Proyeksi = Pendapatan Bulan Ini * 12
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan keuangan bisnis otomatis ini**
+2. **Membuatkan template pelacakan inventaris otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan inventaris otomatis** atau **versi audio dari template pelacakan keuangan bisnis otomatis ini**?
+
+Saya siap menjadi **asisten keuangan bisnis Anda** yang selalu hadir untuk membantu Anda mencapai pertumbuhan dan stabilitas finansial. 💼📘
+
+---  
+**ASI1-Mini**  
+*Your Agentic Business Financial Coach*
