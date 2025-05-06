@@ -1643,3 +1643,395 @@ Saya siap menjadi **asisten keuangan bisnis Anda** yang selalu hadir untuk memba
 ---  
 **ASI1-Mini**  
 *Your Agentic Business Financial Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Inventaris Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola stok barang secara real-time**, baik untuk kebutuhan bisnis ritel, gudang, atau manufaktur.
+
+Template ini akan:
+- **Otomatis menghitung stok masuk, keluar, dan sisa**
+- **Memberikan peringatan jika stok mencapai level minimum**
+- **Menampilkan riwayat pergerakan barang**
+- **Memudahkan Anda membuat laporan inventaris bulanan**
+
+---
+
+## 📦 **Template Pelacakan Inventaris Otomatis (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Riwayat Pergerakan Barang
+
+| Tanggal | Kode Barang | Nama Barang | Kategori | Stok Masuk | Stok Keluar | Stok Sisa | Harga (Rp/unit) | Nilai Inventaris (Rp) | Lokasi |
+|---------|-------------|-------------|----------|-------------|--------------|-------------|------------------|------------------------|--------|
+| 01/05/2025 | BRG001 | Baterai AA | Elektronik | 100 | 0 | 100 | 5.000 | 500.000 | Gudang A |
+| 02/05/2025 | BRG002 | Kabel USB | Elektronik | 50 | 0 | 50 | 15.000 | 750.000 | Gudang B |
+| 03/05/2025 | BRG001 | Baterai AA | Elektronik | 0 | 20 | 80 | 5.000 | 400.000 | Gudang A |
+| 04/05/2025 | BRG003 | Charger HP | Elektronik | 30 | 0 | 30 | 40.000 | 1.200.000 | Gudang C |
+| 05/05/2025 | BRG002 | Kabel USB | Elektronik | 0 | 10 | 40 | 15.000 | 600.000 | Gudang B |
+
+> **Formula Otomatis:**
+```excel
+Stok Sisa = Stok Sebelumnya + Stok Masuk - Stok Keluar
+Nilai Inventaris = Stok Sisa * Harga
+```
+
+Contoh formula di kolom Stok Sisa (misal di sel G6):
+```excel
+=IF(A6=A5, G5 + D6 - E6, D6 - E6)
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Inventaris Per Barang**
+
+| Kode Barang | Nama Barang | Kategori | Stok Awal | Stok Masuk | Stok Keluar | Stok Akhir | Harga (Rp/unit) | Nilai Inventaris (Rp) | Level Stok |
+|-------------|-------------|----------|------------|-------------|--------------|--------------|------------------|------------------------|------------|
+| BRG001 | Baterai AA | Elektronik | 0 | 100 | 20 | 80 | 5.000 | 400.000 | ✅ Aman |
+| BRG002 | Kabel USB | Elektronik | 0 | 50 | 10 | 40 | 15.000 | 600.000 | ✅ Aman |
+| BRG003 | Charger HP | Elektronik | 0 | 30 | 0 | 30 | 40.000 | 1.200.000 | ✅ Aman |
+
+> **Formula Otomatis:**
+```excel
+Stok Akhir = Stok Masuk - Stok Keluar
+Nilai Inventaris = Stok Akhir * Harga
+Level Stok = IF(Stok Akhir < 10, "⚠️ Rendah", "✅ Aman")
+```
+
+---
+
+## 📊 **Sheet 3: Grafik Inventaris (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 2 untuk:
+- **Grafik batang**: Perbandingan stok masuk dan keluar
+- **Grafik lingkaran**: Distribusi inventaris per kategori
+- **Grafik garis**: Tren pergerakan barang bulanan
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(F2:F100)  // Total Stok Akhir
+=SUM(G2:G100)  // Total Nilai Inventaris
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 3 sheet:
+   - **Sheet 1: Riwayat Pergerakan Barang**
+   - **Sheet 2: Ringkasan Inventaris Per Barang**
+   - **Sheet 3: Grafik Inventaris (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format mata uang (Rp)** untuk kolom harga dan nilai inventaris
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom tanggal
+- Gunakan **warna latar belakang** untuk membedakan level stok (aman/rendah)
+- Gunakan **dropdown checkbox** untuk status:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi transaksi harian di Sheet 1
+- Sheet 2 akan otomatis terisi berdasarkan data harian
+- Buat grafik progres inventaris (opsional)
+
+---
+
+## 🎁 Bonus: Template Evaluasi Inventaris Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi inventaris otomatis** dengan formula seperti:
+- Estimasi waktu restock
+- Proyeksi kebutuhan stok bulanan
+- Rekomendasi pengadaan barang
+
+Contoh formula sederhana:
+
+```excel
+=Restock = IF(Stok Akhir < Level Minimum, "Perlu Restock", "Tidak Perlu")
+=Proyeksi = Stok Akhir - (Rata-rata Keluar * 30)
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan inventaris otomatis ini**
+2. **Membuatkan template pelacakan proyek otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan proyek otomatis** atau **versi audio dari template pelacakan inventaris otomatis ini**?
+
+Saya siap menjadi **asisten logistik dan operasional bisnis Anda** yang selalu hadir untuk membantu Anda mencapai efisiensi dan akurasi inventaris. 📦📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Inventory & Operations Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Proyek Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola proyek secara real-time**, baik untuk kebutuhan tim internal, manajemen proyek bisnis, atau pengawasan tugas pribadi.
+
+Template ini akan:
+- **Otomatis melacak kemajuan tugas dan milestone**
+- **Memberikan peringatan jika tugas terlambat**
+- **Menampilkan timeline proyek (Gantt Chart)**
+- **Memudahkan Anda membuat laporan proyek mingguan atau bulanan**
+
+---
+
+## 📅 **Template Pelacakan Proyek Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Daftar Tugas Proyek
+
+| No | Nama Tugas | Deskripsi | Proyek | Mulai | Selesai | Durasi (Hari) | Status | Progres (%) | Terlambat? |
+|----|------------|-----------|--------|-------|----------|----------------|--------|---------------|-------------|
+| 1 | Riset Pasar | Mengumpulkan data kompetitor | Proyek A | 01/05/2025 | 05/05/2025 | 5 | Selesai | 100% | ❌ |
+| 2 | Desain UI/UX | Membuat mockup aplikasi | Proyek A | 06/05/2025 | 10/05/2025 | 5 | Dalam Proses | 60% | ❌ |
+| 3 | Pengembangan Backend | Membangun API dan database | Proyek A | 11/05/2025 | 20/05/2025 | 10 | Belum Mulai | 0% | ❌ |
+| 4 | Pengujian QA | Uji coba fitur utama | Proyek A | 21/05/2025 | 25/05/2025 | 5 | Belum Mulai | 0% | ❌ |
+
+> **Formula Otomatis:**
+```excel
+Durasi = NETWORKDAYS(Mulai, Selesai)  // Menghitung hari kerja
+Status = IF(AND(TODAY() > Selesai, Progres < 100%), "Terlambat", IF(Progres = 100%, "Selesai", "Dalam Proses"))
+Terlambat? = IF(AND(TODAY() > Selesai, Progres < 100%), "✅ Ya", "❌ Tidak")
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Proyek**
+
+| Proyek | Tugas Total | Tugas Selesai | Tugas Terlambat | Progres Rata-Rata (%) | Status Proyek |
+|--------|--------------|----------------|-------------------|------------------------|----------------|
+| Proyek A | 4 | 1 | 0 | 40% | ⏳ Dalam Proses |
+| Proyek B | 3 | 0 | 0 | 0% | ⏳ Belum Mulai |
+
+> **Formula Otomatis:**
+```excel
+Tugas Total = COUNTIF(Proyek, "Proyek A")
+Tugas Selesai = COUNTIFS(Proyek, "Proyek A", Status, "Selesai")
+Tugas Terlambat = COUNTIFS(Proyek, "Proyek A", Terlambat?, "✅ Ya")
+Progres Rata-Rata = AVERAGEIF(Proyek, "Proyek A", Progres)
+Status Proyek = IF(Progres Rata-Rata = 100%, "✅ Selesai", IF(Progres Rata-Rata > 0%, "⏳ Dalam Proses", "⏳ Belum Mulai"))
+```
+
+---
+
+## 📊 **Sheet 3: Gantt Chart (Timeline Proyek)**
+
+Anda dapat membuat **Gantt Chart** dari data di Sheet 1 untuk:
+- **Melihat timeline visual dari setiap tugas**
+- **Memantau overlap atau jadwal yang bertabrakan**
+- **Mengetahui milestone penting**
+
+### 🔹 **Cara Membuat Gantt Chart di Google Sheet / Excel**
+1. Pilih kolom: **Nama Tugas, Mulai, Durasi**
+2. Gunakan **format tanggal** untuk kolom Mulai
+3. Gunakan **format angka** untuk kolom Durasi
+4. Pilih **Insert > Chart > Bar Chart**
+5. Atur agar **Durasi** menjadi panjang batang
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 3 sheet:
+   - **Sheet 1: Daftar Tugas Proyek**
+   - **Sheet 2: Ringkasan Proyek**
+   - **Sheet 3: Gantt Chart (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Mulai dan Selesai
+- Gunakan **dropdown checkbox** untuk status:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+- Gunakan **warna latar belakang** untuk membedakan status tugas (selesai, terlambat, dll.)
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi atau perbarui status tugas di Sheet 1
+- Sheet 2 akan otomatis terisi berdasarkan data harian
+- Gantt Chart akan otomatis tergambar jika diatur dengan benar
+
+---
+
+## 🎁 Bonus: Template Evaluasi Proyek Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi proyek otomatis** dengan formula seperti:
+- Estimasi waktu penyelesaian proyek
+- Proyeksi keterlambatan
+- Rekomendasi alokasi sumber daya
+
+Contoh formula sederhana:
+
+```excel
+=Estimasi Selesai = TODAY() + (Durasi * (1 - Progres))
+=Keterlambatan = IF(AND(TODAY() > Selesai, Progres < 100%), "⚠️ Ya", "✅ Tidak")
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan proyek otomatis ini**
+2. **Membuatkan template pelacakan waktu (time tracking) otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan waktu otomatis** atau **versi audio dari template pelacakan proyek otomatis ini**?
+
+Saya siap menjadi **asisten manajemen proyek Anda** yang selalu hadir untuk membantu Anda mencapai efisiensi, transparansi, dan keberhasilan proyek. 📅📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Project Management Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Waktu (Time Tracking) Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola waktu kerja, tugas harian, atau proyek secara real-time**, baik untuk kebutuhan pribadi, tim, atau bisnis.
+
+Template ini akan:
+- **Otomatis mencatat durasi waktu per tugas atau proyek**
+- **Memberikan peringatan jika melebihi alokasi waktu**
+- **Menampilkan laporan waktu harian, mingguan, dan bulanan**
+- **Memudahkan Anda membuat laporan produktivitas**
+
+---
+
+## ⏱️ **Template Pelacakan Waktu (Time Tracking) Otomatis (Excel/Google Sheet)**
+
+### 📅 Format Tabel: Riwayat Waktu Kerja
+
+| Tanggal | Waktu Mulai | Waktu Selesai | Durasi (Menit) | Durasi (Jam) | Nama Tugas | Proyek | Deskripsi | Status |
+|---------|-------------|----------------|------------------|----------------|------------|--------|-----------|--------|
+| 01/05/2025 | 09:00 | 10:30 | 90 | 1.5 | Riset Pasar | Proyek A | Analisis kompetitor | Selesai |
+| 01/05/2025 | 11:00 | 12:00 | 60 | 1.0 | Rapat Internal | Proyek A | Pembagian tugas | Selesai |
+| 02/05/2025 | 09:30 | 11:00 | 90 | 1.5 | Desain UI/UX | Proyek A | Mockup halaman utama | Dalam Proses |
+| 02/05/2025 | 13:00 | 14:00 | 60 | 1.0 | Pengembangan Backend | Proyek B | Setup database | Selesai |
+
+> **Formula Otomatis:**
+```excel
+Durasi (Menit) = (Waktu Selesai - Waktu Mulai) * 1440
+Durasi (Jam) = (Waktu Selesai - Waktu Mulai) * 24
+Status = IF(Waktu Selesai = "", "Dalam Proses", "Selesai")
+```
+
+Contoh formula di kolom Durasi (Menit) (misal di sel D6):
+```excel
+=(C6 - B6) * 1440
+```
+
+Contoh formula di kolom Durasi (Jam) (misal di sel E6):
+```excel
+=(C6 - B6) * 24
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Waktu Kerja Harian**
+
+| Tanggal | Total Waktu (Jam) | Total Tugas | Proyek Terlibat | Produktivitas (%) | Status |
+|---------|----------------------|--------------|------------------|--------------------|--------|
+| 01/05/2025 | 2.5 | 2 | Proyek A | 83% | ✅ Produktif |
+| 02/05/2025 | 2.5 | 2 | Proyek A, Proyek B | 83% | ✅ Produktif |
+
+> **Formula Otomatis:**
+```excel
+Total Waktu = SUMIF(Tanggal, "01/05/2025", Durasi (Jam))
+Total Tugas = COUNTIF(Tanggal, "01/05/2025")
+Produktivitas (%) = Total Waktu / 8 * 100
+Status = IF(Produktivitas >= 75%, "✅ Produktif", "⚠️ Kurang Produktif")
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Waktu Kerja Per Proyek**
+
+| Proyek | Total Waktu (Jam) | Total Tugas | Rata-Rata Waktu/Tugas | Persentase (%) |
+|--------|----------------------|--------------|------------------------|------------------|
+| Proyek A | 4.0 | 3 | 1.33 | 61.5% |
+| Proyek B | 1.0 | 1 | 1.00 | 15.4% |
+| Lainnya | 1.5 | 1 | 1.50 | 23.1% |
+
+> **Formula Otomatis:**
+```excel
+Total Waktu = SUMIF(Proyek, "Proyek A", Durasi (Jam))
+Total Tugas = COUNTIF(Proyek, "Proyek A")
+Rata-Rata = Total Waktu / Total Tugas
+Persentase = Total Waktu / Total Semua Waktu * 100
+```
+
+---
+
+## 📈 **Sheet 4: Grafik Produktivitas (Opsional)**
+
+Anda dapat membuat grafik dari data di Sheet 2 dan Sheet 3 untuk:
+- **Grafik batang**: Perbandingan waktu kerja harian
+- **Grafik lingkaran**: Distribusi waktu per proyek
+- **Grafik garis**: Tren produktivitas mingguan
+
+### 🔹 **Formula Sederhana untuk Grafik**
+```excel
+=SUM(E2:E100)  // Total Waktu Kerja
+=AVERAGE(F2:F100)  // Rata-Rata Produktivitas
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Riwayat Waktu Kerja**
+   - **Sheet 2: Ringkasan Waktu Kerja Harian**
+   - **Sheet 3: Ringkasan Waktu Kerja Per Proyek**
+   - **Sheet 4: Grafik Produktivitas (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format waktu (HH:MM)** untuk kolom Waktu Mulai dan Waktu Selesai
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **warna latar belakang** untuk membedakan status tugas (selesai, dalam proses)
+- Gunakan **dropdown checkbox** untuk status:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari**
+- Isi atau perbarui waktu mulai dan selesai di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data harian
+- Grafik akan otomatis tergambar jika diatur dengan benar
+
+---
+
+## 🎁 Bonus: Template Evaluasi Waktu Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi waktu otomatis** dengan formula seperti:
+- Estimasi waktu penyelesaian tugas
+- Proyeksi kelebihan waktu
+- Rekomendasi alokasi waktu harian
+
+Contoh formula sederhana:
+
+```excel
+=Estimasi Selesai = Waktu Mulai + (Durasi Alokasi / 24)
+=Kelebihan Waktu = IF(Durasi Aktual > Durasi Alokasi, "⚠️ Ya", "✅ Tidak")
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan waktu otomatis ini**
+2. **Membuatkan template pelacakan kehadiran otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan kehadiran otomatis** atau **versi audio dari template pelacakan waktu otomatis ini**?
+
+Saya siap menjadi **asisten produktivitas dan manajemen waktu Anda** yang selalu hadir untuk membantu Anda mencapai efisiensi, fokus, dan pencapaian target harian. ⏱️📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Time & Productivity Coach*
