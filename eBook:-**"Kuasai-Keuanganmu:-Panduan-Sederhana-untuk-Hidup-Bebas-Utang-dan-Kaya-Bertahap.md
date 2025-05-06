@@ -2482,3 +2482,441 @@ Saya siap menjadi **asisten HR dan manajemen kinerja Anda** yang selalu hadir un
 ---  
 **ASI1-Mini**  
 *Your Agentic Performance & HR Analytics Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Pelatihan Karyawan Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola jadwal pelatihan, riwayat pelatihan, dan evaluasi kompetensi karyawan secara real-time**, baik untuk kebutuhan HRD, manajer SDM, atau tim pelatihan internal.
+
+Template ini akan:
+- **Otomatis mencatat riwayat pelatihan karyawan**
+- **Memberikan peringatan jika pelatihan akan kedaluwarsa**
+- **Menampilkan laporan pelatihan per karyawan dan per departemen**
+- **Memudahkan Anda membuat rencana pelatihan tahunan secara otomatis**
+
+---
+
+## 📚 **Template Pelacakan Pelatihan Karyawan Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Riwayat Pelatihan Karyawan
+
+| Tanggal Pelatihan | Nama Karyawan | ID Karyawan | Nama Pelatihan | Penyelenggara | Durasi (Jam) | Sertifikat | Tanggal Kadaluarsa | Status Pelatihan | Evaluasi Kinerja |
+|--------------------|----------------|----------------|------------------|------------------|------------------|--------------|------------------------|----------------------|----------------------|
+| 01/05/2025 | Andi | EMP001 | Pelatihan Leadership | HRD Internal | 8 | ✅ Ada | 01/05/2026 | ✅ Aktif | 88 |
+| 02/05/2025 | Budi | EMP002 | Pelatihan IT Security | Eksternal Vendor | 6 | ✅ Ada | 02/05/2026 | ✅ Aktif | 82 |
+| 03/05/2025 | Siti | EMP003 | Pelatihan Customer Service | HRD Internal | 4 | ✅ Ada | 03/05/2026 | ✅ Aktif | 90 |
+
+> **Formula Otomatis:**
+```excel
+Status Pelatihan = IF(TODAY() > Tanggal Kadaluarsa, "⚠️ Kadaluarsa", "✅ Aktif")
+Evaluasi Kinerja = IF(ISNUMBER(J6), J6, "")
+```
+
+Contoh formula di kolom Status Pelatihan (misal di sel J6):
+```excel
+=IF(TODAY() > K6, "⚠️ Kadaluarsa", "✅ Aktif")
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Pelatihan Per Karyawan**
+
+| Nama | ID Karyawan | Jumlah Pelatihan | Jam Pelatihan Total | Pelatihan Terakhir | Status Terakhir | Evaluasi Rata-Rata | Perlu Pelatihan Ulang? |
+|------|--------------|------------------|------------------------|----------------------|------------------|------------------------|--------------------------|
+| Andi | EMP001 | 5 | 36 | 01/05/2025 | ✅ Aktif | 86 | ❌ Tidak |
+| Budi | EMP002 | 3 | 18 | 02/05/2025 | ✅ Aktif | 80 | ❌ Tidak |
+| Siti | EMP003 | 4 | 20 | 03/05/2025 | ✅ Aktif | 89 | ❌ Tidak |
+
+> **Formula Otomatis:**
+```excel
+Jumlah Pelatihan = COUNTIF(Nama, "Andi")
+Jam Pelatihan Total = SUMIF(Nama, "Andi", Durasi)
+Evaluasi Rata-Rata = AVERAGEIF(Nama, "Andi", Evaluasi Kinerja)
+Perlu Pelatihan Ulang? = IF(AND(Status Terakhir = "⚠️ Kadaluarsa", Evaluasi Rata-Rata < 80), "✅ Ya", "❌ Tidak")
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Pelatihan Per Departemen**
+
+| Departemen | Jumlah Karyawan | Jumlah Pelatihan Total | Rata-Rata Jam Pelatihan | Pelatihan Terbanyak | Karyawan Terbanyak Pelatihan |
+|------------|------------------|--------------------------|----------------------------|--------------------------|----------------------------------|
+| IT | 10 | 45 | 4.5 | IT Security | Budi |
+| HRD | 5 | 20 | 4.0 | Leadership | Andi |
+| Customer Service | 8 | 32 | 4.0 | Customer Service | Siti |
+
+> **Formula Otomatis:**
+```excel
+Jumlah Pelatihan Total = SUMIF(Departemen, "IT", Durasi)
+Rata-Rata Jam Pelatihan = AVERAGEIF(Departemen, "IT", Durasi)
+Pelatihan Terbanyak = INDEX(Nama Pelatihan, MATCH(MAX(Jumlah Pelatihan), Jumlah Pelatihan, 0))
+```
+
+---
+
+## 📅 **Sheet 4: Jadwal Pelatihan Tahunan (Opsional)**
+
+| Bulan | Pelatihan | Departemen | Target Karyawan | Tanggal Mulai | Tanggal Selesai | Status Jadwal |
+|-------|------------|------------|------------------|------------------|------------------|------------------|
+| Mei 2025 | Leadership | Semua | 20 | 10/05/2025 | 12/05/2025 | ✅ Dijadwalkan |
+| Juni 2025 | IT Security | IT | 10 | 05/06/2025 | 07/06/2025 | ⚠️ Menunggu Konfirmasi |
+
+> **Formula Otomatis:**
+```excel
+Status Jadwal = IF(TODAY() > Tanggal Selesai, "✅ Selesai", IF(TODAY() >= Tanggal Mulai, "📅 Sedang Berlangsung", "⚠️ Menunggu"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Riwayat Pelatihan Karyawan**
+   - **Sheet 2: Ringkasan Pelatihan Per Karyawan**
+   - **Sheet 3: Ringkasan Pelatihan Per Departemen**
+   - **Sheet 4: Jadwal Pelatihan Tahunan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Nama Pelatihan**:
+   - Leadership
+   - IT Security
+   - Customer Service
+   - Compliance
+- Gunakan **dropdown untuk Status Pelatihan**:
+   - ✅ Aktif
+   - ⚠️ Kadaluarsa
+- Gunakan **warna latar belakang** untuk membedakan status pelatihan
+- Gunakan **checkbox** untuk sertifikat:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi atau perbarui data pelatihan di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data harian/mingguan
+- Sheet 4 akan otomatis menampilkan status jadwal pelatihan
+
+---
+
+## 🎁 Bonus: Template Evaluasi Pelatihan Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi pelatihan otomatis** dengan formula seperti:
+- Estimasi kebutuhan pelatihan ulang
+- Proyeksi peningkatan kinerja setelah pelatihan
+- Rekomendasi pelatihan berikutnya berdasarkan evaluasi
+
+Contoh formula sederhana:
+
+```excel
+=Rekomendasi Pelatihan = IF(Evaluasi Rata-Rata < 80, "Pelatihan Ulang", "Tidak Perlu")
+=Proyeksi Peningkatan = Evaluasi Rata-Rata * 1.1
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan pelatihan otomatis ini**
+2. **Membuatkan template pelacakan kompetensi atau sertifikasi karyawan otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan kompetensi karyawan otomatis** atau **versi audio dari template pelacakan pelatihan karyawan otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen pelatihan Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kompetensi tim. 📚📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Training & HR Development Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Kompetensi atau Sertifikasi Karyawan Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola riwayat sertifikasi, level kompetensi, dan kebutuhan pelatihan lanjutan secara real-time**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan organisasi.
+
+Template ini akan:
+- **Otomatis mencatat riwayat sertifikasi dan kompetensi karyawan**
+- **Memberikan peringatan jika sertifikasi akan kedaluwarsa**
+- **Menampilkan laporan kompetensi per karyawan dan per departemen**
+- **Memudahkan Anda membuat rencana pengembangan kompetensi tahunan secara otomatis**
+
+---
+
+## 📚 **Template Pelacakan Kompetensi atau Sertifikasi Karyawan Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Riwayat Kompetensi & Sertifikasi
+
+| Tanggal Sertifikasi | Nama Karyawan | ID Karyawan | Nama Kompetensi | Level | Penyelenggara | Tanggal Kadaluarsa | Status Sertifikasi | Evaluasi Terakhir | Catatan |
+|----------------------|----------------|----------------|------------------|--------|------------------|------------------------|----------------------|----------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Microsoft Excel | Advanced | Internal | 01/05/2026 | ✅ Aktif | 90 | Sertifikasi Internal |
+| 02/05/2025 | Budi | EMP002 | IT Security | Intermediate | Vendor Eksternal | 02/05/2026 | ✅ Aktif | 80 | ISO 27001 |
+| 03/05/2025 | Siti | EMP003 | Customer Service | Expert | Internal | 03/05/2026 | ✅ Aktif | 95 | Pelatihan CS Excellence |
+
+> **Formula Otomatis:**
+```excel
+Status Sertifikasi = IF(TODAY() > Tanggal Kadaluarsa, "⚠️ Kadaluarsa", "✅ Aktif")
+Evaluasi Terakhir = IF(ISNUMBER(F6), F6, "")
+```
+
+Contoh formula di kolom Status Sertifikasi (misal di sel G6):
+```excel
+=IF(TODAY() > F6, "⚠️ Kadaluarsa", "✅ Aktif")
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Kompetensi Per Karyawan**
+
+| Nama | ID Karyawan | Jumlah Kompetensi | Level Rata-Rata | Kompetensi Terakhir | Status Terakhir | Evaluasi Rata-Rata | Perlu Sertifikasi Ulang? |
+|------|--------------|------------------|------------------|----------------------|------------------|------------------------|--------------------------|
+| Andi | EMP001 | 5 | Advanced | Microsoft Excel | ✅ Aktif | 88 | ❌ Tidak |
+| Budi | EMP002 | 3 | Intermediate | IT Security | ✅ Aktif | 82 | ❌ Tidak |
+| Siti | EMP003 | 4 | Expert | Customer Service | ✅ Aktif | 90 | ❌ Tidak |
+
+> **Formula Otomatis:**
+```excel
+Jumlah Kompetensi = COUNTIF(Nama, "Andi")
+Evaluasi Rata-Rata = AVERAGEIF(Nama, "Andi", Evaluasi Terakhir)
+Perlu Sertifikasi Ulang? = IF(AND(Status Terakhir = "⚠️ Kadaluarsa", Evaluasi Rata-Rata < 85), "✅ Ya", "❌ Tidak")
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Kompetensi Per Departemen**
+
+| Departemen | Jumlah Karyawan | Jumlah Kompetensi Total | Level Rata-Rata | Kompetensi Terbanyak | Karyawan Terbanyak Kompetensi |
+|------------|------------------|--------------------------|------------------|--------------------------|----------------------------------|
+| IT | 10 | 45 | Intermediate | IT Security | Budi |
+| HRD | 5 | 20 | Advanced | Leadership | Andi |
+| Customer Service | 8 | 32 | Expert | Customer Service | Siti |
+
+> **Formula Otomatis:**
+```excel
+Jumlah Kompetensi Total = COUNTIF(Departemen, "IT")
+Level Rata-Rata = AVERAGEIF(Departemen, "IT", Level)
+Kompetensi Terbanyak = INDEX(Nama Kompetensi, MATCH(MAX(Jumlah Kompetensi), Jumlah Kompetensi, 0))
+```
+
+---
+
+## 📅 **Sheet 4: Jadwal Sertifikasi Tahunan (Opsional)**
+
+| Bulan | Kompetensi | Departemen | Target Karyawan | Tanggal Mulai | Tanggal Selesai | Status Jadwal |
+|-------|------------|------------|------------------|------------------|------------------|------------------|
+| Mei 2025 | Microsoft Excel | Semua | 20 | 10/05/2025 | 12/05/2025 | ✅ Dijadwalkan |
+| Juni 2025 | IT Security | IT | 10 | 05/06/2025 | 07/06/2025 | ⚠️ Menunggu Konfirmasi |
+
+> **Formula Otomatis:**
+```excel
+Status Jadwal = IF(TODAY() > Tanggal Selesai, "✅ Selesai", IF(TODAY() >= Tanggal Mulai, "📅 Sedang Berlangsung", "⚠️ Menunggu"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Riwayat Kompetensi & Sertifikasi**
+   - **Sheet 2: Ringkasan Kompetensi Per Karyawan**
+   - **Sheet 3: Ringkasan Kompetensi Per Departemen**
+   - **Sheet 4: Jadwal Sertifikasi Tahunan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Level Kompetensi**:
+   - Beginner
+   - Intermediate
+   - Advanced
+   - Expert
+- Gunakan **dropdown untuk Status Sertifikasi**:
+   - ✅ Aktif
+   - ⚠️ Kadaluarsa
+- Gunakan **warna latar belakang** untuk membedakan level kompetensi
+- Gunakan **checkbox** untuk sertifikat:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi atau perbarui data kompetensi di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data harian/mingguan
+- Sheet 4 akan otomatis menampilkan status jadwal sertifikasi
+
+---
+
+## 🎁 Bonus: Template Evaluasi Kompetensi Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi kompetensi otomatis** dengan formula seperti:
+- Estimasi kebutuhan sertifikasi ulang
+- Proyeksi peningkatan kompetensi setelah pelatihan
+- Rekomendasi kompetensi berikutnya berdasarkan evaluasi
+
+Contoh formula sederhana:
+
+```excel
+=Rekomendasi Kompetensi = IF(Evaluasi Rata-Rata < 85, "Sertifikasi Ulang", "Tidak Perlu")
+=Proyeksi Peningkatan = Evaluasi Rata-Rata * 1.1
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan kompetensi otomatis ini**
+2. **Membuatkan template pelacakan kenaikan jabatan atau promosi karyawan otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan kenaikan jabatan karyawan otomatis** atau **versi audio dari template pelacakan kompetensi karyawan otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen kompetensi Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas tim. 📚📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Competency & Certification Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Kenaikan Jabatan atau Promosi Karyawan Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola riwayat promosi, kriteria kenaikan jabatan, dan rencana pengembangan karier karyawan secara real-time**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan organisasi.
+
+Template ini akan:
+- **Otomatis mencatat riwayat promosi dan kenaikan jabatan**
+- **Memberikan rekomendasi promosi berdasarkan kinerja dan kompetensi**
+- **Menampilkan laporan promosi per karyawan dan per departemen**
+- **Memudahkan Anda membuat rencana suksesi dan pengembangan karier secara otomatis**
+
+---
+
+## 📈 **Template Pelacakan Kenaikan Jabatan atau Promosi Karyawan Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Riwayat Kenaikan Jabatan
+
+| Tanggal Promosi | Nama Karyawan | ID Karyawan | Jabatan Lama | Jabatan Baru | Departemen | Alasan Promosi | Kinerja Rata-Rata | Masa Kerja (Tahun) | Status Promosi |
+|------------------|----------------|----------------|----------------|----------------|--------------|------------------|----------------------|----------------------|------------------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | Supervisor IT | IT | Peningkatan Kinerja | 90 | 3 | ✅ Berhasil |
+| 02/05/2025 | Budi | EMP002 | Staff HR | Asisten Manager HR | HR | Suksesi Internal | 82 | 4 | ✅ Berhasil |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Supervisor CS | Customer Service | Peningkatan Kinerja | 92 | 2 | ✅ Berhasil |
+
+> **Formula Otomatis:**
+```excel
+Status Promosi = IF(Kinerja Rata-Rata >= 85, "✅ Berhasil", "❌ Tidak Memenuhi Syarat")
+```
+
+Contoh formula di kolom Status Promosi (misal di sel J6):
+```excel
+=IF(J6 >= 85, "✅ Berhasil", "❌ Tidak Memenuhi Syarat")
+```
+
+---
+
+## 📊 **Sheet 2: Ringkasan Promosi Per Karyawan**
+
+| Nama | ID Karyawan | Jumlah Promosi | Jabatan Terakhir | Departemen | Tanggal Promosi Terakhir | Kinerja Rata-Rata | Status Kelayakan | Rekomendasi Promosi Selanjutnya |
+|------|--------------|------------------|------------------|--------------|--------------------------|----------------------|------------------|--------------------------|
+| Andi | EMP001 | 2 | Supervisor IT | IT | 01/05/2025 | 90 | ✅ Layak | Manager IT (2026) |
+| Budi | EMP002 | 1 | Asisten Manager HR | HR | 02/05/2025 | 82 | ⚠️ Perlu Peningkatan | Manager HR (2027) |
+| Siti | EMP003 | 1 | Supervisor CS | Customer Service | 03/05/2025 | 92 | ✅ Layak | Manager CS (2026) |
+
+> **Formula Otomatis:**
+```excel
+Status Kelayakan = IF(Kinerja Rata-Rata >= 85, "✅ Layak", "⚠️ Perlu Peningkatan")
+Rekomendasi Promosi Selanjutnya = IF(Status Kelayakan = "✅ Layak", "Manager IT", "")
+```
+
+---
+
+## 📈 **Sheet 3: Ringkasan Promosi Per Departemen**
+
+| Departemen | Jumlah Karyawan | Jumlah Promosi | Rata-Rata Kinerja | Jabatan Terbanyak | Karyawan Terbanyak Promosi |
+|------------|------------------|------------------|----------------------|--------------------------|----------------------------------|
+| IT | 10 | 5 | 88 | Supervisor IT | Andi |
+| HR | 5 | 3 | 83 | Asisten Manager HR | Budi |
+| Customer Service | 8 | 4 | 90 | Supervisor CS | Siti |
+
+> **Formula Otomatis:**
+```excel
+Jumlah Promosi = COUNTIF(Departemen, "IT")
+Rata-Rata Kinerja = AVERAGEIF(Departemen, "IT", Kinerja Rata-Rata)
+Jabatan Terbanyak = INDEX(Jabatan Baru, MATCH(MAX(Jumlah Promosi), Jumlah Promosi, 0))
+```
+
+---
+
+## 📅 **Sheet 4: Rencana Suksesi & Pengembangan Karier (Opsional)**
+
+| Nama | Jabatan Saat Ini | Jabatan Target | Tanggal Target | Kinerja Saat Ini | Status Kesiapan | Rekomendasi Pelatihan |
+|------|------------------|------------------|------------------|------------------|------------------|--------------------------|
+| Anton | Staff IT | Supervisor IT | 01/01/2026 | 80 | ⚠️ Perlu Peningkatan | Leadership & Project Management |
+| Dinda | Staff HR | Asisten Manager HR | 01/06/2026 | 87 | ✅ Layak | HR Strategy & Compliance |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Kinerja Saat Ini >= 85, "✅ Layak", "⚠️ Perlu Peningkatan")
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Riwayat Kenaikan Jabatan**
+   - **Sheet 2: Ringkasan Promosi Per Karyawan**
+   - **Sheet 3: Ringkasan Promosi Per Departemen**
+   - **Sheet 4: Rencana Suksesi & Pengembangan Karier (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Jabatan**:
+   - Staff
+   - Supervisor
+   - Asisten Manager
+   - Manager
+   - Senior Manager
+- Gunakan **dropdown untuk Status Kelayakan**:
+   - ✅ Layak
+   - ⚠️ Perlu Peningkatan
+- Gunakan **warna latar belakang** untuk membedakan status promosi
+- Gunakan **checkbox** untuk status kenaikan:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Hari atau Minggu**
+- Isi atau perbarui data promosi di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data harian/mingguan
+- Sheet 4 akan otomatis menampilkan rencana suksesi dan pengembangan karier
+
+---
+
+## 🎁 Bonus: Template Evaluasi Kenaikan Jabatan Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi kenaikan jabatan otomatis** dengan formula seperti:
+- Estimasi waktu kenaikan jabatan berikutnya
+- Proyeksi kinerja setelah promosi
+- Rekomendasi pelatihan untuk jabatan target
+
+Contoh formula sederhana:
+
+```excel
+=Proyeksi Kenaikan = IF(Status Kelayakan = "✅ Layak", "2026", "2027")
+=Rekomendasi Pelatihan = IF(Jabatan Target = "Manager IT", "Leadership & Budgeting", "")
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan kenaikan jabatan otomatis ini**
+2. **Membuatkan template pelacakan rotasi jabatan atau internal mobility otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template pelacakan rotasi jabatan karyawan otomatis** atau **versi audio dari template pelacakan kenaikan jabatan karyawan otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen karier Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas tim. 📈📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Promotion & Career Development Coach*
