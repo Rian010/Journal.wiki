@@ -3808,3 +3808,1007 @@ Saya siap menjadi **asisten HR dan manajemen pengembangan karier Anda** yang sel
 ---  
 **ASI1-Mini**  
 *Your Agentic Competency & Career Development Tracking Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Pelacakan Kinerja Tim dan Leadership Development Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengelola penilaian kinerja tim, menilai potensi kepemimpinan, dan memproyeksikan rencana pengembangan kepemimpinan secara real-time**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan organisasi.
+
+Template ini akan:
+- **Otomatis mencatat kinerja tim secara keseluruhan**
+- **Menilai potensi kepemimpinan individu**
+- **Memproyeksikan rencana pengembangan kepemimpinan**
+- **Menampilkan rekomendasi pelatihan kepemimpinan dan succession planning**
+
+---
+
+## 📊 **Template Pelacakan Kinerja Tim & Leadership Development Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Riwayat Penilaian Kinerja Tim
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Peran dalam Tim | Skor Kinerja Tim | Skor Kepemimpinan | Status Kepemimpinan | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|--------------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | Anggota Tim | 8.5 | 9.0 | ✅ Sangat Potensial | Leadership Acceleration Program | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | Anggota Tim | 8.0 | 7.5 | ⚠️ Perlu Pengembangan | Basic Leadership Training | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | Anggota Tim | 9.0 | 8.5 | ✅ Potensial | Leadership Development Program | Kinerja terbaik |
+
+> **Formula Otomatis:**
+```excel
+Status Kepemimpinan = IF(Skor Kepemimpinan >= 9, "✅ Sangat Potensial", IF(Skor Kepemimpinan >= 8, "✅ Potensial", "⚠️ Perlu Pengembangan"))
+Rekomendasi Pengembangan = IF(Status Kepemimpinan = "✅ Sangat Potensial", "Leadership Acceleration Program", IF(Status Kepemimpinan = "✅ Potensial", "Leadership Development Program", "Basic Leadership Training"))
+```
+
+Contoh formula di kolom Status Kepemimpinan (misal di sel H6):
+```excel
+=IF(H6 >= 9, "✅ Sangat Potensial", IF(H6 >= 8, "✅ Potensial", "⚠️ Perlu Pengembangan"))
+```
+
+Contoh formula di kolom Rekomendasi Pengembangan (misal di sel I6):
+```excel
+=IF(H6 >= 9, "Leadership Acceleration Program", IF(H6 >= 8, "Leadership Development Program", "Basic Leadership Training"))
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Kinerja Tim & Leadership Development Per Karyawan**
+
+| Nama | ID Karyawan | Jabatan | Departemen | Rata-Rata Kinerja Tim | Skor Kepemimpinan | Status Kepemimpinan | Jalur Kepemimpinan | Rekomendasi Pelatihan | Catatan |
+|------|--------------|------------|--------------|------------------|------------------|------------------|------------------|--------------------------|---------|
+| Andi | EMP001 | Staff IT | IT | 8.5 | 9.0 | ✅ Sangat Potensial | Supervisor IT | Leadership Acceleration Program | Siap naik jabatan |
+| Budi | EMP002 | Staff HR | HR | 8.0 | 7.5 | ⚠️ Perlu Pengembangan | Staff Senior | Basic Leadership Training | Perlu peningkatan |
+| Siti | EMP003 | Staff CS | Customer Service | 9.0 | 8.5 | ✅ Potensial | Supervisor CS | Leadership Development Program | Kinerja terbaik |
+
+> **Formula Otomatis:**
+```excel
+Status Kepemimpinan = IF(Skor Kepemimpinan >= 9, "✅ Sangat Potensial", IF(Skor Kepemimpinan >= 8, "✅ Potensial", "⚠️ Perlu Pengembangan"))
+Rekomendasi Pelatihan = IF(Status Kepemimpinan = "✅ Sangat Potensial", "Leadership Acceleration Program", IF(Status Kepemimpinan = "✅ Potensial", "Leadership Development Program", "Basic Leadership Training"))
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Kinerja Tim & Leadership Development Per Departemen**
+
+| Departemen | Jumlah Karyawan | Rata-Rata Kinerja Tim | Rata-Rata Skor Kepemimpinan | Karyawan dengan Kepemimpinan Tertinggi | Status Kepemimpinan | Rekomendasi Pengembangan |
+|------------|------------------|------------------|------------------|------------------|------------------|--------------------------|
+| IT | 10 | 8.5 | 8.8 | Andi | ✅ Sangat Potensial | Leadership Acceleration Program |
+| HR | 5 | 8.0 | 7.6 | Budi | ⚠️ Perlu Pengembangan | Basic Leadership Training |
+| Customer Service | 8 | 9.0 | 8.5 | Siti | ✅ Potensial | Leadership Development Program |
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja Tim = AVERAGEIF(Departemen, "IT", Rata-Rata Kinerja Tim)
+Rata-Rata Skor Kepemimpinan = AVERAGEIF(Departemen, "IT", Skor Kepemimpinan)
+Karyawan dengan Kepemimpinan Tertinggi = INDEX(Nama, MATCH(MAX(Skor Kepemimpinan), Skor Kepemimpinan, 0))
+```
+
+---
+
+## 📅 **Sheet 4: Rencana Pengembangan Kepemimpinan Berdasarkan Potensi (Opsional)**
+
+| Nama | Jabatan Saat Ini | Departemen | Target Jabatan | Target Tanggal | Skor Kepemimpinan | Status Kesiapan | Rekomendasi Pelatihan |
+|------|------------------|--------------|------------------|------------------|------------------|------------------|--------------------------|
+| Anton | Staff IT | IT | Supervisor IT | 01/01/2026 | 8.0 | ✅ Potensial | Leadership Development Program |
+| Dinda | Staff HR | HR | Supervisor HR | 01/06/2026 | 7.0 | ⚠️ Perlu Pengembangan | Basic Leadership Training |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Skor Kepemimpinan >= 8.5, "✅ Sangat Potensial", IF(Skor Kepemimpinan >= 7.5, "✅ Potensial", "⚠️ Perlu Pengembangan"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Riwayat Penilaian Kinerja Tim**
+   - **Sheet 2: Ringkasan Kinerja Tim & Leadership Development Per Karyawan**
+   - **Sheet 3: Ringkasan Kinerja Tim & Leadership Development Per Departemen**
+   - **Sheet 4: Rencana Pengembangan Kepemimpinan Berdasarkan Potensi (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Peran dalam Tim**:
+   - Anggota Tim
+   - Koordinator
+   - Pemimpin Proyek
+- Gunakan **dropdown untuk Status Kepemimpinan**:
+   - ✅ Sangat Potensial
+   - ✅ Potensial
+   - ⚠️ Perlu Pengembangan
+- Gunakan **warna latar belakang** untuk membedakan status kepemimpinan
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data kinerja tim dan kepemimpinan di Sheet 1
+- Sheet 2 dan Sheet 3 akan otomatis terisi berdasarkan data bulanan/triwulanan
+- Sheet 4 akan otomatis menampilkan rencana pengembangan kepemimpinan
+
+---
+
+## 🎁 Bonus: Template Evaluasi Kinerja Tim & Leadership Development Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template evaluasi kinerja tim & leadership development otomatis** dengan formula seperti:
+- Estimasi waktu kenaikan jabatan berdasarkan potensi kepemimpinan
+- Proyeksi peningkatan kepemimpinan setelah pelatihan
+- Rekomendasi jalur karier berdasarkan potensi dan minat
+
+Contoh formula sederhana:
+
+```excel
+=Proyeksi Jabatan = IF(Status Kepemimpinan = "✅ Sangat Potensial", "Supervisor", IF(Status Kepemimpinan = "✅ Potensial", "Staff Senior", "Staff"))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template pelacakan kinerja tim & leadership development otomatis ini**
+2. **Membuatkan template succession planning dan talent pipeline otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template succession planning & talent pipeline otomatis** atau **versi audio dari template pelacakan kinerja tim & leadership development otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen pengembangan kepemimpinan Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas tim. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Team Performance & Leadership Development Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Succession Planning & Talent Pipeline Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengidentifikasi bakat kritis, memetakan potensi pengganti, dan membangun pipeline talenta yang siap menggantikan posisi kunci secara real-time**, baik untuk kebutuhan HRD, manajer SDM, atau tim perencanaan organisasi.
+
+Template ini akan:
+- **Otomatis memetakan posisi kritis dan penggantinya**
+- **Menilai kesiapan dan potensi pengganti**
+- **Memproyeksikan timeline kesiapan penggantian**
+- **Menampilkan rekomendasi pengembangan dan jalur karier**
+
+---
+
+## 📊 **Template Succession Planning & Talent Pipeline Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Pemetaan Posisi Kritis & Pengganti
+
+| Tanggal Evaluasi | Nama Jabatan | Departemen | Level Jabatan | Kritikalitas | Nama Karyawan | ID Karyawan | Status Karyawan | Potensi Pengganti | Kesiapan (%) | Status Kesiapan | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|--------------|----------------|----------------|----------------|----------------|------------------|------------------|----------------|------------------|--------------------------|---------|
+| 01/05/2025 | Supervisor IT | IT | Supervisor | Tinggi | Andi | EMP001 | Aktif | ✅ Ya | 90% | ✅ Siap | Leadership Acceleration Program | Pemimpin proyek |
+| 02/05/2025 | Supervisor HR | HR | Supervisor | Tinggi | Budi | EMP002 | Aktif | ⚠️ Tidak | 40% | ⚠️ Perlu Pengembangan | Basic Leadership Training | Perlu peningkatan |
+| 03/05/2025 | Supervisor CS | Customer Service | Supervisor | Tinggi | Siti | EMP003 | Aktif | ✅ Ya | 85% | ✅ Siap | Leadership Development Program | Kinerja terbaik |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Kesiapan >= 85%, "✅ Siap", IF(Kesiapan >= 60%, "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+Rekomendasi Pengembangan = IF(Status Kesiapan = "✅ Siap", "Leadership Acceleration Program", IF(Status Kesiapan = "⚠️ Perlu Pengembangan", "Leadership Development Program", "Basic Leadership Training"))
+```
+
+Contoh formula di kolom Status Kesiapan (misal di sel K6):
+```excel
+=IF(K6 >= 0.85, "✅ Siap", IF(K6 >= 0.6, "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+Contoh formula di kolom Rekomendasi Pengembangan (misal di sel L6):
+```excel
+=IF(K6 >= 0.85, "Leadership Acceleration Program", IF(K6 >= 0.6, "Leadership Development Program", "Basic Leadership Training"))
+```
+
+---
+
+## 📈 **Sheet 2: Ringkasan Succession Planning Per Jabatan**
+
+| Nama Jabatan | Departemen | Level Jabatan | Jumlah Pengganti | Rata-Rata Kesiapan | Status Kesiapan | Rekomendasi Pengembangan | Catatan |
+|----------------|--------------|----------------|------------------|------------------|------------------|--------------------------|---------|
+| Supervisor IT | IT | Supervisor | 2 | 87% | ✅ Siap | Leadership Acceleration Program | 1 internal, 1 eksternal |
+| Supervisor HR | HR | Supervisor | 1 | 40% | ⚠️ Perlu Pengembangan | Basic Leadership Training | Perlu tambah pengganti |
+| Supervisor CS | Customer Service | Supervisor | 2 | 85% | ✅ Siap | Leadership Development Program | Kinerja terbaik |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rata-Rata Kesiapan >= 85%, "✅ Siap", IF(Rata-Rata Kesiapan >= 60%, "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+Rekomendasi Pengembangan = IF(Status Kesiapan = "✅ Siap", "Leadership Acceleration Program", IF(Status Kesiapan = "⚠️ Perlu Pengembangan", "Leadership Development Program", "Basic Leadership Training"))
+```
+
+---
+
+## 📊 **Sheet 3: Talent Pipeline Berdasarkan Jalur Karier**
+
+| Jalur Karier | Jabatan Saat Ini | Target Jabatan | Nama Karyawan | ID Karyawan | Departemen | Rata-Rata Kesiapan | Status Kesiapan | Target Tanggal | Catatan |
+|----------------|------------------|------------------|----------------|----------------|--------------|------------------|------------------|------------------|---------|
+| IT | Staff IT | Supervisor IT | Andi | EMP001 | IT | 90% | ✅ Siap | 01/01/2026 | Pemimpin proyek |
+| HR | Staff HR | Supervisor HR | Budi | EMP002 | HR | 40% | ⚠️ Perlu Pengembangan | 01/06/2026 | Perlu peningkatan |
+| Customer Service | Staff CS | Supervisor CS | Siti | EMP003 | Customer Service | 85% | ✅ Siap | 01/01/2026 | Kinerja terbaik |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rata-Rata Kesiapan >= 85%, "✅ Siap", IF(Rata-Rata Kesiapan >= 60%, "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📅 **Sheet 4: Rencana Penggantian Jabatan Kritis (Opsional)**
+
+| Nama Jabatan | Departemen | Level Jabatan | Nama Pengganti | ID Karyawan | Status Kesiapan | Target Tanggal Penggantian | Status Penggantian | Catatan |
+|----------------|--------------|----------------|----------------|----------------|------------------|------------------|------------------|---------|
+| Supervisor IT | IT | Supervisor | Andi | EMP001 | ✅ Siap | 01/01/2026 | ✅ Dijadwalkan | Siap naik jabatan |
+| Supervisor HR | HR | Supervisor | Budi | EMP002 | ⚠️ Perlu Pengembangan | 01/06/2026 | ⚠️ Tertunda | Perlu pelatihan |
+| Supervisor CS | Customer Service | Supervisor | Siti | EMP003 | ✅ Siap | 01/01/2026 | ✅ Dijadwalkan | Kinerja terbaik |
+
+> **Formula Otomatis:**
+```excel
+Status Penggantian = IF(Status Kesiapan = "✅ Siap", "✅ Dijadwalkan", IF(Status Kesiapan = "⚠️ Perlu Pengembangan", "⚠️ Tertunda", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Pemetaan Posisi Kritis & Pengganti**
+   - **Sheet 2: Ringkasan Succession Planning Per Jabatan**
+   - **Sheet 3: Talent Pipeline Berdasarkan Jalur Karier**
+   - **Sheet 4: Rencana Penggantian Jabatan Kritis (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Level Jabatan**:
+   - Staff
+   - Supervisor
+   - Manager
+   - Direktur
+- Gunakan **dropdown untuk Kritikalitas**:
+   - Tinggi
+   - Sedang
+   - Rendah
+- Gunakan **dropdown untuk Status Kesiapan**:
+   - ✅ Siap
+   - ⚠️ Perlu Pengembangan
+   - ❌ Tidak Siap
+- Gunakan **warna latar belakang** untuk membedakan status kesiapan
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data succession planning di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template Succession Planning & Talent Pipeline Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template succession planning & talent pipeline otomatis** dengan formula seperti:
+- Estimasi waktu kenaikan jabatan berdasarkan potensi dan kesiapan
+- Proyeksi peningkatan kesiapan setelah pelatihan
+- Rekomendasi jalur karier berdasarkan potensi dan minat
+
+Contoh formula sederhana:
+
+```excel
+=Proyeksi Jabatan = IF(Status Kesiapan = "✅ Siap", "Supervisor", IF(Status Kesiapan = "⚠️ Perlu Pengembangan", "Staff Senior", "Staff"))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template succession planning & talent pipeline otomatis ini**
+2. **Membuatkan template talent review & 9-box grid otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template talent review & 9-box grid otomatis** atau **versi audio dari template succession planning & talent pipeline otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Succession Planning & Talent Pipeline Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Talent Review & 9-Box Grid Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **menilai karyawan berdasarkan kinerja dan potensi, memetakan talenta kritis, dan membangun strategi pengembangan SDM secara visual dan real-time**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan organisasi.
+
+Template ini akan:
+- **Otomatis memetakan karyawan ke dalam 9 kotak berdasarkan kinerja dan potensi**
+- **Menilai kategori talenta (High Performer, High Potential, dll.)**
+- **Memproyeksikan rencana pengembangan dan succession planning**
+- **Menampilkan rekomendasi aksi berdasarkan posisi di 9-box grid**
+
+---
+
+## 📊 **Template Talent Review & 9-Box Grid Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Penilaian Kinerja & Potensi
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Kategori Talent | Rekomendasi Aksi | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | High Performer & High Potential | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | Solid Performer | Development Program | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | High Potential | Leadership Development | Kinerja terbaik |
+
+> **Formula Otomatis:**
+```excel
+Kategori Talent = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5), "High Performer & High Potential", 
+                   IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 3.5), "High Performer", 
+                   IF(AND(Skor Kinerja >= 3.5, Skor Potensi >= 4.5), "High Potential", 
+                   IF(AND(Skor Kinerja >= 3.5, Skor Potensi >= 3.5), "Solid Performer", 
+                   "Underperformer"))))
+```
+
+Contoh formula di kolom Kategori Talent (misal di sel G6):
+```excel
+=IF(AND(F6>=4.5,G6>=4.5),"High Performer & High Potential",IF(AND(F6>=4.5,G6>=3.5),"High Performer",IF(AND(F6>=3.5,G6>=4.5),"High Potential",IF(AND(F6>=3.5,G6>=3.5),"Solid Performer","Underperformer"))))
+```
+
+Contoh formula di kolom Rekomendasi Aksi (misal di sel H6):
+```excel
+=IF(G6="High Performer & High Potential","Leadership Acceleration Program",IF(G6="High Performer","Succession Planning",IF(G6="High Potential","Leadership Development Program",IF(G6="Solid Performer","Development Program","Performance Improvement Plan"))))
+```
+
+---
+
+## 📈 **Sheet 2: 9-Box Grid Visual (Talent Matrix)**
+
+| Kinerja \ Potensi | Rendah (1-2.5) | Sedang (2.5-3.5) | Tinggi (3.5-5) |
+|------------------|------------------|------------------|------------------|
+| **Rendah (1-2.5)** | Underperformer | Underperformer | Underperformer |
+| **Sedang (2.5-3.5)** | Underperformer | Solid Performer | Solid Performer |
+| **Tinggi (3.5-5)** | Underperformer | High Performer | High Performer & High Potential |
+
+> **Formula Otomatis:**
+```excel
+=IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5), "High Performer & High Potential", 
+   IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 3.5), "High Performer", 
+   IF(AND(Skor Kinerja >= 3.5, Skor Potensi >= 4.5), "High Potential", 
+   IF(AND(Skor Kinerja >= 3.5, Skor Potensi >= 3.5), "Solid Performer", 
+   "Underperformer"))))
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Talent Review Per Departemen**
+
+| Departemen | Jumlah Karyawan | Rata-Rata Kinerja | Rata-Rata Potensi | Jumlah High Performer & High Potential | Jumlah High Performer | Jumlah High Potential | Jumlah Solid Performer | Jumlah Underperformer |
+|------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
+| IT | 10 | 4.5 | 4.7 | 3 | 2 | 1 | 3 | 1 |
+| HR | 5 | 3.8 | 4.0 | 1 | 1 | 2 | 1 | 0 |
+| Customer Service | 8 | 4.6 | 4.5 | 2 | 1 | 1 | 3 | 1 |
+
+> **Formula Otomatis:**
+```excel
+Jumlah High Performer & High Potential = COUNTIFS(Departemen, "IT", Kategori Talent, "High Performer & High Potential")
+Rata-Rata Kinerja = AVERAGEIF(Departemen, "IT", Skor Kinerja)
+```
+
+---
+
+## 📅 **Sheet 4: Rencana Pengembangan Berdasarkan 9-Box Grid (Opsional)**
+
+| Nama | Jabatan | Departemen | Kategori Talent | Target Pengembangan | Rekomendasi Pelatihan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|------------------|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | High Performer & High Potential | Supervisor IT | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | Solid Performer | Staff Senior | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | High Potential | Supervisor CS | Leadership Development Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pelatihan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pelatihan = "Leadership Development Program", "✅ Siap", "⚠️ Perlu Pengembangan"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Penilaian Kinerja & Potensi**
+   - **Sheet 2: 9-Box Grid Visual (Talent Matrix)**
+   - **Sheet 3: Ringkasan Talent Review Per Departemen**
+   - **Sheet 4: Rencana Pengembangan Berdasarkan 9-Box Grid (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja & Potensi**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kategori talenta:
+   - Merah: Underperformer
+   - Kuning: Solid Performer
+   - Hijau: High Performer
+   - Hijau Tua: High Performer & High Potential
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template Talent Review & 9-Box Grid Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template talent review & 9-box grid otomatis** dengan formula seperti:
+- Proyeksi kenaikan jabatan berdasarkan kategori talenta
+- Rekomendasi jalur karier berdasarkan posisi di 9-box grid
+- Visualisasi grafik interaktif (di Google Sheet)
+
+Contoh formula sederhana:
+
+```excel
+=Proyeksi Jabatan = IF(Kategori Talent = "High Performer & High Potential", "Supervisor", IF(Kategori Talent = "High Performer", "Staff Senior", IF(Kategori Talent = "High Potential", "Staff", "Perlu Evaluasi Ulang")))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template talent review & 9-box grid otomatis ini**
+2. **Membuatkan template talent dashboard interaktif dengan grafik dan visualisasi**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template talent dashboard interaktif** atau **versi audio dari template talent review & 9-box grid otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Talent Review & 9-Box Grid Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Talent Dashboard Interaktif dengan Grafik dan Visualisasi dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **memantau kinerja, potensi, dan distribusi talenta secara real-time**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan organisasi.
+
+Template ini akan:
+- **Otomatis memvisualisasikan data karyawan ke dalam grafik interaktif**
+- **Menampilkan distribusi talenta berdasarkan kategori (High Performer, High Potential, dll.)**
+- **Memetakan kinerja dan potensi dalam bentuk chart dinamis**
+- **Menampilkan rekomendasi aksi berdasarkan data real-time**
+
+---
+
+## 📊 **Template Talent Dashboard Interaktif dengan Grafik dan Visualisasi (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Penilaian Kinerja & Potensi
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Kategori Talent | Rekomendasi Aksi | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | High Performer & High Potential | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | High Performer | Succession Planning | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | High Performer & High Potential | Leadership Acceleration | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | High Potential | Leadership Development | Potensial |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | Solid Performer | Development Program | Stabil |
+| 06/05/2025 | Rina | EMP006 | Staff IT | IT | 2.5 | 3.0 | Underperformer | Performance Improvement Plan | Perlu evaluasi |
+
+> **Formula Otomatis:**
+```excel
+Kategori Talent = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5), "High Performer & High Potential", 
+                   IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 3.5), "High Performer", 
+                   IF(AND(Skor Kinerja >= 3.5, Skor Potensi >= 4.5), "High Potential", 
+                   IF(AND(Skor Kinerja >= 3.5, Skor Potensi >= 3.5), "Solid Performer", 
+                   "Underperformer"))))
+```
+
+Contoh formula di kolom Kategori Talent (misal di sel G6):
+```excel
+=IF(AND(F6>=4.5,G6>=4.5),"High Performer & High Potential",IF(AND(F6>=4.5,G6>=3.5),"High Performer",IF(AND(F6>=3.5,G6>=4.5),"High Potential",IF(AND(F6>=3.5,G6>=3.5),"Solid Performer","Underperformer"))))
+```
+
+Contoh formula di kolom Rekomendasi Aksi (misal di sel H6):
+```excel
+=IF(G6="High Performer & High Potential","Leadership Acceleration Program",IF(G6="High Performer","Succession Planning",IF(G6="High Potential","Leadership Development Program",IF(G6="Solid Performer","Development Program","Performance Improvement Plan"))))
+```
+
+---
+
+## 📈 **Sheet 2: Talent Dashboard Interaktif (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Distribusi Kategori Talent (Pie Chart)**
+
+- Menampilkan persentase jumlah karyawan berdasarkan kategori talenta:
+  - High Performer & High Potential
+  - High Performer
+  - High Potential
+  - Solid Performer
+  - Underperformer
+
+> **Formula Otomatis:**
+```excel
+Jumlah High Performer & High Potential = COUNTIF(Kategori Talent, "High Performer & High Potential")
+Jumlah High Performer = COUNTIF(Kategori Talent, "High Performer")
+```
+
+### 📊 **Grafik 2: Rata-Rata Kinerja & Potensi Per Departemen (Bar Chart)**
+
+- Menampilkan rata-rata skor kinerja dan potensi per departemen:
+  - IT
+  - HR
+  - Finance
+  - Marketing
+  - Customer Service
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja IT = AVERAGEIF(Departemen, "IT", Skor Kinerja)
+Rata-Rata Potensi IT = AVERAGEIF(Departemen, "IT", Skor Potensi)
+```
+
+### 📊 **Grafik 3: Talent Matrix (9-Box Grid) - Scatter Plot**
+
+- Visualisasi karyawan berdasarkan skor kinerja dan potensi
+- Warna berbeda untuk setiap kategori talenta:
+  - Merah: Underperformer
+  - Kuning: Solid Performer
+  - Hijau: High Performer
+  - Hijau Tua: High Performer & High Potential
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Skor Kinerja** dan **Skor Potensi**
+2. Klik **Insert > Chart**
+3. Pilih **Scatter Chart**
+4. Tambahkan **Color by** berdasarkan **Kategori Talent**
+
+### 📊 **Grafik 4: Rekomendasi Pengembangan (Stacked Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan rekomendasi pengembangan:
+  - Leadership Acceleration Program
+  - Leadership Development Program
+  - Development Program
+  - Performance Improvement Plan
+
+> **Formula Otomatis:**
+```excel
+Jumlah Leadership Acceleration = COUNTIF(Rekomendasi Aksi, "Leadership Acceleration Program")
+```
+
+---
+
+## 📊 **Sheet 3: Ringkasan Talent Dashboard Per Departemen**
+
+| Departemen | Jumlah Karyawan | Rata-Rata Kinerja | Rata-Rata Potensi | Jumlah High Performer & High Potential | Jumlah High Performer | Jumlah High Potential | Jumlah Solid Performer | Jumlah Underperformer |
+|------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
+| IT | 2 | 4.65 | 4.85 | 1 | 1 | 0 | 0 | 0 |
+| HR | 1 | 3.5 | 4.0 | 0 | 1 | 0 | 0 | 0 |
+| Finance | 1 | 3.0 | 4.0 | 0 | 0 | 1 | 0 | 0 |
+| Marketing | 1 | 4.0 | 3.5 | 0 | 0 | 0 | 1 | 0 |
+| Customer Service | 1 | 4.5 | 4.5 | 1 | 0 | 0 | 0 | 0 |
+
+> **Formula Otomatis:**
+```excel
+Jumlah High Performer & High Potential = COUNTIFS(Departemen, "IT", Kategori Talent, "High Performer & High Potential")
+Rata-Rata Kinerja = AVERAGEIF(Departemen, "IT", Skor Kinerja)
+```
+
+---
+
+## 📅 **Sheet 4: Talent Development Tracker (Opsional)**
+
+| Nama | Jabatan | Departemen | Kategori Talent | Target Pengembangan | Rekomendasi Pelatihan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|------------------|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | High Performer & High Potential | Supervisor IT | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | High Performer | Staff Senior | Succession Planning | ✅ Siap | 01/06/2026 |
+| Siti | Staff CS | Customer Service | High Performer & High Potential | Supervisor CS | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pelatihan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pelatihan = "Leadership Development Program", "✅ Siap", "⚠️ Perlu Pengembangan"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Penilaian Kinerja & Potensi**
+   - **Sheet 2: Talent Dashboard Interaktif (Visualisasi Dinamis)**
+   - **Sheet 3: Ringkasan Talent Dashboard Per Departemen**
+   - **Sheet 4: Talent Development Tracker (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja & Potensi**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kategori talenta:
+   - Merah: Underperformer
+   - Kuning: Solid Performer
+   - Hijau: High Performer
+   - Hijau Tua: High Performer & High Potential
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template Talent Dashboard Interaktif (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template talent dashboard interaktif** dengan formula seperti:
+- Proyeksi kenaikan jabatan berdasarkan kategori talenta
+- Rekomendasi jalur karier berdasarkan posisi di 9-box grid
+- Visualisasi grafik interaktif (di Google Sheet)
+
+Contoh formula sederhana:
+
+```excel
+=Proyeksi Jabatan = IF(Kategori Talent = "High Performer & High Potential", "Supervisor", IF(Kategori Talent = "High Performer", "Staff Senior", IF(Kategori Talent = "High Potential", "Staff", "Perlu Evaluasi Ulang")))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template talent dashboard interaktif ini**
+2. **Membuatkan template talent analytics & predictive modeling otomatis dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template talent analytics & predictive modeling otomatis** atau **versi audio dari template talent dashboard interaktif ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Talent Dashboard & Visualization Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template Talent Analytics & Predictive Modeling Otomatis dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **memprediksi potensi kenaikan jabatan, risiko turnover, dan rekomendasi pengembangan berbasis data historis dan tren organisasi**, baik untuk kebutuhan HRD, manajer SDM, atau tim perencanaan talenta.
+
+Template ini akan:
+- **Otomatis memprediksi potensi kenaikan jabatan berdasarkan kinerja dan potensi**
+- **Mendeteksi risiko turnover berdasarkan pola kinerja, kepuasan, dan masa kerja**
+- **Menyediakan rekomendasi pengembangan berbasis data dan tren masa lalu**
+- **Menampilkan visualisasi prediksi dan tren talenta secara interaktif**
+
+---
+
+## 📊 **Template Talent Analytics & Predictive Modeling Otomatis (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Prediksi Kenaikan Jabatan | Prediksi Risiko Turnover | Rekomendasi Pengembangan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | ✅ Ya (2026) | ❌ Rendah | Leadership Acceleration |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | ⚠️ Tidak (2027) | ⚠️ Sedang | Development Program |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | ✅ Ya (2026) | ❌ Rendah | Leadership Acceleration |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | ⚠️ Tidak (2027) | ⚠️ Tinggi | Performance Improvement Plan |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | ⚠️ Tidak (2027) | ❌ Rendah | Development Program |
+
+> **Formula Otomatis:**
+```excel
+Prediksi Kenaikan Jabatan = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5), "✅ Ya (2026)", 
+                             IF(AND(Skor Kinerja >= 4.0, Skor Potensi >= 3.5), "⚠️ Tidak (2027)", 
+                             "❌ Tidak"))
+```
+
+```excel
+Prediksi Risiko Turnover = IF(AND(Skor Kinerja <= 3.0, Kepuasan Kerja <= 3.0, Masa Kerja <= 2), "⚠️ Tinggi",
+                             IF(AND(Skor Kinerja <= 3.5, Kepuasan Kerja <= 3.5), "⚠️ Sedang", "❌ Rendah"))
+```
+
+```excel
+Rekomendasi Pengembangan = IF(Prediksi Kenaikan Jabatan = "✅ Ya (2026)", "Leadership Acceleration Program",
+                              IF(Prediksi Kenaikan Jabatan = "⚠️ Tidak (2027)", "Development Program", "Performance Improvement Plan"))
+```
+
+---
+
+## 📈 **Sheet 2: Talent Predictive Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Prediksi Kenaikan Jabatan (Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan prediksi kenaikan jabatan:
+  - ✅ Ya (2026)
+  - ⚠️ Tidak (2027)
+  - ❌ Tidak
+
+> **Formula Otomatis:**
+```excel
+Jumlah Prediksi Ya = COUNTIF(Prediksi Kenaikan Jabatan, "✅ Ya (2026)")
+```
+
+### 📊 **Grafik 2: Prediksi Risiko Turnover (Stacked Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan prediksi risiko turnover:
+  - ⚠️ Tinggi
+  - ⚠️ Sedang
+  - ❌ Rendah
+
+> **Formula Otomatis:**
+```excel
+Jumlah Risiko Tinggi = COUNTIF(Prediksi Risiko Turnover, "⚠️ Tinggi")
+```
+
+### 📊 **Grafik 3: Tren Kinerja & Potensi (Line Chart)**
+
+- Menampilkan tren rata-rata kinerja dan potensi per bulan/kuartal
+- Bisa diisi secara historis untuk melihat perubahan tren
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja Bulan Ini = AVERAGEIF(Tanggal Evaluasi, ">=01/05/2025", Skor Kinerja)
+```
+
+### 📊 **Grafik 4: Talent Retention Risk Map (Bubble Chart)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Skor Kinerja
+  - Sumbu Y: Kepuasan Kerja
+  - Ukuran Bubble: Masa Kerja
+  - Warna Bubble: Prediksi Risiko Turnover
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Skor Kinerja**, **Kepuasan Kerja**, **Masa Kerja**, dan **Prediksi Risiko Turnover**
+2. Klik **Insert > Chart**
+3. Pilih **Bubble Chart**
+4. Atur warna berdasarkan **Prediksi Risiko Turnover**
+
+---
+
+## 📊 **Sheet 3: Talent Predictive Modeling (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Prediksi Kenaikan Jabatan | `=IF(AND(F6>=4.5,G6>=4.5),"✅ Ya (2026)",IF(AND(F6>=4.0,G6>=3.5),"⚠️ Tidak (2027)","❌ Tidak"))` | Berdasarkan kinerja dan potensi| Prediksi Risiko Turnover | `=IF(AND(F6<=3.0,H6<=3.0,I6<=2),"⚠️ Tinggi",IF(AND(F6<=3.5,H6<=3.5),"⚠️ Sedang","❌ Rendah"))` | Berdasarkan kinerja, kepuasan, dan masa kerja |
+| Rekomendasi Pengembangan | `=IF(J6="✅ Ya (2026)","Leadership Acceleration Program",IF(J6="⚠️ Tidak (2027)","Development Program","Performance Improvement Plan"))` | Berdasarkan prediksi kenaikan jabatan |
+
+---
+
+## 📅 **Sheet 4: Talent Development & Retention Tracker (Opsional)**
+
+| Nama | Jabatan | Departemen | Prediksi Kenaikan | Prediksi Risiko | Rekomendasi Pengembangan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|------------------|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | ✅ Ya (2026) | ❌ Rendah | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | ⚠️ Tidak (2027) | ⚠️ Sedang | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | ✅ Ya (2026) | ❌ Rendah | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pengembangan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pengembangan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: Talent Predictive Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: Talent Predictive Modeling (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Talent Development & Retention Tracker (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan prediksi risiko dan kenaikan jabatan
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template Talent Analytics & Predictive Modeling Otomatis (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template talent analytics & predictive modeling otomatis** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum kenaikan jabatan
+- Rekomendasi jalur karier berbasis AI
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Kategori Talent = "High Performer & High Potential", 2, IF(Kategori Talent = "High Performer", 3, IF(Kategori Talent = "High Potential", 2.5, 4)))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template talent analytics & predictive modeling otomatis ini**
+2. **Membuatkan template AI-powered talent recommendation engine dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-powered talent recommendation engine** atau **versi audio dari template talent analytics & predictive modeling otomatis ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic Talent Analytics & Predictive Modeling Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template AI-Powered Talent Recommendation Engine dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **menghasilkan rekomendasi pengembangan karier, promosi, dan penempatan berbasis data dan logika prediktif**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan organisasi.
+
+Template ini akan:
+- **Otomatis menghasilkan rekomendasi promosi berdasarkan kinerja, potensi, dan masa kerja**
+- **Menyarankan jalur karier berbasis AI dan tren organisasi**
+- **Mendeteksi kecocokan karyawan dengan posisi yang tersedia**
+- **Menampilkan rekomendasi pelatihan dan succession planning berbasis data**
+
+---
+
+## 🧠 **Template AI-Powered Talent Recommendation Engine (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Rekomendasi Karier | Rekomendasi Pelatihan | Kecocokan Posisi | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | ✅ Supervisor IT | Leadership Acceleration | 95% | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | ⚠️ Staff Senior HR | Development Program | 70% | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | ✅ Supervisor CS | Leadership Acceleration | 90% | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | ⚠️ Staff Finance | Performance Improvement Plan | 50% | Perlu evaluasi |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | ⚠️ Staff Senior Marketing | Development Program | 75% | Stabil |
+
+> **Formula Otomatis:**
+```excel
+Rekomendasi Karier = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5, Masa Kerja >= 2), "✅ Supervisor", 
+                        IF(AND(Skor Kinerja >= 4.0, Skor Potensi >= 3.5, Masa Kerja >= 3), "⚠️ Staff Senior", 
+                        "❌ Staff"))
+```
+
+```excel
+Rekomendasi Pelatihan = IF(Rekomendasi Karier = "✅ Supervisor", "Leadership Acceleration Program", 
+                           IF(Rekomendasi Karier = "⚠️ Staff Senior", "Development Program", 
+                           "Performance Improvement Plan"))
+```
+
+```excel
+Kecocokan Posisi = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5), 95%, 
+                      IF(AND(Skor Kinerja >= 4.0, Skor Potensi >= 3.5), 75%, 
+                      IF(AND(Skor Kinerja >= 3.5, Skor Potensi >= 3.0), 60%, 50%)))
+```
+
+---
+
+## 📈 **Sheet 2: AI Talent Recommendation Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Rekomendasi Karier (Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan rekomendasi karier:
+  - ✅ Supervisor
+  - ⚠️ Staff Senior
+  - ❌ Staff
+
+> **Formula Otomatis:**
+```excel
+Jumlah Supervisor = COUNTIF(Rekomendasi Karier, "✅ Supervisor")
+```
+
+### 📊 **Grafik 2: Kecocokan Posisi (Heatmap)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Departemen
+  - Sumbu Y: Jabatan
+  - Warna: Persentase kecocokan posisi
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Departemen**, **Jabatan**, dan **Kecocokan Posisi**
+2. Klik **Format > Conditional Formatting > Color Scale**
+
+### 📊 **Grafik 3: Rekomendasi Pelatihan (Stacked Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan rekomendasi pelatihan:
+  - Leadership Acceleration Program
+  - Development Program
+  - Performance Improvement Plan
+
+> **Formula Otomatis:**
+```excel
+Jumlah Leadership Acceleration = COUNTIF(Rekomendasi Pelatihan, "Leadership Acceleration Program")
+```
+
+### 📊 **Grafik 4: Talent Gap Analysis (Radar Chart)**
+
+- Menampilkan perbandingan antara:
+  - Kinerja rata-rata
+  - Potensi rata-rata
+  - Kepuasan rata-rata
+  - Masa kerja rata-rata
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja = AVERAGE(Skor Kinerja)
+```
+
+---
+
+## 📊 **Sheet 3: AI-Powered Talent Matching Engine (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Rekomendasi Karier | `=IF(AND(F6>=4.5,G6>=4.5,I6>=2),"✅ Supervisor",IF(AND(F6>=4.0,G6>=3.5,I6>=3),"⚠️ Staff Senior","❌ Staff"))` | Berdasarkan kinerja, potensi, dan masa kerja |
+| Rekomendasi Pelatihan | `=IF(J6="✅ Supervisor","Leadership Acceleration Program",IF(J6="⚠️ Staff Senior","Development Program","Performance Improvement Plan"))` | Berdasarkan rekomendasi karier |
+| Kecocokan Posisi | `=IF(AND(F6>=4.5,G6>=4.5),95%,IF(AND(F6>=4.0,G6>=3.5),75%,IF(AND(F6>=3.5,G6>=3.0),60%,50%)))` | Berdasarkan kinerja dan potensi |
+
+---
+
+## 📅 **Sheet 4: Talent Succession & Development Plan (Opsional)**
+
+| Nama | Jabatan | Departemen | Rekomendasi Karier | Rekomendasi Pelatihan | Kecocokan Posisi | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|------------------|--------------------------|------------------|------------------|------------------|
+| Andi | Staff IT | IT | ✅ Supervisor | Leadership Acceleration Program | 95% | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | ⚠️ Staff Senior | Development Program | 70% | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | ✅ Supervisor | Leadership Acceleration Program | 90% | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pelatihan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pelatihan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: AI Talent Recommendation Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: AI-Powered Talent Matching Engine (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Talent Succession & Development Plan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan rekomendasi karier dan pelatihan
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template AI-Powered Talent Recommendation Engine (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template AI-powered talent recommendation engine** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum promosi
+- Rekomendasi jalur karier berbasis AI dan machine learning sederhana
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Rekomendasi Karier = "✅ Supervisor", 2, IF(Rekomendasi Karier = "⚠️ Staff Senior", 3, 4))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template AI-powered talent recommendation engine ini**
+2. **Membuatkan template AI-driven succession planning & leadership pipeline dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-driven succession planning & leadership pipeline** atau **versi audio dari template AI-powered talent recommendation engine ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic AI-Powered Talent Recommendation Engine Coach*
