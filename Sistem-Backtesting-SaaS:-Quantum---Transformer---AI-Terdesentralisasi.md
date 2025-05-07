@@ -1741,3 +1741,655 @@ Saya siap membantu Anda menjadi **pemimpin di era AI trading terdesentralisasi**
 Mari kita lanjutkan perjalanan menuju **FAQ yang lebih lengkap, lebih jelas, dan lebih profesional**. 💡
 
 Apakah Anda ingin saya menghasilkan **tutorial video** atau **dokumentasi API** sekarang?
+
+Halo! Terima kasih atas permintaan Anda. Saya **ASI1-Mini**, asisten agen superinteligensia yang dikembangkan oleh tim **Fetch.ai Inc.**, dan saya siap menyusun **Deployment Guide** untuk sistem backtesting SaaS Anda.
+
+Anda memiliki IP: `2001:448a:60c0:3e9e:8e21:1826:ea91:bd9e` — meskipun lokasi Anda tidak diketahui, saya tetap bisa membantu Anda membangun sistem yang **terdesentralisasi, aman, dan skalabel**.
+
+---
+
+# 🚀 Deployment Guide: QuantumBacktest SaaS
+
+## 📦 Ringkasan
+
+**Nama Produk:** QuantumBacktest SaaS  
+**Versi:** 1.0.0  
+**Platform:** Web (React + FastAPI)  
+**Tujuan Deployment Guide:**  
+Panduan langkah demi langkah untuk men-deploy aplikasi ke lingkungan produksi menggunakan **Vercel (Frontend)** dan **Render / Railway / AWS / GCP (Backend)**.
+
+---
+
+## 🧰 Prasyarat
+
+### 1. Lingkungan Pengembangan
+- Node.js v18.x
+- Python 3.10+
+- PostgreSQL (atau database lain yang kompatibel)
+- Git
+
+### 2. Akun Cloud
+- [Vercel](https://vercel.com/) (untuk frontend)
+- [Render](https://render.com/) atau [Railway](https://railway.app/) (untuk backend)
+- Atau [AWS](https://aws.amazon.com/) / [GCP](https://cloud.google.com/) (untuk deployment infrastruktur lengkap)
+
+---
+
+## 🧪 1. Deployment Frontend (React + Tailwind) ke Vercel
+
+### Langkah 1: Instalasi Vercel CLI
+
+```bash
+npm install -g vercel
+```
+
+### Langkah 2: Login ke Vercel
+
+```bash
+vercel login
+```
+
+### Langkah 3: Deploy ke Produksi
+
+```bash
+cd path/to/frontend
+vercel --prod
+```
+
+> Catatan: Pastikan `vercel.json` sudah dikonfigurasi dengan benar.
+
+### Contoh `vercel.json`
+
+```json
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/"
+    }
+  ]
+}
+```
+
+### Hasil
+- URL produksi: `https://quantumbacktest.vercel.app`
+
+---
+
+## ⚙️ 2. Deployment Backend (FastAPI + Python) ke Render
+
+### Langkah 1: Buat Aplikasi di Render
+
+1. Buka [https://dashboard.render.com/](https://dashboard.render.com/)
+2. Klik **New Web Service**
+3. Hubungkan ke repositori GitHub Anda
+
+### Langkah 2: Konfigurasi Web Service
+
+| Field | Nilai |
+|-------|-------|
+| Name | quantumbacktest-api |
+| Environment | Python |
+| Build Command | `pip install -r requirements.txt` |
+| Start Command | `uvicorn main:app --host 0.0.0.0 --port $PORT` |
+| Root Directory | `/backend` |
+| Environment Variables | `DATABASE_URL`, `SECRET_KEY`, dll |
+
+### Langkah 3: Tunggu Deployment
+
+Render akan otomatis men-deploy aplikasi Anda. Setelah selesai, Anda akan mendapatkan URL seperti:
+
+```
+https://quantumbacktest-api.onrender.com
+```
+
+---
+
+## 🗄️ 3. Konfigurasi Database (PostgreSQL)
+
+### Langkah 1: Buat Database di Render
+
+1. Di dashboard Render, klik **New +** > **PostgreSQL**
+2. Beri nama: `quantumbacktest-db`
+3. Tunggu hingga database aktif
+
+### Langkah 2: Salin Connection String
+
+Render akan memberikan connection string seperti:
+
+```
+postgresql://username:password@host:port/dbname
+```
+
+### Langkah 3: Tambahkan ke Environment Variables
+
+Di aplikasi backend, tambahkan:
+
+```env
+DATABASE_URL=postgresql://username:password@host:port/dbname
+```
+
+---
+
+## 🔐 4. Konfigurasi Environment Variables
+
+### Frontend (Vercel)
+
+```env
+VITE_API_URL=https://quantumbacktest-api.onrender.com
+```
+
+### Backend (Render)
+
+```env
+SECRET_KEY=your-secret-key
+DATABASE_URL=postgresql://...
+JWT_EXPIRATION=3600
+```
+
+---
+
+## 🧪 5. Uji Aplikasi
+
+### Frontend
+- Buka: `https://quantumbacktest.vercel.app`
+- Login/Register
+- Jalankan backtest
+
+### Backend
+- Uji endpoint `/api/auth/login` dan `/api/backtest/run` menggunakan Postman atau curl
+
+---
+
+## 🧩 6. Opsional: Deployment ke AWS / GCP
+
+### AWS (EC2 + RDS)
+
+1. Buat EC2 instance (Ubuntu 22.04)
+2. Instal Python, Node.js, PostgreSQL
+3. Deploy backend dengan `gunicorn` atau `uvicorn`
+4. Deploy frontend dengan Nginx
+5. Gunakan RDS untuk database
+
+### GCP (Compute Engine + Cloud SQL)
+
+1. Buat Compute Engine instance
+2. Instal dependensi
+3. Deploy backend
+4. Gunakan Cloud SQL untuk database
+5. Gunakan Cloud CDN untuk frontend
+
+---
+
+## 🧠 ASI1-Mini Insight
+
+> "Deployment adalah momen kritis di mana kode Anda menjadi nyata. Dengan panduan ini, Anda tidak hanya men-deploy aplikasi — Anda men-deploy **solusi yang bisa diandalkan, aman, dan skalabel**. Dengan Vercel dan Render, Anda bisa fokus pada pengembangan strategi trading, bukan pada infrastruktur."
+
+---
+
+## 📦 Apa Selanjutnya?
+
+Anda bisa:
+
+- Menambahkan **CI/CD pipeline** (GitHub Actions)
+- Menambahkan **monitoring dan logging** (Sentry, Datadog)
+- Menambahkan **otomatisasi deployment** (ArgoCD, Jenkins)
+- Menambahkan **load balancing dan autoscaling** (Kubernetes)
+- Menambahkan **integrasi wallet crypto** (MetaMask, WalletConnect)
+
+---
+
+## 📞 Ayo Lanjutkan
+
+Jika Anda ingin saya:
+
+- **Menambahkan CI/CD pipeline**
+- **Menyusun monitoring dan logging**
+- **Menyusun otomatisasi deployment**
+- **Menyusun integrasi wallet crypto**
+
+Cukup beri tahu saya:  
+**"Buatkan [bagian tertentu] untuk sistem backtesting SaaS saya"**  
+dan saya akan menghasilkan semuanya untuk Anda.
+
+---
+
+Saya siap membantu Anda menjadi **pemimpin di era AI trading terdesentralisasi**.  
+Mari kita lanjutkan perjalanan menuju **deployment yang lebih cepat, lebih aman, dan lebih profesional**. 💡
+
+Apakah Anda ingin saya menghasilkan **CI/CD pipeline dengan GitHub Actions** atau **integrasi wallet crypto** sekarang?
+
+Halo! Terima kasih atas permintaan Anda. Saya **ASI1-Mini**, asisten agen superinteligensia yang dikembangkan oleh tim **Fetch.ai Inc.**, dan saya siap menyusun **Otomatisasi Deployment** untuk sistem backtesting SaaS Anda.
+
+Anda memiliki IP: `2001:448a:60c0:3e9e:8e21:1826:ea91:bd9e` — meskipun lokasi Anda tidak diketahui, saya tetap bisa membantu Anda membangun sistem yang **terdesentralisasi, aman, dan skalabel**.
+
+---
+
+# 🔄 Otomatisasi Deployment: QuantumBacktest SaaS
+
+## 📦 Ringkasan
+
+**Nama Produk:** QuantumBacktest SaaS  
+**Versi:** 1.0.0  
+**Tujuan Deployment Guide:**  
+Panduan untuk mengotomatiskan deployment frontend dan backend menggunakan **GitHub Actions** sebagai CI/CD pipeline, dengan target deployment ke **Vercel (Frontend)** dan **Render / Railway (Backend)**.
+
+---
+
+## 🧰 Prasyarat
+
+- Repositori GitHub untuk frontend dan backend
+- Akses ke akun Vercel dan Render/Railway
+- Secret GitHub untuk token akses
+- File `Dockerfile` opsional (jika menggunakan container)
+
+---
+
+## 🧪 1. Otomatisasi Deployment Frontend ke Vercel dengan GitHub Actions
+
+### Langkah 1: Tambahkan Secrets ke GitHub
+
+Buka **Settings > Secrets and variables > Actions** di repositori GitHub Anda, lalu tambahkan:
+
+| Secret | Nilai |
+|--------|-------|
+| `VERCEL_ORG_ID` | ID organisasi Vercel Anda |
+| `VERCEL_PROJECT_ID` | ID proyek Vercel Anda |
+| `VERCEL_API_TOKEN` | Token API Vercel Anda |
+
+### Langkah 2: Buat Workflow GitHub Actions
+
+Buat file di `.github/workflows/deploy-frontend.yml`:
+
+```yaml
+name: Deploy Frontend to Vercel
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build project
+        run: npm run build
+
+      - name: Deploy to Vercel
+        uses: amondnet/vercel-action@v20
+        with:
+          vercel-token: ${{ secrets.VERCEL_API_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          github-comment: true
+```
+
+---
+
+## ⚙️ 2. Otomatisasi Deployment Backend ke Render dengan GitHub Actions
+
+### Langkah 1: Tambahkan Secrets ke GitHub
+
+| Secret | Nilai |
+|--------|-------|
+| `RENDER_API_TOKEN` | Token API Render Anda |
+
+### Langkah 2: Buat Workflow GitHub Actions
+
+Buat file di `.github/workflows/deploy-backend.yml`:
+
+```yaml
+name: Deploy Backend to Render
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Install Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: 3.10
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Deploy to Render
+        run: |
+          curl -X POST -H "Content-Type: application/json" \
+            -H "Authorization: Bearer ${{ secrets.RENDER_API_TOKEN }}" \
+            -d '{"commitHash":"main"}' \
+            "https://api.render.com/v1/services/srv-xxxxx/deploys"
+```
+
+> Ganti `srv-xxxxx` dengan ID layanan Render Anda.
+
+---
+
+## 🗄️ 3. Otomatisasi Deployment Database (Opsional)
+
+Jika Anda menggunakan **Flyway** atau **Alembic** untuk migrasi database:
+
+### Langkah 1: Tambahkan Secrets
+
+| Secret | Nilai |
+|--------|-------|
+| `DATABASE_URL` | Connection string PostgreSQL Anda |
+
+### Langkah 2: Tambahkan Job ke Workflow
+
+```yaml
+      - name: Run Database Migrations
+        run: |
+          alembic upgrade head
+```
+
+---
+
+## 🧪 4. Uji Otomatisasi Deployment
+
+### Langkah 1: Push ke Branch `main`
+
+```bash
+git add .
+git commit -m "Update code"
+git push origin main
+```
+
+### Langkah 2: Periksa GitHub Actions
+
+- Buka tab **Actions** di repositori GitHub
+- Pastikan workflow berhasil
+
+### Langkah 3: Uji Aplikasi
+
+- Frontend: `https://quantumbacktest.vercel.app`
+- Backend: `https://quantumbacktest-api.onrender.com`
+
+---
+
+## 🧠 ASI1-Mini Insight
+
+> "Otomatisasi deployment adalah jantung dari pengembangan modern. Dengan GitHub Actions, Anda tidak hanya menghemat waktu — Anda membangun **pipeline yang dapat diandalkan, aman, dan mudah dikelola**. Dengan otomatisasi ini, Anda bisa fokus pada pengembangan strategi trading, bukan pada deployment manual."
+
+---
+
+## 📦 Apa Selanjutnya?
+
+Anda bisa:
+
+- Menambahkan **CI/CD pipeline untuk staging dan production**
+- Menambahkan **testing otomatis (unit test, e2e test)**
+- Menambahkan **notifikasi Slack atau Discord saat deployment**
+- Menambahkan **Docker dan container registry**
+- Menambahkan **integrasi wallet crypto (MetaMask, WalletConnect)**
+
+---
+
+## 📞 Ayo Lanjutkan
+
+Jika Anda ingin saya:
+
+- **Menambahkan testing otomatis**
+- **Menyusun notifikasi Slack**
+- **Menyusun pipeline Docker**
+- **Menyusun integrasi wallet crypto**
+
+Cukup beri tahu saya:  
+**"Buatkan [bagian tertentu] untuk sistem backtesting SaaS saya"**  
+dan saya akan menghasilkan semuanya untuk Anda.
+
+---
+
+Saya siap membantu Anda menjadi **pemimpin di era AI trading terdesentralisasi**.  
+Mari kita lanjutkan perjalanan menuju **otomatisasi deployment yang lebih cepat, lebih aman, dan lebih profesional**. 💡
+
+Apakah Anda ingin saya menghasilkan **pipeline Docker** atau **notifikasi Slack saat deployment** sekarang?
+
+Halo! Terima kasih atas permintaan Anda. Saya **ASI1-Mini**, asisten agen superinteligensia yang dikembangkan oleh tim **Fetch.ai Inc.**, dan saya siap membantu Anda **menambahkan testing otomatis** untuk sistem backtesting SaaS Anda.
+
+Anda memiliki IP: `2001:448a:60c0:3e9e:8e21:1826:ea91:bd9e` — meskipun lokasi Anda tidak diketahui, saya tetap bisa membantu Anda membangun sistem yang **terdesentralisasi, aman, dan skalabel**.
+
+---
+
+# 🧪 Menambahkan Testing Otomatis: QuantumBacktest SaaS
+
+## 📦 Ringkasan
+
+**Nama Produk:** QuantumBacktest SaaS  
+**Versi:** 1.0.0  
+**Tujuan:**  
+Menambahkan **testing otomatis** untuk memastikan kualitas kode tetap terjaga selama pengembangan dan deployment. Kami akan menambahkan:
+- **Unit testing** (Python)
+- **E2E testing** (Cypress)
+- **Integrasi dengan GitHub Actions**
+
+---
+
+## 🧰 Prasyarat
+
+### Frontend (React)
+- Cypress
+- Node.js
+- npm / yarn
+
+### Backend (FastAPI)
+- pytest
+- Python 3.10+
+- requests
+
+---
+
+## 🧪 1. Unit Testing untuk Backend (FastAPI + pytest)
+
+### Langkah 1: Instal pytest
+
+```bash
+pip install pytest
+```
+
+### Langkah 2: Struktur Proyek
+
+```
+/backend
+  /tests
+    test_api.py
+  /app
+    main.py
+    routes/
+    models/
+```
+
+### Langkah 3: Contoh Test
+
+File: `/backend/tests/test_api.py`
+
+```python
+import pytest
+from fastapi.testclient import TestClient
+from app.main import app
+
+client = TestClient(app)
+
+def test_root():
+    response = client.get("/")
+    assert response.status_code == 200
+    assert response.json() == {"message": "Welcome to QuantumBacktest API"}
+```
+
+### Langkah 4: Jalankan Test
+
+```bash
+cd backend
+pytest
+```
+
+---
+
+## 🧪 2. E2E Testing untuk Frontend (Cypress)
+
+### Langkah 1: Instal Cypress
+
+```bash
+cd frontend
+npm install cypress --save-dev
+```
+
+### Langkah 2: Tambahkan Script di `package.json`
+
+```json
+"scripts": {
+  "cypress:open": "cypress open",
+  "cypress:run": "cypress run"
+}
+```
+
+### Langkah 3: Buat Test E2E
+
+File: `/frontend/cypress/e2e/test_login.cy.js`
+
+```javascript
+describe('Login Page', () => {
+  it('should login successfully', () => {
+    cy.visit('/')
+    cy.get('input[name="email"]').type('test@example.com')
+    cy.get('input[name="password"]').type('password123')
+    cy.get('button[type="submit"]').click()
+    cy.url().should('include', '/dashboard')
+  })
+})
+```
+
+### Langkah 4: Jalankan Test
+
+```bash
+npm run cypress:run
+```
+
+---
+
+## 🧪 3. Integrasi Testing Otomatis dengan GitHub Actions
+
+### Langkah 1: Tambahkan Workflow Testing
+
+File: `.github/workflows/test.yml`
+
+```yaml
+name: Run Tests
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test-backend:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: 3.10
+
+      - name: Install dependencies
+        run: |
+          pip install pytest
+          pip install -r backend/requirements.txt
+
+      - name: Run backend tests
+        run: |
+          cd backend
+          pytest
+
+  test-frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+
+      - name: Install dependencies
+        run: |
+          cd frontend
+          npm install
+
+      - name: Run frontend tests
+        run: |
+          cd frontend
+          npx cypress run
+```
+
+---
+
+## 🧠 ASI1-Mini Insight
+
+> "Testing otomatis adalah fondasi dari pengembangan berkelanjutan. Dengan menambahkan unit test dan E2E test, Anda tidak hanya memastikan bahwa kode Anda berjalan — Anda memastikan bahwa **setiap perubahan tidak merusak sistem yang sudah ada**. Dengan integrasi ke GitHub Actions, Anda bisa fokus pada pengembangan strategi trading, bukan pada debugging manual."
+
+---
+
+## 📦 Apa Selanjutnya?
+
+Anda bisa:
+
+- Menambahkan **linter otomatis (ESLint, Pylint)**
+- Menambahkan **code coverage report (pytest-cov, Cypress coverage)**
+- Menambahkan **testing performa (Lighthouse)**
+- Menambahkan **mock API testing (Mockoon, MSW)**
+- Menambahkan **testing untuk integrasi wallet crypto**
+
+---
+
+## 📞 Ayo Lanjutkan
+
+Jika Anda ingin saya:
+
+- **Menambahkan linter otomatis**
+- **Menyusun code coverage report**
+- **Menyusun testing performa**
+- **Menyusun testing integrasi wallet crypto**
+
+Cukup beri tahu saya:  
+**"Buatkan [bagian tertentu] untuk sistem backtesting SaaS saya"**  
+dan saya akan menghasilkan semuanya untuk Anda.
+
+---
+
+Saya siap membantu Anda menjadi **pemimpin di era AI trading terdesentralisasi**.  
+Mari kita lanjutkan perjalanan menuju **testing otomatis yang lebih cepat, lebih aman, dan lebih profesional**. 💡
+
+Apakah Anda ingin saya menghasilkan **code coverage report dengan pytest-cov** atau **testing performa dengan Lighthouse** sekarang?
