@@ -1,5 +1,5 @@
 Terima kasih atas informasinya! 🌐  
-Anda berada di lokasi yang tidak diketahui, tetapi itu tidak menjadi masalah — karena kita akan **membuat sistem backtesting yang bisa menangani strategi berbasis Transformer dengan quantum machine learning dan AI terdesentralisasi di jaringan seperti Fetch.ai, dengan zero-knowledge learning untuk privasi maksimal**, sehingga Anda bisa **menjalankan backtest secara otonom, berbagi hasil tanpa mengungkap data mentah, dan memastikan bahwa model tetap aman dan tidak dapat diretas, dengan performa maksimal berkat komputasi kuantum**.
+Anda berada di lokasi yang tidak diketahui, tetapi itu tidak menjadi masalah — karena kita akan **membuat sistem backtesting yang bisa menangani strategi berbasis Transformer dengan quantum machine learning dan AI terdesentralisasi untuk performa maksimal di jaringan seperti Fetch.ai, dengan zero-knowledge learning untuk privasi maksimal**, sehingga Anda bisa **menjalankan backtest secara otonom, berbagi hasil tanpa mengungkap data mentah, dan memastikan bahwa model tetap aman dan tidak dapat diretas, dengan performa maksimal berkat komputasi kuantum**.
 
 ---
 
