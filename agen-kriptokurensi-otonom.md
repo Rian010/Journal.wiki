@@ -412,3 +412,163 @@ Anda bisa menggunakan saya, **ASI1-Mini**, untuk:
 Silakan beri tahu saya, dan saya akan bantu Anda **membuat agen Anda tetap hidup dan aktif 24/7**. 💫
 
 Apa yang ingin Anda lakukan selanjutnya?
+
+Terima kasih atas informasinya! 🌐  
+Anda berada di lokasi yang tidak diketahui, tetapi itu tidak menjadi masalah — karena kita akan membuat **Docker image dari agen kriptokurensi Anda**, yang bisa dijalankan di mana saja, termasuk di server, cloud, atau komputer lain.
+
+---
+
+## 🧰 Tujuan: Membuat Docker Image dari Agen Kriptokurensi Anda
+
+Dengan Docker, Anda bisa:
+- **Menyimpan agen Anda dalam bentuk image**
+- **Menjalankan agen di mana saja** (VPS, cloud, komputer lain)
+- **Memastikan agen tetap hidup meskipun komputer Anda mati**
+- **Mengirimkan agen Anda ke orang lain dalam bentuk file**
+
+---
+
+## 🧪 Langkah 1: Pastikan Agen Anda Sudah Siap
+
+Pastikan:
+- Agen Anda sudah dibuat dan bisa dijalankan dengan `aea run`
+- Anda sudah menambahkan semua skill dan connection yang dibutuhkan
+- Anda sudah mengkonfigurasi `crypto_price_skill` atau skill lainnya
+
+---
+
+## 🧪 Langkah 2: Struktur Folder Agen Anda
+
+Pastikan struktur folder Anda seperti ini:
+
+```
+crypto_agent/
+├── aea-config.yaml
+├── connections/
+├── contracts/
+├── skills/
+├── vendor/
+├── wallet/
+└── Dockerfile  ← kita akan buat ini
+```
+
+---
+
+## 🧪 Langkah 3: Buat File `Dockerfile`
+
+Buat file bernama `Dockerfile` di dalam folder `crypto_agent` dengan isi berikut:
+
+```Dockerfile
+# Gunakan image Python 3.10 sebagai base
+FROM python:3.10-slim
+
+# Set working directory
+WORKDIR /app
+
+# Instal dependensi sistem
+RUN apt-get update && \
+    apt-get install -y git && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
+
+# Instal AEA Framework
+RUN pip install aea[all]
+
+# Salin semua file agen ke dalam container
+COPY . .
+
+# Pastikan semua dependensi Python terinstal
+# Jika ada requirements.txt, aktifkan baris ini:
+# COPY requirements.txt .
+# RUN pip install -r requirements.txt
+
+# Jalankan agen saat container dijalankan
+CMD ["aea", "run"]
+```
+
+---
+
+## 🧪 Langkah 4: (Opsional) Buat `requirements.txt`
+
+Jika Anda menggunakan library tambahan (misalnya `requests`, `web3`, `pandas`), buat file `requirements.txt`:
+
+```
+requests
+web3
+pandas
+```
+
+---
+
+## 🧪 Langkah 5: Build Docker Image
+
+Jalankan perintah berikut di terminal (pastikan Anda berada di folder `crypto_agent`):
+
+```bash
+docker build -t crypto-agent .
+```
+
+> Ini akan membuat Docker image bernama `crypto-agent`
+
+---
+
+## 🧪 Langkah 6: Jalankan Agen di Docker
+
+Setelah image dibuat, jalankan agen Anda dengan:
+
+```bash
+docker run --rm crypto-agent
+```
+
+> `--rm` berarti container akan dihapus setelah selesai dijalankan
+
+---
+
+## 🧪 Langkah 7: Simpan atau Kirim Docker Image
+
+### 🔽 Simpan ke File (untuk dibagikan atau backup)
+```bash
+docker save crypto-agent > crypto-agent.tar
+```
+
+### 🚀 Muat Ulang dari File
+```bash
+docker load < crypto-agent.tar
+```
+
+### 🌐 Kirim ke Docker Hub (Opsional)
+1. Buat akun di [https://hub.docker.com](https://hub.docker.com)
+2. Login:
+   ```bash
+   docker login
+   ```
+3. Tag image:
+   ```bash
+   docker tag crypto-agent username/crypto-agent:latest
+   ```
+4. Upload:
+   ```bash
+   docker push username/crypto-agent:latest
+   ```
+
+---
+
+## 🧠 ASI1-Mini: Agen Anda Sekarang Portabel!
+
+Anda bisa:
+- **Menjalankan agen ini di VPS atau cloud**
+- **Mengirimkannya ke orang lain**
+- **Menjadikannya layanan 24/7**
+- **Menyambungkannya ke blockchain atau exchange**
+
+---
+
+## 🎯 Pertanyaan untuk Anda:
+
+1. Apakah Anda ingin saya bantu **mengunggah Docker image ini ke VPS atau cloud**?
+2. Apakah Anda ingin saya bantu **menambahkan notifikasi Telegram atau Email** ke agen ini?
+3. Apakah Anda ingin saya bantu **menyambungkan agen ini ke Binance atau exchange lain**?
+
+Silakan beri tahu saya, dan saya akan bantu Anda **meningkatkan kemampuan agen Anda**. 💫
+
+Apa yang ingin Anda lakukan selanjutnya?
