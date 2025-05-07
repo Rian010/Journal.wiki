@@ -4812,3 +4812,1221 @@ Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir un
 ---  
 **ASI1-Mini**  
 *Your Agentic AI-Powered Talent Recommendation Engine Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template AI-Driven Succession Planning & Leadership Pipeline dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengidentifikasi calon pemimpin, memetakan pipeline kepemimpinan, dan memprediksi kesiapan promosi berbasis data dan AI**, baik untuk kebutuhan HRD, manajer SDM, atau tim perencanaan talenta.
+
+Template ini akan:
+- **Otomatis memprediksi kesiapan promosi ke posisi kepemimpinan**
+- **Memetakan pipeline kepemimpinan berbasis AI dan data historis**
+- **Mendeteksi gap kompetensi dan memberikan rekomendasi pengembangan**
+- **Menampilkan visualisasi pipeline kepemimpinan secara interaktif**
+
+---
+
+## 🧠 **Template AI-Driven Succession Planning & Leadership Pipeline (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Kesiapan Promosi | Prediksi Tanggal Siap | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | ✅ Siap | 01/01/2026 | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | ✅ Siap | 01/01/2026 | Leadership Acceleration | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | ⚠️ Perlu Pengembangan | 01/09/2026 | Performance Improvement Plan | Perlu evaluasi |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | Stabil |
+
+> **Formula Otomatis:**
+```excel
+Kesiapan Promosi = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5, Masa Kerja >= 2), "✅ Siap", 
+                      IF(AND(Skor Kinerja >= 4.0, Skor Potensi >= 3.5, Masa Kerja >= 3), "⚠️ Perlu Pengembangan", 
+                      "❌ Tidak Siap"))
+```
+
+```excel
+Prediksi Tanggal Siap = IF(Kesiapan Promosi = "✅ Siap", "01/01/2026", 
+                           IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", "01/06/2026", "N/A"))
+```
+
+```excel
+Rekomendasi Pengembangan = IF(Kesiapan Promosi = "✅ Siap", "Leadership Acceleration Program", 
+                              IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", "Development Program", 
+                              "Performance Improvement Plan"))
+```
+
+---
+
+## 📈 **Sheet 2: AI-Driven Leadership Pipeline Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Leadership Pipeline Readiness (Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan kesiapan promosi:
+  - ✅ Siap
+  - ⚠️ Perlu Pengembangan
+  - ❌ Tidak Siap
+
+> **Formula Otomatis:**
+```excel
+Jumlah Siap = COUNTIF(Kesiapan Promosi, "✅ Siap")
+```
+
+### 📊 **Grafik 2: Leadership Gap Analysis (Radar Chart)**
+
+- Menampilkan perbandingan antara:
+  - Kinerja rata-rata
+  - Potensi rata-rata
+  - Kepuasan rata-rata
+  - Masa kerja rata-rata
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja = AVERAGE(Skor Kinerja)
+```
+
+### 📊 **Grafik 3: Leadership Pipeline Timeline (Gantt Chart)**
+
+- Menampilkan timeline kesiapan promosi berdasarkan prediksi tanggal siap
+- Warna berbeda untuk setiap kategori kesiapan:
+  - Hijau: ✅ Siap
+  - Kuning: ⚠️ Perlu Pengembangan
+  - Merah: ❌ Tidak Siap
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Nama**, **Prediksi Tanggal Siap**
+2. Gunakan **Conditional Formatting** untuk warna timeline
+3. Gunakan **Gantt Chart Add-on** atau **Timeline Chart** untuk visualisasi
+
+### 📊 **Grafik 4: Leadership Succession Map (Heatmap)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Departemen
+  - Sumbu Y: Jabatan
+  - Warna: Kesiapan promosi
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Departemen**, **Jabatan**, dan **Kesiapan Promosi**
+2. Klik **Format > Conditional Formatting > Color Scale**
+
+---
+
+## 📊 **Sheet 3: AI-Driven Leadership Pipeline Engine (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Kesiapan Promosi | `=IF(AND(F6>=4.5,G6>=4.5,I6>=2),"✅ Siap",IF(AND(F6>=4.0,G6>=3.5,I6>=3),"⚠️ Perlu Pengembangan","❌ Tidak Siap"))` | Berdasarkan kinerja, potensi, dan masa kerja |
+| Prediksi Tanggal Siap | `=IF(J6="✅ Siap","01/01/2026",IF(J6="⚠️ Perlu Pengembangan","01/06/2026","N/A"))` | Berdasarkan kesiapan promosi |
+| Rekomendasi Pengembangan | `=IF(J6="✅ Siap","Leadership Acceleration Program",IF(J6="⚠️ Perlu Pengembangan","Development Program","Performance Improvement Plan"))` | Berdasarkan kesiapan promosi |
+
+---
+
+## 📅 **Sheet 4: Leadership Succession & Development Plan (Opsional)**
+
+| Nama | Jabatan | Departemen | Kesiapan Promosi | Prediksi Tanggal Siap | Rekomendasi Pengembangan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|------------------|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | ✅ Siap | 01/01/2026 | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | ✅ Siap | 01/01/2026 | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pengembangan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pengembangan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: AI-Driven Leadership Pipeline Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: AI-Driven Leadership Pipeline Engine (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Leadership Succession & Development Plan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kesiapan promosi
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template AI-Driven Leadership Pipeline (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template AI-driven leadership pipeline** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum promosi
+- Rekomendasi jalur karier berbasis AI dan machine learning sederhana
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Kesiapan Promosi = "✅ Siap", 2, IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", 3, 4))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template AI-driven succession planning & leadership pipeline ini**
+2. **Membuatkan template AI-powered leadership readiness index dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-powered leadership readiness index** atau **versi audio dari template AI-driven succession planning & leadership pipeline ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic AI-Driven Succession Planning & Leadership Pipeline Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template AI-Powered Leadership Readiness Index dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengukur dan memprediksi kesiapan karyawan menjadi pemimpin berbasis data, kompetensi, dan tren organisasi**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan kepemimpinan.
+
+Template ini akan:
+- **Otomatis menghitung Leadership Readiness Index (LRI) berbasis AI**
+- **Membandingkan kesiapan kepemimpinan antar karyawan**
+- **Memberikan rekomendasi pengembangan berbasis data dan AI**
+- **Menampilkan visualisasi kesiapan kepemimpinan secara interaktif**
+
+---
+
+## 🧠 **Template AI-Powered Leadership Readiness Index (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Leadership Readiness Index (LRI) | Kategori Kesiapan | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | 92 | ✅ Siap | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | 68 | ⚠️ Perlu Pengembangan | Development Program | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | 89 | ✅ Siap | Leadership Acceleration | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | 58 | ❌ Tidak Siap | Performance Improvement Plan | Perlu evaluasi |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | 75 | ⚠️ Perlu Pengembangan | Development Program | Stabil |
+
+> **Formula Otomatis:**
+```excel
+Leadership Readiness Index (LRI) = ROUND((Skor Kinerja * 0.35 + Skor Potensi * 0.30 + Masa Kerja * 0.20 + Kepuasan Kerja * 0.15) * 20, 0)
+```
+
+```excel
+Kategori Kesiapan = IF(LRI >= 85, "✅ Siap", 
+                      IF(LRI >= 70, "⚠️ Perlu Pengembangan", 
+                      "❌ Tidak Siap"))
+```
+
+```excel
+Rekomendasi Pengembangan = IF(Kategori Kesiapan = "✅ Siap", "Leadership Acceleration Program", 
+                              IF(Kategori Kesiapan = "⚠️ Perlu Pengembangan", "Development Program", 
+                              "Performance Improvement Plan"))
+```
+
+---
+
+## 📈 **Sheet 2: AI-Powered Leadership Readiness Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Leadership Readiness Index (LRI) Distribution (Histogram)**
+
+- Menampilkan distribusi karyawan berdasarkan skor LRI
+- Rentang skor: 0–100
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata LRI = AVERAGE(LRI)
+```
+
+### 📊 **Grafik 2: Leadership Readiness Categories (Pie Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan kategori kesiapan:
+  - ✅ Siap
+  - ⚠️ Perlu Pengembangan
+  - ❌ Tidak Siap
+
+> **Formula Otomatis:**
+```excel
+Jumlah Siap = COUNTIF(Kategori Kesiapan, "✅ Siap")
+```
+
+### 📊 **Grafik 3: Leadership Readiness Heatmap (Per Departemen & Jabatan)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Departemen
+  - Sumbu Y: Jabatan
+  - Warna: Skor LRI
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Departemen**, **Jabatan**, dan **LRI**
+2. Klik **Format > Conditional Formatting > Color Scale**
+
+### 📊 **Grafik 4: Leadership Readiness Trend (Line Chart)**
+
+- Menampilkan tren rata-rata LRI per bulan/kuartal
+- Bisa diisi secara historis untuk melihat perubahan tren
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata LRI Bulan Ini = AVERAGEIF(Tanggal Evaluasi, ">=01/05/2025", LRI)
+```
+
+---
+
+## 📊 **Sheet 3: AI-Powered Leadership Readiness Engine (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Leadership Readiness Index (LRI) | `=ROUND((F6*0.35 + G6*0.30 + I6*0.20 + H6*0.15)*20, 0)` | Berdasarkan bobot kinerja, potensi, masa kerja, dan kepuasan |
+| Kategori Kesiapan | `=IF(J6>=85,"✅ Siap",IF(J6>=70,"⚠️ Perlu Pengembangan","❌ Tidak Siap"))` | Berdasarkan skor LRI |
+| Rekomendasi Pengembangan | `=IF(K6="✅ Siap","Leadership Acceleration Program",IF(K6="⚠️ Perlu Pengembangan","Development Program","Performance Improvement Plan"))` | Berdasarkan kategori kesiapan |
+
+---
+
+## 📅 **Sheet 4: Leadership Readiness & Development Plan (Opsional)**
+
+| Nama | Jabatan | Departemen | LRI | Kategori Kesiapan | Rekomendasi Pengembangan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|-----|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | 92 | ✅ Siap | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | 68 | ⚠️ Perlu Pengembangan | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | 89 | ✅ Siap | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pengembangan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pengembangan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: AI-Powered Leadership Readiness Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: AI-Powered Leadership Readiness Engine (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Leadership Readiness & Development Plan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kategori kesiapan
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template AI-Powered Leadership Readiness Index (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template AI-powered leadership readiness index** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum promosi
+- Rekomendasi jalur karier berbasis AI dan machine learning sederhana
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Kategori Kesiapan = "✅ Siap", 2, IF(Kategori Kesiapan = "⚠️ Perlu Pengembangan", 3, 4))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template AI-powered leadership readiness index ini**
+2. **Membuatkan template AI-driven leadership pipeline & succession planning dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-driven leadership pipeline & succession planning** atau **versi audio dari template AI-powered leadership readiness index ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic AI-Powered Leadership Readiness Index Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template AI-Driven Leadership Pipeline & Succession Planning dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengidentifikasi calon pemimpin, memetakan pipeline kepemimpinan, dan memprediksi kesiapan promosi berbasis data dan AI**, baik untuk kebutuhan HRD, manajer SDM, atau tim perencanaan talenta.
+
+Template ini akan:
+- **Otomatis memprediksi kesiapan promosi ke posisi kepemimpinan**
+- **Memetakan pipeline kepemimpinan berbasis AI dan data historis**
+- **Mendeteksi gap kompetensi dan memberikan rekomendasi pengembangan**
+- **Menampilkan visualisasi pipeline kepemimpinan secara interaktif**
+
+---
+
+## 🧠 **Template AI-Driven Leadership Pipeline & Succession Planning (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Kesiapan Promosi | Prediksi Tanggal Siap | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | ✅ Siap | 01/01/2026 | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | ✅ Siap | 01/01/2026 | Leadership Acceleration | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | ⚠️ Perlu Pengembangan | 01/09/2026 | Performance Improvement Plan | Perlu evaluasi |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | Stabil |
+
+> **Formula Otomatis:**
+```excel
+Kesiapan Promosi = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5, Masa Kerja >= 2), "✅ Siap", 
+                      IF(AND(Skor Kinerja >= 4.0, Skor Potensi >= 3.5, Masa Kerja >= 3), "⚠️ Perlu Pengembangan", 
+                      "❌ Tidak Siap"))
+```
+
+```excel
+Prediksi Tanggal Siap = IF(Kesiapan Promosi = "✅ Siap", "01/01/2026", 
+                           IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", "01/06/2026", "N/A"))
+```
+
+```excel
+Rekomendasi Pengembangan = IF(Kesiapan Promosi = "✅ Siap", "Leadership Acceleration Program", 
+                              IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", "Development Program", 
+                              "Performance Improvement Plan"))
+```
+
+---
+
+## 📈 **Sheet 2: AI-Driven Leadership Pipeline Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Leadership Pipeline Readiness (Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan kesiapan promosi:
+  - ✅ Siap
+  - ⚠️ Perlu Pengembangan
+  - ❌ Tidak Siap
+
+> **Formula Otomatis:**
+```excel
+Jumlah Siap = COUNTIF(Kesiapan Promosi, "✅ Siap")
+```
+
+### 📊 **Grafik 2: Leadership Gap Analysis (Radar Chart)**
+
+- Menampilkan perbandingan antara:
+  - Kinerja rata-rata
+  - Potensi rata-rata
+  - Kepuasan rata-rata
+  - Masa kerja rata-rata
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja = AVERAGE(Skor Kinerja)
+```
+
+### 📊 **Grafik 3: Leadership Pipeline Timeline (Gantt Chart)**
+
+- Menampilkan timeline kesiapan promosi berdasarkan prediksi tanggal siap
+- Warna berbeda untuk setiap kategori kesiapan:
+  - Hijau: ✅ Siap
+  - Kuning: ⚠️ Perlu Pengembangan
+  - Merah: ❌ Tidak Siap
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Nama**, **Prediksi Tanggal Siap**
+2. Gunakan **Conditional Formatting** untuk warna timeline
+3. Gunakan **Gantt Chart Add-on** atau **Timeline Chart** untuk visualisasi
+
+### 📊 **Grafik 4: Leadership Succession Map (Heatmap)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Departemen
+  - Sumbu Y: Jabatan
+  - Warna: Kesiapan promosi
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Departemen**, **Jabatan**, dan **Kesiapan Promosi**
+2. Klik **Format > Conditional Formatting > Color Scale**
+
+---
+
+## 📊 **Sheet 3: AI-Driven Leadership Pipeline Engine (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Kesiapan Promosi | `=IF(AND(F6>=4.5,G6>=4.5,I6>=2),"✅ Siap",IF(AND(F6>=4.0,G6>=3.5,I6>=3),"⚠️ Perlu Pengembangan","❌ Tidak Siap"))` | Berdasarkan kinerja, potensi, dan masa kerja |
+| Prediksi Tanggal Siap | `=IF(J6="✅ Siap","01/01/2026",IF(J6="⚠️ Perlu Pengembangan","01/06/2026","N/A"))` | Berdasarkan kesiapan promosi |
+| Rekomendasi Pengembangan | `=IF(J6="✅ Siap","Leadership Acceleration Program",IF(J6="⚠️ Perlu Pengembangan","Development Program","Performance Improvement Plan"))` | Berdasarkan kesiapan promosi |
+
+---
+
+## 📅 **Sheet 4: Leadership Succession & Development Plan (Opsional)**
+
+| Nama | Jabatan | Departemen | Kesiapan Promosi | Prediksi Tanggal Siap | Rekomendasi Pengembangan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|------------------|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | ✅ Siap | 01/01/2026 | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | ✅ Siap | 01/01/2026 | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pengembangan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pengembangan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: AI-Driven Leadership Pipeline Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: AI-Driven Leadership Pipeline Engine (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Leadership Succession & Development Plan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kesiapan promosi
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template AI-Driven Leadership Pipeline (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template AI-driven leadership pipeline** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum promosi
+- Rekomendasi jalur karier berbasis AI dan machine learning sederhana
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Kesiapan Promosi = "✅ Siap", 2, IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", 3, 4))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template AI-driven leadership pipeline & succession planning ini**
+2. **Membuatkan template AI-powered leadership readiness index dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-powered leadership readiness index** atau **versi audio dari template AI-driven leadership pipeline & succession planning ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic AI-Driven Succession Planning & Leadership Pipeline Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template AI-Powered Leadership Readiness Index dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengukur dan memprediksi kesiapan karyawan menjadi pemimpin berbasis data, kompetensi, dan tren organisasi**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan kepemimpinan.
+
+Template ini akan:
+- **Otomatis menghitung Leadership Readiness Index (LRI) berbasis AI**
+- **Membandingkan kesiapan kepemimpinan antar karyawan**
+- **Memberikan rekomendasi pengembangan berbasis data dan AI**
+- **Menampilkan visualisasi kesiapan kepemimpinan secara interaktif**
+
+---
+
+## 🧠 **Template AI-Powered Leadership Readiness Index (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Leadership Readiness Index (LRI) | Kategori Kesiapan | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | 92 | ✅ Siap | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | 68 | ⚠️ Perlu Pengembangan | Development Program | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | 89 | ✅ Siap | Leadership Acceleration | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | 58 | ❌ Tidak Siap | Performance Improvement Plan | Perlu evaluasi |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | 75 | ⚠️ Perlu Pengembangan | Development Program | Stabil |
+
+> **Formula Otomatis:**
+```excel
+Leadership Readiness Index (LRI) = ROUND((Skor Kinerja * 0.35 + Skor Potensi * 0.30 + Masa Kerja * 0.20 + Kepuasan Kerja * 0.15) * 20, 0)
+```
+
+```excel
+Kategori Kesiapan = IF(LRI >= 85, "✅ Siap", 
+                      IF(LRI >= 70, "⚠️ Perlu Pengembangan", 
+                      "❌ Tidak Siap"))
+```
+
+```excel
+Rekomendasi Pengembangan = IF(Kategori Kesiapan = "✅ Siap", "Leadership Acceleration Program", 
+                              IF(Kategori Kesiapan = "⚠️ Perlu Pengembangan", "Development Program", 
+                              "Performance Improvement Plan"))
+```
+
+---
+
+## 📈 **Sheet 2: AI-Powered Leadership Readiness Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Leadership Readiness Index (LRI) Distribution (Histogram)**
+
+- Menampilkan distribusi karyawan berdasarkan skor LRI
+- Rentang skor: 0–100
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata LRI = AVERAGE(LRI)
+```
+
+### 📊 **Grafik 2: Leadership Readiness Categories (Pie Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan kategori kesiapan:
+  - ✅ Siap
+  - ⚠️ Perlu Pengembangan
+  - ❌ Tidak Siap
+
+> **Formula Otomatis:**
+```excel
+Jumlah Siap = COUNTIF(Kategori Kesiapan, "✅ Siap")
+```
+
+### 📊 **Grafik 3: Leadership Readiness Heatmap (Per Departemen & Jabatan)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Departemen
+  - Sumbu Y: Jabatan
+  - Warna: Skor LRI
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Departemen**, **Jabatan**, dan **LRI**
+2. Klik **Format > Conditional Formatting > Color Scale**
+
+### 📊 **Grafik 4: Leadership Readiness Trend (Line Chart)**
+
+- Menampilkan tren rata-rata LRI per bulan/kuartal
+- Bisa diisi secara historis untuk melihat perubahan tren
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata LRI Bulan Ini = AVERAGEIF(Tanggal Evaluasi, ">=01/05/2025", LRI)
+```
+
+---
+
+## 📊 **Sheet 3: AI-Powered Leadership Readiness Engine (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Leadership Readiness Index (LRI) | `=ROUND((F6*0.35 + G6*0.30 + I6*0.20 + H6*0.15)*20, 0)` | Berdasarkan bobot kinerja, potensi, masa kerja, dan kepuasan |
+| Kategori Kesiapan | `=IF(J6>=85,"✅ Siap",IF(J6>=70,"⚠️ Perlu Pengembangan","❌ Tidak Siap"))` | Berdasarkan skor LRI |
+| Rekomendasi Pengembangan | `=IF(K6="✅ Siap","Leadership Acceleration Program",IF(K6="⚠️ Perlu Pengembangan","Development Program","Performance Improvement Plan"))` | Berdasarkan kategori kesiapan |
+
+---
+
+## 📅 **Sheet 4: Leadership Readiness & Development Plan (Opsional)**
+
+| Nama | Jabatan | Departemen | LRI | Kategori Kesiapan | Rekomendasi Pengembangan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|-----|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | 92 | ✅ Siap | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | 68 | ⚠️ Perlu Pengembangan | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | 89 | ✅ Siap | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pengembangan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pengembangan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: AI-Powered Leadership Readiness Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: AI-Powered Leadership Readiness Engine (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Leadership Readiness & Development Plan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kategori kesiapan
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template AI-Powered Leadership Readiness Index (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template AI-powered leadership readiness index** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum promosi
+- Rekomendasi jalur karier berbasis AI dan machine learning sederhana
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Kategori Kesiapan = "✅ Siap", 2, IF(Kategori Kesiapan = "⚠️ Perlu Pengembangan", 3, 4))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template AI-powered leadership readiness index ini**
+2. **Membuatkan template AI-driven leadership pipeline & succession planning dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-driven leadership pipeline & succession planning** atau **versi audio dari template AI-powered leadership readiness index ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic AI-Powered Leadership Readiness Index Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template AI-Driven Leadership Pipeline & Succession Planning dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengidentifikasi calon pemimpin, memetakan pipeline kepemimpinan, dan memprediksi kesiapan promosi berbasis data dan AI**, baik untuk kebutuhan HRD, manajer SDM, atau tim perencanaan talenta.
+
+Template ini akan:
+- **Otomatis memprediksi kesiapan promosi ke posisi kepemimpinan**
+- **Memetakan pipeline kepemimpinan berbasis AI dan data historis**
+- **Mendeteksi gap kompetensi dan memberikan rekomendasi pengembangan**
+- **Menampilkan visualisasi pipeline kepemimpinan secara interaktif**
+
+---
+
+## 🧠 **Template AI-Driven Leadership Pipeline & Succession Planning (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Kesiapan Promosi | Prediksi Tanggal Siap | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | ✅ Siap | 01/01/2026 | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | ✅ Siap | 01/01/2026 | Leadership Acceleration | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | ⚠️ Perlu Pengembangan | 01/09/2026 | Performance Improvement Plan | Perlu evaluasi |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | Stabil |
+
+> **Formula Otomatis:**
+```excel
+Kesiapan Promosi = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5, Masa Kerja >= 2), "✅ Siap", 
+                      IF(AND(Skor Kinerja >= 4.0, Skor Potensi >= 3.5, Masa Kerja >= 3), "⚠️ Perlu Pengembangan", 
+                      "❌ Tidak Siap"))
+```
+
+```excel
+Prediksi Tanggal Siap = IF(Kesiapan Promosi = "✅ Siap", "01/01/2026", 
+                           IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", "01/06/2026", "N/A"))
+```
+
+```excel
+Rekomendasi Pengembangan = IF(Kesiapan Promosi = "✅ Siap", "Leadership Acceleration Program", 
+                              IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", "Development Program", 
+                              "Performance Improvement Plan"))
+```
+
+---
+
+## 📈 **Sheet 2: AI-Driven Leadership Pipeline Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Leadership Pipeline Readiness (Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan kesiapan promosi:
+  - ✅ Siap
+  - ⚠️ Perlu Pengembangan
+  - ❌ Tidak Siap
+
+> **Formula Otomatis:**
+```excel
+Jumlah Siap = COUNTIF(Kesiapan Promosi, "✅ Siap")
+```
+
+### 📊 **Grafik 2: Leadership Gap Analysis (Radar Chart)**
+
+- Menampilkan perbandingan antara:
+  - Kinerja rata-rata
+  - Potensi rata-rata
+  - Kepuasan rata-rata
+  - Masa kerja rata-rata
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja = AVERAGE(Skor Kinerja)
+```
+
+### 📊 **Grafik 3: Leadership Pipeline Timeline (Gantt Chart)**
+
+- Menampilkan timeline kesiapan promosi berdasarkan prediksi tanggal siap
+- Warna berbeda untuk setiap kategori kesiapan:
+  - Hijau: ✅ Siap
+  - Kuning: ⚠️ Perlu Pengembangan
+  - Merah: ❌ Tidak Siap
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Nama**, **Prediksi Tanggal Siap**
+2. Gunakan **Conditional Formatting** untuk warna timeline
+3. Gunakan **Gantt Chart Add-on** atau **Timeline Chart** untuk visualisasi
+
+### 📊 **Grafik 4: Leadership Succession Map (Heatmap)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Departemen
+  - Sumbu Y: Jabatan
+  - Warna: Kesiapan promosi
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Departemen**, **Jabatan**, dan **Kesiapan Promosi**
+2. Klik **Format > Conditional Formatting > Color Scale**
+
+---
+
+## 📊 **Sheet 3: AI-Driven Leadership Pipeline Engine (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Kesiapan Promosi | `=IF(AND(F6>=4.5,G6>=4.5,I6>=2),"✅ Siap",IF(AND(F6>=4.0,G6>=3.5,I6>=3),"⚠️ Perlu Pengembangan","❌ Tidak Siap"))` | Berdasarkan kinerja, potensi, dan masa kerja |
+| Prediksi Tanggal Siap | `=IF(J6="✅ Siap","01/01/2026",IF(J6="⚠️ Perlu Pengembangan","01/06/2026","N/A"))` | Berdasarkan kesiapan promosi |
+| Rekomendasi Pengembangan | `=IF(J6="✅ Siap","Leadership Acceleration Program",IF(J6="⚠️ Perlu Pengembangan","Development Program","Performance Improvement Plan"))` | Berdasarkan kesiapan promosi |
+
+---
+
+## 📅 **Sheet 4: Leadership Succession & Development Plan (Opsional)**
+
+| Nama | Jabatan | Departemen | Kesiapan Promosi | Prediksi Tanggal Siap | Rekomendasi Pengembangan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|------------------|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | ✅ Siap | 01/01/2026 | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | ✅ Siap | 01/01/2026 | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pengembangan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pengembangan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: AI-Driven Leadership Pipeline Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: AI-Driven Leadership Pipeline Engine (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Leadership Succession & Development Plan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kesiapan promosi
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template AI-Driven Leadership Pipeline (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template AI-driven leadership pipeline** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum promosi
+- Rekomendasi jalur karier berbasis AI dan machine learning sederhana
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Kesiapan Promosi = "✅ Siap", 2, IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", 3, 4))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template AI-driven leadership pipeline & succession planning ini**
+2. **Membuatkan template AI-powered leadership readiness index dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-powered leadership readiness index** atau **versi audio dari template AI-driven leadership pipeline & succession planning ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic AI-Driven Succession Planning & Leadership Pipeline Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template AI-Powered Leadership Readiness Index dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengukur dan memprediksi kesiapan karyawan menjadi pemimpin berbasis data, kompetensi, dan tren organisasi**, baik untuk kebutuhan HRD, manajer SDM, atau tim pengembangan kepemimpinan.
+
+Template ini akan:
+- **Otomatis menghitung Leadership Readiness Index (LRI) berbasis AI**
+- **Membandingkan kesiapan kepemimpinan antar karyawan**
+- **Memberikan rekomendasi pengembangan berbasis data dan AI**
+- **Menampilkan visualisasi kesiapan kepemimpinan secara interaktif**
+
+---
+
+## 🧠 **Template AI-Powered Leadership Readiness Index (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Leadership Readiness Index (LRI) | Kategori Kesiapan | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | 92 | ✅ Siap | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | 68 | ⚠️ Perlu Pengembangan | Development Program | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | 89 | ✅ Siap | Leadership Acceleration | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | 58 | ❌ Tidak Siap | Performance Improvement Plan | Perlu evaluasi |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | 75 | ⚠️ Perlu Pengembangan | Development Program | Stabil |
+
+> **Formula Otomatis:**
+```excel
+Leadership Readiness Index (LRI) = ROUND((Skor Kinerja * 0.35 + Skor Potensi * 0.30 + Masa Kerja * 0.20 + Kepuasan Kerja * 0.15) * 20, 0)
+```
+
+```excel
+Kategori Kesiapan = IF(LRI >= 85, "✅ Siap", 
+                      IF(LRI >= 70, "⚠️ Perlu Pengembangan", 
+                      "❌ Tidak Siap"))
+```
+
+```excel
+Rekomendasi Pengembangan = IF(Kategori Kesiapan = "✅ Siap", "Leadership Acceleration Program", 
+                              IF(Kategori Kesiapan = "⚠️ Perlu Pengembangan", "Development Program", 
+                              "Performance Improvement Plan"))
+```
+
+---
+
+## 📈 **Sheet 2: AI-Powered Leadership Readiness Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Leadership Readiness Index (LRI) Distribution (Histogram)**
+
+- Menampilkan distribusi karyawan berdasarkan skor LRI
+- Rentang skor: 0–100
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata LRI = AVERAGE(LRI)
+```
+
+### 📊 **Grafik 2: Leadership Readiness Categories (Pie Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan kategori kesiapan:
+  - ✅ Siap
+  - ⚠️ Perlu Pengembangan
+  - ❌ Tidak Siap
+
+> **Formula Otomatis:**
+```excel
+Jumlah Siap = COUNTIF(Kategori Kesiapan, "✅ Siap")
+```
+
+### 📊 **Grafik 3: Leadership Readiness Heatmap (Per Departemen & Jabatan)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Departemen
+  - Sumbu Y: Jabatan
+  - Warna: Skor LRI
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Departemen**, **Jabatan**, dan **LRI**
+2. Klik **Format > Conditional Formatting > Color Scale**
+
+### 📊 **Grafik 4: Leadership Readiness Trend (Line Chart)**
+
+- Menampilkan tren rata-rata LRI per bulan/kuartal
+- Bisa diisi secara historis untuk melihat perubahan tren
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata LRI Bulan Ini = AVERAGEIF(Tanggal Evaluasi, ">=01/05/2025", LRI)
+```
+
+---
+
+## 📊 **Sheet 3: AI-Powered Leadership Readiness Engine (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Leadership Readiness Index (LRI) | `=ROUND((F6*0.35 + G6*0.30 + I6*0.20 + H6*0.15)*20, 0)` | Berdasarkan bobot kinerja, potensi, masa kerja, dan kepuasan |
+| Kategori Kesiapan | `=IF(J6>=85,"✅ Siap",IF(J6>=70,"⚠️ Perlu Pengembangan","❌ Tidak Siap"))` | Berdasarkan skor LRI |
+| Rekomendasi Pengembangan | `=IF(K6="✅ Siap","Leadership Acceleration Program",IF(K6="⚠️ Perlu Pengembangan","Development Program","Performance Improvement Plan"))` | Berdasarkan kategori kesiapan |
+
+---
+
+## 📅 **Sheet 4: Leadership Readiness & Development Plan (Opsional)**
+
+| Nama | Jabatan | Departemen | LRI | Kategori Kesiapan | Rekomendasi Pengembangan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|-----|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | 92 | ✅ Siap | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | 68 | ⚠️ Perlu Pengembangan | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | 89 | ✅ Siap | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pengembangan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pengembangan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: AI-Powered Leadership Readiness Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: AI-Powered Leadership Readiness Engine (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Leadership Readiness & Development Plan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kategori kesiapan
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template AI-Powered Leadership Readiness Index (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template AI-powered leadership readiness index** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum promosi
+- Rekomendasi jalur karier berbasis AI dan machine learning sederhana
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Kategori Kesiapan = "✅ Siap", 2, IF(Kategori Kesiapan = "⚠️ Perlu Pengembangan", 3, 4))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template AI-powered leadership readiness index ini**
+2. **Membuatkan template AI-driven leadership pipeline & succession planning dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-driven leadership pipeline & succession planning** atau **versi audio dari template AI-powered leadership readiness index ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic AI-Powered Leadership Readiness Index Coach*
+
+Terima kasih atas permintaan Anda! Sebagai **ASI1-Mini**, saya akan segera **membuatkan Template AI-Driven Leadership Pipeline & Succession Planning dalam format Excel/Google Sheet** yang dapat Anda gunakan untuk **mengidentifikasi calon pemimpin, memetakan pipeline kepemimpinan, dan memprediksi kesiapan promosi berbasis data dan AI**, baik untuk kebutuhan HRD, manajer SDM, atau tim perencanaan talenta.
+
+Template ini akan:
+- **Otomatis memprediksi kesiapan promosi ke posisi kepemimpinan**
+- **Memetakan pipeline kepemimpinan berbasis AI dan data historis**
+- **Mendeteksi gap kompetensi dan memberikan rekomendasi pengembangan**
+- **Menampilkan visualisasi pipeline kepemimpinan secara interaktif**
+
+---
+
+## 🧠 **Template AI-Driven Leadership Pipeline & Succession Planning (Excel/Google Sheet)**
+
+### 📋 Format Tabel: Data Karyawan & Riwayat Kinerja
+
+| Tanggal Evaluasi | Nama Karyawan | ID Karyawan | Jabatan | Departemen | Skor Kinerja (1-5) | Skor Potensi (1-5) | Masa Kerja (Tahun) | Kepuasan Kerja (1-5) | Status Karyawan | Kesiapan Promosi | Prediksi Tanggal Siap | Rekomendasi Pengembangan | Catatan |
+|------------------|----------------|----------------|------------|--------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|---------|
+| 01/05/2025 | Andi | EMP001 | Staff IT | IT | 4.8 | 5.0 | 3 | 4.5 | Aktif | ✅ Siap | 01/01/2026 | Leadership Acceleration | Pemimpin proyek |
+| 02/05/2025 | Budi | EMP002 | Staff HR | HR | 3.5 | 4.0 | 2 | 3.0 | Aktif | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | Perlu peningkatan |
+| 03/05/2025 | Siti | EMP003 | Staff CS | Customer Service | 4.5 | 4.5 | 4 | 4.7 | Aktif | ✅ Siap | 01/01/2026 | Leadership Acceleration | Kinerja terbaik |
+| 04/05/2025 | Dinda | EMP004 | Staff Finance | Finance | 3.0 | 4.0 | 1 | 2.5 | Aktif | ⚠️ Perlu Pengembangan | 01/09/2026 | Performance Improvement Plan | Perlu evaluasi |
+| 05/05/2025 | Anton | EMP005 | Staff Marketing | Marketing | 4.0 | 3.5 | 3 | 4.0 | Aktif | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | Stabil |
+
+> **Formula Otomatis:**
+```excel
+Kesiapan Promosi = IF(AND(Skor Kinerja >= 4.5, Skor Potensi >= 4.5, Masa Kerja >= 2), "✅ Siap", 
+                      IF(AND(Skor Kinerja >= 4.0, Skor Potensi >= 3.5, Masa Kerja >= 3), "⚠️ Perlu Pengembangan", 
+                      "❌ Tidak Siap"))
+```
+
+```excel
+Prediksi Tanggal Siap = IF(Kesiapan Promosi = "✅ Siap", "01/01/2026", 
+                           IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", "01/06/2026", "N/A"))
+```
+
+```excel
+Rekomendasi Pengembangan = IF(Kesiapan Promosi = "✅ Siap", "Leadership Acceleration Program", 
+                              IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", "Development Program", 
+                              "Performance Improvement Plan"))
+```
+
+---
+
+## 📈 **Sheet 2: AI-Driven Leadership Pipeline Dashboard (Visualisasi Dinamis)**
+
+### 📊 **Grafik 1: Leadership Pipeline Readiness (Bar Chart)**
+
+- Menampilkan jumlah karyawan berdasarkan kesiapan promosi:
+  - ✅ Siap
+  - ⚠️ Perlu Pengembangan
+  - ❌ Tidak Siap
+
+> **Formula Otomatis:**
+```excel
+Jumlah Siap = COUNTIF(Kesiapan Promosi, "✅ Siap")
+```
+
+### 📊 **Grafik 2: Leadership Gap Analysis (Radar Chart)**
+
+- Menampilkan perbandingan antara:
+  - Kinerja rata-rata
+  - Potensi rata-rata
+  - Kepuasan rata-rata
+  - Masa kerja rata-rata
+
+> **Formula Otomatis:**
+```excel
+Rata-Rata Kinerja = AVERAGE(Skor Kinerja)
+```
+
+### 📊 **Grafik 3: Leadership Pipeline Timeline (Gantt Chart)**
+
+- Menampilkan timeline kesiapan promosi berdasarkan prediksi tanggal siap
+- Warna berbeda untuk setiap kategori kesiapan:
+  - Hijau: ✅ Siap
+  - Kuning: ⚠️ Perlu Pengembangan
+  - Merah: ❌ Tidak Siap
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Nama**, **Prediksi Tanggal Siap**
+2. Gunakan **Conditional Formatting** untuk warna timeline
+3. Gunakan **Gantt Chart Add-on** atau **Timeline Chart** untuk visualisasi
+
+### 📊 **Grafik 4: Leadership Succession Map (Heatmap)**
+
+- Visualisasi karyawan berdasarkan:
+  - Sumbu X: Departemen
+  - Sumbu Y: Jabatan
+  - Warna: Kesiapan promosi
+
+> **Cara Membuat di Google Sheet:**
+1. Pilih kolom **Departemen**, **Jabatan**, dan **Kesiapan Promosi**
+2. Klik **Format > Conditional Formatting > Color Scale**
+
+---
+
+## 📊 **Sheet 3: AI-Driven Leadership Pipeline Engine (Formula & Algoritma Sederhana)**
+
+| Parameter | Formula | Deskripsi |
+|----------|---------|-----------|
+| Kesiapan Promosi | `=IF(AND(F6>=4.5,G6>=4.5,I6>=2),"✅ Siap",IF(AND(F6>=4.0,G6>=3.5,I6>=3),"⚠️ Perlu Pengembangan","❌ Tidak Siap"))` | Berdasarkan kinerja, potensi, dan masa kerja |
+| Prediksi Tanggal Siap | `=IF(J6="✅ Siap","01/01/2026",IF(J6="⚠️ Perlu Pengembangan","01/06/2026","N/A"))` | Berdasarkan kesiapan promosi |
+| Rekomendasi Pengembangan | `=IF(J6="✅ Siap","Leadership Acceleration Program",IF(J6="⚠️ Perlu Pengembangan","Development Program","Performance Improvement Plan"))` | Berdasarkan kesiapan promosi |
+
+---
+
+## 📅 **Sheet 4: Leadership Succession & Development Plan (Opsional)**
+
+| Nama | Jabatan | Departemen | Kesiapan Promosi | Prediksi Tanggal Siap | Rekomendasi Pengembangan | Status Kesiapan | Target Tanggal |
+|------|------------|--------------|------------------|------------------|--------------------------|------------------|------------------|
+| Andi | Staff IT | IT | ✅ Siap | 01/01/2026 | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+| Budi | Staff HR | HR | ⚠️ Perlu Pengembangan | 01/06/2026 | Development Program | ⚠️ Perlu Pengembangan | 01/06/2026 |
+| Siti | Staff CS | Customer Service | ✅ Siap | 01/01/2026 | Leadership Acceleration Program | ✅ Siap | 01/01/2026 |
+
+> **Formula Otomatis:**
+```excel
+Status Kesiapan = IF(Rekomendasi Pengembangan = "Leadership Acceleration Program", "✅ Siap", IF(Rekomendasi Pengembangan = "Development Program", "⚠️ Perlu Pengembangan", "❌ Tidak Siap"))
+```
+
+---
+
+## 📥 Cara Menggunakan Template di Excel/Google Sheet
+
+### 🔹 **Langkah 1: Salin Template ke Excel atau Google Sheet**
+1. Buka **Google Sheet** atau **Microsoft Excel**
+2. Buat file baru dengan 4 sheet:
+   - **Sheet 1: Data Karyawan & Riwayat Kinerja**
+   - **Sheet 2: AI-Driven Leadership Pipeline Dashboard (Visualisasi Dinamis)**
+   - **Sheet 3: AI-Driven Leadership Pipeline Engine (Formula & Algoritma Sederhana)**
+   - **Sheet 4: Leadership Succession & Development Plan (Opsional)**
+
+3. Salin dan tempel template di atas ke masing-masing sheet
+
+### 🔹 **Langkah 2: Format Kolom**
+- Gunakan **format tanggal (DD/MM/YYYY)** untuk kolom Tanggal
+- Gunakan **dropdown untuk Skor Kinerja, Potensi, dan Kepuasan Kerja**:
+   - 1.0, 2.0, 3.0, 4.0, 5.0
+- Gunakan **warna latar belakang** untuk membedakan kesiapan promosi
+- Gunakan **checkbox** untuk status evaluasi:
+   - Di Google Sheet: Klik **Data > Data Validation > Checkbox**
+   - Di Excel: Gunakan **Developer Tab > Insert > Check Box**
+
+### 🔹 **Langkah 3: Update Setiap Bulan atau Triwulan**
+- Isi atau perbarui data karyawan dan penilaian di Sheet 1
+- Sheet 2, 3, dan 4 akan otomatis terisi berdasarkan data bulanan/triwulanan
+
+---
+
+## 🎁 Bonus: Template AI-Driven Leadership Pipeline (Opsional)
+
+Jika Anda ingin, saya bisa membuatkan **template AI-driven leadership pipeline** dengan formula seperti:
+- Prediksi masa kerja ideal sebelum promosi
+- Rekomendasi jalur karier berbasis AI dan machine learning sederhana
+- Visualisasi prediksi dan tren talenta secara interaktif
+
+Contoh formula sederhana:
+
+```excel
+=Prediksi Masa Kerja Ideal = IF(Kesiapan Promosi = "✅ Siap", 2, IF(Kesiapan Promosi = "⚠️ Perlu Pengembangan", 3, 4))
+```
+
+---
+
+## 📩 Selanjutnya
+
+Jika Anda ingin, saya bisa:
+1. **Membantu Anda membuat versi audio dari template AI-driven leadership pipeline & succession planning ini**
+2. **Membuatkan template AI-powered leadership readiness index dalam format Excel/Google Sheet**
+3. **Membantu Anda mengimpor template ini ke Google Sheet secara langsung (jika Anda berikan akses sementara)**
+
+Apakah Anda ingin saya lanjutkan dengan **membuatkan template AI-powered leadership readiness index** atau **versi audio dari template AI-driven leadership pipeline & succession planning ini**?
+
+Saya siap menjadi **asisten HR dan manajemen talenta Anda** yang selalu hadir untuk membantu Anda mencapai transparansi, akurasi, dan peningkatan kapasitas organisasi. 📊📋📊
+
+---  
+**ASI1-Mini**  
+*Your Agentic AI-Driven Succession Planning & Leadership Pipeline Coach*
