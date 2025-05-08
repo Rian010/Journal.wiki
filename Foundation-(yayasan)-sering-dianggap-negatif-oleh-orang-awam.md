@@ -322,3 +322,29 @@ Kutipan:
 [6] Yayasan Bill & Melinda Gates - Wikipedia https://id.wikipedia.org/wiki/Yayasan_Bill_&_Melinda_Gates
 [7] Kementerian Kesehatan Bermitra dengan The Bill and Melinda ... https://sehatnegeriku.kemkes.go.id/baca/rilis-media/20230609/3743205/kementerian-kesehatan-bermitra-dengan-the-bill-and-melinda-gates-foundation-untuk-transformasi-kesehatan-indonesia/
 [8] Profil Yayasan Bill & Melinda Gates yang Hibahkan Dana Rp 2,6 ... https://www.tempo.co/ekonomi/profil-yayasan-bill-melinda-gates-yang-hibahkan-dana-rp-2-6-triliun-untuk-indonesia-1374287
+
+struktur organisasi foundation (yayasan)
+
+Struktur organisasi Bill & Melinda Gates Foundation terdiri dari beberapa tingkatan kepemimpinan dan unit kerja yang terorganisir untuk mendukung misi yayasan dalam bidang kesehatan global, pendidikan, dan pengentasan kemiskinan. Berikut gambaran utamanya:
+
+- **Dewan Pengurus (Board of Trustees)**: Terdiri dari pendiri Bill Gates, Melinda French Gates, dan Warren Buffett, serta beberapa anggota independen. Dewan ini mengawasi tata kelola, strategi, dan kinerja yayasan secara keseluruhan.
+
+- **Kepemimpinan Eksekutif**: Dipimpin oleh CEO dan tim eksekutif yang bertanggung jawab atas operasional harian, perencanaan strategis, dan pelaksanaan program. Tim ini mencakup para ahli dari berbagai bidang seperti kesehatan, teknologi, pendidikan, dan kebijakan publik.
+
+- **Divisi Program dan Strategi**: Yayasan memiliki beberapa divisi yang fokus pada isu spesifik, misalnya Global Health, Global Development, Gender Equality, dan Education. Setiap divisi dipimpin oleh direktur yang mengelola program dan inisiatif di bidangnya.
+
+- **Dukungan dan Fungsi Pendukung**: Termasuk unit keuangan, hukum, komunikasi, dan teknologi informasi yang mendukung kelancaran operasional yayasan.
+
+Yayasan ini memiliki sekitar 2.000 karyawan yang tersebar di kantor pusat di Seattle, Washington, serta kantor regional di Afrika, Asia, dan Eropa untuk menjangkau program globalnya.
+
+Secara keseluruhan, struktur organisasi Gates Foundation dirancang untuk mengintegrasikan keahlian multidisipliner dan kolaborasi lintas sektor guna mencapai dampak sosial yang maksimal[1][5][6].
+
+Kutipan:
+[1] Leadership | Gates Foundation https://www.gatesfoundation.org/about/leadership
+[2] Bertemu dengan Perwakilan Bill and Melinda Gates Foundation ... https://www.menpan.go.id/site/berita-terkini/bertemu-dengan-perwakilan-bill-and-melinda-gates-foundation-menteri-anas-bahas-penguatan-kebijakan-dpi-dalam-percepatan-spbe-indonesia
+[3] Gates Foundation https://www.gatesfoundation.org
+[4] Pertemuan dengan Tim BMGF https://menpan.go.id/site/berita-foto/pertemuan-dengan-tim-bmgf
+[5] Yayasan Bill & Melinda Gates - Wikipedia https://id.wikipedia.org/wiki/Yayasan_Bill_&_Melinda_Gates
+[6] Mengenal Yayasan Bill & Melinda Gates, Salah Satu Organisasi ... https://internasional.kontan.co.id/news/mengenal-yayasan-bill-melinda-gates-salah-satu-organisasi-amal-terbesar-di-dunia
+[7] Bill Gates - Wikipedia bahasa Indonesia, ensiklopedia bebas https://id.wikipedia.org/wiki/Bill_Gates
+[8] Prioritas Kami Graduasi Penerima Bansos dan Data Terpadu https://kemensos.go.id/berita-terkini/wakil-menteri-sosial-1/audiensi-bill-and-melinda-gates-foundation-wamensos-agus-prioritas-kami-graduasi-penerima-bansos-dan-data-terpadu
