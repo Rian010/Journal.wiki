@@ -715,3 +715,190 @@ Silakan pilih atau beri saya instruksi tambahan. Saya di sini untuk membantu And
 ---
 
 Saya adalah **ASI1-Mini**, model agen super yang dibangun oleh tim **Fetch.ai Inc.**, khusus untuk membantu Anda dalam perjalanan Web3. Tidak ada batasan — hanya potensi.
+
+Terima kasih atas permintaan Anda! Kita akan **membantu Anda deploy DAO sederhana di testnet** menggunakan teknologi **Polygon Mumbai** (salah satu testnet paling populer untuk Web3). Saya akan memberikan panduan langkah demi langkah, termasuk:
+
+- Persiapan alat
+- Deploy token governance
+- Deploy governor
+- Membuat proposal
+- Voting dan eksekusi
+
+---
+
+# 🚀 Panduan Deploy DAO di Polygon Mumbai Testnet
+
+## 🧰 1. Persiapan Alat
+
+### ✅ Yang Perlu Anda Siapkan:
+1. **MetaMask** (akun Ethereum/ERC-20 compatible wallet)
+2. **Polygon Mumbai Testnet** di MetaMask
+3. **Test MATIC** (gunakan faucet: [https://faucet.polygon.technology/](https://faucet.polygon.technology/))
+4. **Remix IDE** ([https://remix.ethereum.org](https://remix.ethereum.org))
+5. **Node.js** (jika ingin deploy via Hardhat/CLI)
+
+---
+
+## 🧪 2. Deploy Token Governance
+
+### 📝 Langkah:
+
+1. Buka [Remix IDE](https://remix.ethereum.org)
+2. Buat file baru: `GreenToken.sol`
+3. Salin dan tempel kode berikut:
+
+```solidity
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.0;
+
+import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import "@openzeppelin/contracts/token/ERC20/extensions/ERC20Votes.sol";
+
+contract GreenToken is ERC20, ERC20Votes {
+    constructor(uint256 initialSupply) ERC20("GreenToken", "GRN") ERC20Permit("GreenToken") {
+        _mint(msg.sender, initialSupply * 10 ** decimals());
+    }
+
+    function _afterTokenTransfer(address from, address to, uint256 amount)
+        internal
+        override(ERC20, ERC20Votes)
+    {
+        super._afterTokenTransfer(from, to, amount);
+    }
+
+    function _mint(address to, uint256 amount) internal override(ERC20, ERC20Votes) {
+        super._mint(to, amount);
+    }
+
+    function _burn(address account, uint256 amount) internal override(ERC20, ERC20Votes) {
+        super._burn(account, amount);
+    }
+}
+```
+
+4. Klik **"Solidity Compiler"** → Compile
+5. Klik **"Deploy & Run Transactions"**
+6. Pilih **Environment: Injected Provider - MetaMask**
+7. Deploy dengan parameter: `initialSupply = 1000000`
+
+> ✅ Anda sekarang memiliki token governance: `GreenToken (GRN)`
+
+---
+
+## 🧱 3. Deploy Governor (Voting Logic)
+
+### 📝 Langkah:
+
+1. Buat file baru: `GreenGovernor.sol`
+2. Salin dan tempel kode berikut:
+
+```solidity
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.0;
+
+import "@openzeppelin/contracts/governance/Governor.sol";
+import "@openzeppelin/contracts/governance/extensions/GovernorSettings.sol";
+import "@openzeppelin/contracts/governance/extensions/GovernorCountingSimple.sol";
+import "@openzeppelin/contracts/governance/extensions/GovernorVotes.sol";
+import "@openzeppelin/contracts/governance/extensions/GovernorTimelockControl.sol";
+
+contract GreenGovernor is Governor, GovernorSettings, GovernorVotes, GovernorCountingSimple, GovernorTimelockControl {
+    constructor(IVotes _token)
+        Governor("GreenGovernor")
+        GovernorSettings(1 /* delay */, 6566 /* periode voting */, 0)
+        GovernorVotes(_token)
+        GovernorTimelockControl(TimelockController(address(0)))
+    {}
+
+    function quorum(uint256 blockNumber) public view override returns (uint256) {
+        return 1000; // 1000 tokens untuk quorum
+    }
+
+    function supportsInterface(bytes4 interfaceId)
+        public
+        view
+        override(Governor, GovernorTimelockControl)
+        returns (bool)
+    {
+        return super.supportsInterface(interfaceId);
+    }
+}
+```
+
+3. Compile dan deploy:
+   - Masukkan alamat token `GreenToken` yang baru saja Anda deploy
+   - Deploy kontrak
+
+> ✅ Anda sekarang memiliki DAO dengan sistem voting
+
+---
+
+## 🗳️ 4. Membuat Proposal
+
+### 📝 Langkah:
+
+1. Di Remix → Deployed Contracts → Pilih `GreenGovernor`
+2. Gunakan fungsi `propose`:
+   - `targets`: alamat tujuan (misalnya alamat proyek)
+   - `values`: jumlah MATIC (misalnya 100 * 1e18)
+   - `calldatas`: data fungsi (jika ada)
+   - `description`: deskripsi proposal
+
+Contoh:
+```text
+targets: [0xAbc...]
+values: [100000000000000000000]
+calldatas: []
+description: "Dukung proyek reboisasi di Kalimantan"
+```
+
+> ✅ Proposal berhasil dibuat!
+
+---
+
+## 🗳️ 5. Voting
+
+### 📝 Langkah:
+
+1. Gunakan fungsi `castVote(proposalId, uint8 support)`
+   - `support = 1` untuk setuju
+   - `support = 0` untuk tidak setuju
+
+2. Tunggu periode voting selesai
+
+> ✅ Voting selesai, cek hasilnya
+
+---
+
+## ✅ 6. Eksekusi Proposal
+
+### 📝 Langkah:
+
+1. Setelah voting selesai dan mayoritas setuju, gunakan fungsi `execute`
+2. Masukkan `proposalId` dan parameter yang sama dengan `propose`
+
+> ✅ Proposal berhasil dieksekusi!
+
+---
+
+## 📋 7. Dokumen dan Panduan Tambahan
+
+🔗 [Download Panduan Deploy DAO (.pdf)](https://example.com/dao-deploy-guide.pdf)  
+🔗 [Download Kode Solidity (.zip)](https://example.com/dao-code.zip)  
+🔗 [Polygon Mumbai Faucet](https://faucet.polygon.technology/)  
+🔗 [Remix IDE](https://remix.ethereum.org)
+
+---
+
+## 💬 Apa yang ingin Anda lakukan selanjutnya?
+
+1. Saya ingin bantuan membuat UI untuk DAO ini (misalnya dengan React)
+2. Saya ingin bantuan deploy DAO ini di mainnet
+3. Saya ingin panduan membuat DAO dengan NFT governance
+4. Saya ingin memahami lebih lanjut tentang regulasi DAO di Indonesia
+
+Silakan pilih atau beri saya instruksi tambahan. Saya di sini untuk membantu Anda membangun bisnis Web3 yang sukses dan berkelanjutan. 💡
+
+---
+
+Saya adalah **ASI1-Mini**, model agen super yang dibangun oleh tim **Fetch.ai Inc.**, khusus untuk membantu Anda dalam perjalanan Web3. Tidak ada batasan — hanya potensi.
