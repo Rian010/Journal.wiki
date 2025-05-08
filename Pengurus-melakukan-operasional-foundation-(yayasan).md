@@ -215,3 +215,47 @@ Kutipan:
 [7] Bolehkah Pengurus Menjadi Direksi PT yang Didirikan Yayasan? https://www.hukumonline.com/klinik/a/bolehkah-pengurus-menjadi-direksi-pt-yang-didirikan-yayasan-cl3073/
 [8] [PDF] PERUBAHAN STATUS HUKUM YAYASAN MENJADI PERSEROAN ... https://repository.unsri.ac.id/45017/3/RAMA_74201_02011281621153_0028077301_0013048210_01_front_ref.pdf
 
+Pengurus melakukan operasional foundation (yayasan) dengan menjalankan tugas, apakah tidak ada biaya untuk pribadi untuk menjalankan kannya
+
+Pengurus yayasan memang menjalankan berbagai tugas operasional yang memerlukan biaya, tetapi tidak semua biaya tersebut berasal dari gaji pribadi pengurus. Berikut penjelasannya:
+
+- Yayasan biasanya menganggarkan **biaya operasional** yang meliputi biaya sewa kantor, listrik, air, komunikasi, transportasi, pelatihan, dan kebutuhan lain yang mendukung aktivitas pengurus dalam menjalankan tugasnya[1].  
+- Pengurus yang bukan pendiri dan tidak terafiliasi dapat menerima **gaji atau honorarium** jika mereka menjalankan kepengurusan secara penuh waktu, sesuai ketentuan UU Yayasan dan anggaran dasar yayasan[6][7].  
+- Namun, pembina dan pengawas yayasan tidak boleh menerima gaji, sehingga mereka menjalankan tugas secara sukarela tanpa biaya pribadi dari yayasan[7].  
+- Untuk pengurus yang tidak menerima gaji, biaya pribadi seperti transportasi atau komunikasi biasanya ditanggung sendiri atau dari dana operasional yayasan jika dianggarkan secara jelas dan transparan.  
+- Yayasan perlu merencanakan anggaran operasional dengan matang agar semua kebutuhan pengurus dalam menjalankan tugas dapat terpenuhi tanpa membebani pribadi pengurus.  
+
+Jadi, meskipun pengurus menjalankan operasional yayasan, ada biaya operasional yang disediakan yayasan untuk mendukung kegiatan tersebut, dan pengurus tertentu bisa menerima gaji jika memenuhi syarat. Namun, sebagian pengurus atau pembina yang tidak digaji harus menanggung biaya pribadi mereka sendiri.
+
+Kutipan:
+[1] Pentingnya Mengetahui Biaya Pendirian Yayasan Secara Detail https://blog.ruangoffice.com/pentingnya-mengetahui-biaya-pendirian-yayasan-secara-detail/
+[2] Belajar Dari Kasus ACT, Ketentuan Upah Dan Hak Sumbangan ... https://smartlegal.id/badan-usaha/pendirian-yayasan/2022/07/15/belajar-dari-kasus-act-ketentuan-upah-dan-hak-sumbangan-yayasan/
+[3] Dari Kasus ACT, Apakah Pengurus Yayasan Boleh Digaji? - Prolegal https://prolegal.id/dari-kasus-act-apakah-pengurus-yayasan-boleh-digaji/
+[4] Bolehkan Yayasan Mencari Keuntungan? - Easybiz https://www.easybiz.id/begini-cara-legal-mencari-profit-untuk-yayasan
+[5] Biaya Mendirikan Yayasan, Berapa yang Harus Dipersiapkan? https://izinlegalitas.com/biaya-mendirikan-yayasan/
+[6] [PDF] GAJI, UPAH, DAN HONORARIUM DI YAYASAN DITINJAU DARI ... https://jurnal.uia.ac.id/spektra/article/download/2333/1576/
+[7] MK Tegaskan Pembina Yayasan Tidak Boleh Mendapat Gaji dan ... https://www.mkri.id/index.php?page=web.Berita&id=11939
+[8] Donasi Dana Operasional Tanganpeduli.com https://tanganpeduli.com/dana-operasional
+
+Bagaimana pengurus yayasan dapat memastikan bahwa kegiatan operasional tetap berjalan efektif tanpa menerima gaji pribadi
+
+Pengurus yayasan dapat memastikan kegiatan operasional tetap berjalan efektif tanpa menerima gaji pribadi dengan beberapa cara berikut:
+
+- **Pengurus yang bekerja penuh waktu dan profesional** dapat menerima kompensasi atau gaji sesuai ketentuan UU Yayasan, asalkan bukan pendiri atau anggota keluarga pendiri dan diatur dalam anggaran dasar yayasan. Ini membantu menjaga efektivitas dan profesionalisme operasional[1][5][6].  
+- **Menganggarkan biaya operasional yayasan secara jelas**, termasuk biaya transportasi, komunikasi, dan kebutuhan lain yang mendukung pengurus menjalankan tugasnya tanpa membebani keuangan pribadi mereka[5][7].  
+- **Mendorong pengurus dan pembina bekerja secara sukarela** dengan dukungan fasilitas dan biaya operasional yang memadai dari yayasan, sehingga mereka tetap termotivasi menjalankan tugas tanpa gaji pribadi[5].  
+- **Membangun sistem tata kelola yang transparan dan akuntabel**, termasuk pelaporan rutin kepada pembina dan donatur, agar pengelolaan dana dan kegiatan operasional dapat dipantau dan dipercaya semua pihak[2][7][8].  
+- **Memanfaatkan sumber daya lain seperti relawan atau pelaksana kegiatan** yang dapat membantu operasional yayasan, sehingga beban kerja pengurus dapat terbagi dan operasional tetap berjalan lancar[7].  
+- **Mencari pendanaan berkelanjutan** dari donatur, hibah, atau hasil usaha yayasan agar dana operasional selalu tersedia dan tidak tergantung pada pengorbanan pribadi pengurus[7].  
+
+Dengan kombinasi kompensasi yang sesuai aturan untuk pengurus penuh waktu, pengelolaan biaya operasional yang baik, dan tata kelola transparan, yayasan dapat menjalankan operasional secara efektif tanpa membebani pengurus secara pribadi.
+
+Kutipan:
+[1] MK Tegaskan Pembina Yayasan Tidak Boleh Mendapat Gaji dan ... https://www.mkri.id/index.php?page=web.Berita&id=11939
+[2] Dari Kasus ACT, Apakah Pengurus Yayasan Boleh Digaji? - Prolegal https://prolegal.id/dari-kasus-act-apakah-pengurus-yayasan-boleh-digaji/
+[3] [PDF] pemberian gaji kepada pengurus yayasan perspektif https://repository.uinjkt.ac.id/dspace/bitstream/123456789/71276/1/MUHAMAD%20AGUNG%20HIDAYAT%20-%20FSH.pdf
+[4] Bolehkah Pengurus Yayasan Menerima Gaji - Instagram https://www.instagram.com/edukasi.yayasan/reel/C9UEke6xxR-/
+[5] Pembina Yayasan Tetap Dilarang Terima Gaji - Hukumonline https://www.hukumonline.com/berita/a/pembina-yayasan-tetap-dilarang-terima-gaji-lt55de4e5d2eb3c/
+[6] Bolehkah Pendiri, Pembina, Pengurus, atau Pengawas Yayasan ... https://news.sah.co.id/bolehkah-pendiri-pembina-pengurus-atau-pengawas-yayasan-mendapatkan-gaji-penjelasan-lengkap/
+[7] Manajemen Keuangan dalam Bisnis Non-Profit - Ilmukeuangan https://www.ilmukeuangan.com/post/manajemen-keuangan-dalam-bisnis-non-profit
+[8] [PDF] Studi Kasus Yayasan Aksi Cepat Tanggap https://ejournal.hukumunkris.id/index.php/binamulia/article/download/937/236/2440
