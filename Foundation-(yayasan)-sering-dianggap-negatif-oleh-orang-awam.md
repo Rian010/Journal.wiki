@@ -247,3 +247,78 @@ Kutipan:
 [6] A Culture of Fear at the Firm That Manages Bill Gates's Fortune https://www.nytimes.com/2021/05/26/business/bill-gates-cascade-michael-larson.html
 [7] Foundation Trust https://www.gatesfoundation.org/about/financials/foundation-trust
 [8] Cascade Investments LLC - Top1000funds.com https://www.top1000funds.com/asset_owner/cascade-investments-llc/
+
+Yayasan Bill & Melinda Gates Foundation fokus pada filantropi dan tidak digunakan untuk keuntungan pribadi. Namun, yayasan ini dapat mendukung pengembangan teknologi atau perusahaan yang juga mendapat investasi dari Gates secara pribadi
+
+perusahaan apa billgates apa saja yang menyumbang dana untuk riset toknologi di Yayasan Bill & Melinda Gates Foundation
+
+Bill & Melinda Gates Foundation menerima dana dari beberapa sumber, termasuk donasi pribadi Bill Gates dan sumbangan dari tokoh seperti Warren Buffett, namun tidak ada informasi spesifik bahwa perusahaan milik Bill Gates secara langsung menyumbang dana untuk riset teknologi di yayasan tersebut[1].  
+
+Yayasan ini sendiri mendanai riset dan pengembangan teknologi melalui hibah yang dialokasikan ke berbagai proyek dan mitra di bidang kesehatan, pendidikan, dan teknologi, termasuk dukungan untuk vaksin dan teknologi kesehatan di banyak negara, termasuk Indonesia[1][2][8].  
+
+Sementara itu, Bill Gates secara pribadi mengelola kekayaan melalui entitas investasi seperti Cascade Investments, yang berinvestasi di berbagai perusahaan, tetapi dana yayasan dan investasi pribadi ini dipisahkan secara hukum dan operasional untuk menjaga transparansi dan mencegah konflik kepentingan[7].  
+
+Jadi, tidak ada bukti bahwa perusahaan milik Bill Gates secara langsung menyumbang dana ke Bill & Melinda Gates Foundation untuk riset teknologi; yayasan mendapatkan dana dari donasi pribadi dan pihak ketiga, kemudian mengalokasikannya ke program-program riset dan inovasi sesuai misi filantropinya.
+
+Kutipan:
+[1] Profil Yayasan Bill & Melinda Gates yang Hibahkan Dana Rp 2,6 ... https://www.tempo.co/ekonomi/profil-yayasan-bill-melinda-gates-yang-hibahkan-dana-rp-2-6-triliun-untuk-indonesia-1374287
+[2] Indonesia Terima Hibah dari Bill Gates USD 159 juta ... - NU Online https://nu.or.id/nasional/indonesia-terima-hibah-dari-bill-gates-usd-159-juta-untuk-kesehatan-pertanian-sosial-dan-teknologi-vQfTC
+[3] Bill Gates akan Habiskan Rp3.300 Triliun untuk Amal Yayasan https://kabarbursa.com/makro/125664/bill-gates-akan-habiskan-rp3300-triliun-untuk-amal-yayasan
+[4] Bill Gates: Kami telah menyumbangkan Rp1.651 triliun, tetapi ... - BBC https://www.bbc.com/indonesia/articles/cm2520rzeyro
+[5] Indonesia Terima Hibah Sebesar USD 159 Juta dari Bill Gates https://mediaindonesia.com/politik-dan-hukum/768537/indonesia-terima-hibah-sebesar-usd-159-juta-dari-bill-gates
+[6] Bill Gates 3x Bolak-balik ke Indonesia, Hasilnya Apa? https://www.cnbcindonesia.com/research/20250507145539-128-631766/bill-gates-3x-bolak-balik-ke-indonesia-hasilnya-apa
+[7] Bill Gates - Wikipedia bahasa Indonesia, ensiklopedia bebas https://id.wikipedia.org/wiki/Bill_Gates
+[8] Deretan Hibah dari Yayasan Bill dan Melinda Gates, Termasuk di ... https://tekno.kompas.com/read/2021/05/04/16020027/deretan-hibah-dari-yayasan-bill-dan-melinda-gates-termasuk-di-indonesia?page=all
+
+Yayasan Bill & Melinda Gates Foundation fokus pada filantropi dan tidak digunakan untuk keuntungan pribadi. Namun, yayasan ini dapat mendukung pengembangan teknologi atau perusahaan yang juga mendapat investasi dari Gates secara pribadi
+
+perusahaan apa billgates apa saja yang menyumbang dana untuk riset toknologi di Yayasan Bill & Melinda Gates Foundation
+
+Bill & Melinda Gates Foundation menerima dana dari beberapa sumber, termasuk donasi pribadi Bill Gates dan sumbangan dari tokoh seperti Warren Buffett, namun tidak ada informasi spesifik bahwa perusahaan milik Bill Gates secara langsung menyumbang dana untuk riset teknologi di yayasan tersebut[1].  
+
+Yayasan ini sendiri mendanai riset dan pengembangan teknologi melalui hibah yang dialokasikan ke berbagai proyek dan mitra di bidang kesehatan, pendidikan, dan teknologi, termasuk dukungan untuk vaksin dan teknologi kesehatan di banyak negara, termasuk Indonesia[1][2][8].  
+
+Sementara itu, Bill Gates secara pribadi mengelola kekayaan melalui entitas investasi seperti Cascade Investments, yang berinvestasi di berbagai perusahaan, tetapi dana yayasan dan investasi pribadi ini dipisahkan secara hukum dan operasional untuk menjaga transparansi dan mencegah konflik kepentingan[7].  
+
+Jadi, tidak ada bukti bahwa perusahaan milik Bill Gates secara langsung menyumbang dana ke Bill & Melinda Gates Foundation untuk riset teknologi; yayasan mendapatkan dana dari donasi pribadi dan pihak ketiga, kemudian mengalokasikannya ke program-program riset dan inovasi sesuai misi filantropinya.
+
+Kutipan:
+[1] Profil Yayasan Bill & Melinda Gates yang Hibahkan Dana Rp 2,6 ... https://www.tempo.co/ekonomi/profil-yayasan-bill-melinda-gates-yang-hibahkan-dana-rp-2-6-triliun-untuk-indonesia-1374287
+[2] Indonesia Terima Hibah dari Bill Gates USD 159 juta ... - NU Online https://nu.or.id/nasional/indonesia-terima-hibah-dari-bill-gates-usd-159-juta-untuk-kesehatan-pertanian-sosial-dan-teknologi-vQfTC
+[3] Bill Gates akan Habiskan Rp3.300 Triliun untuk Amal Yayasan https://kabarbursa.com/makro/125664/bill-gates-akan-habiskan-rp3300-triliun-untuk-amal-yayasan
+[4] Bill Gates: Kami telah menyumbangkan Rp1.651 triliun, tetapi ... - BBC https://www.bbc.com/indonesia/articles/cm2520rzeyro
+[5] Indonesia Terima Hibah Sebesar USD 159 Juta dari Bill Gates https://mediaindonesia.com/politik-dan-hukum/768537/indonesia-terima-hibah-sebesar-usd-159-juta-dari-bill-gates
+[6] Bill Gates 3x Bolak-balik ke Indonesia, Hasilnya Apa? https://www.cnbcindonesia.com/research/20250507145539-128-631766/bill-gates-3x-bolak-balik-ke-indonesia-hasilnya-apa
+[7] Bill Gates - Wikipedia bahasa Indonesia, ensiklopedia bebas https://id.wikipedia.org/wiki/Bill_Gates
+[8] Deretan Hibah dari Yayasan Bill dan Melinda Gates, Termasuk di ... https://tekno.kompas.com/read/2021/05/04/16020027/deretan-hibah-dari-yayasan-bill-dan-melinda-gates-termasuk-di-indonesia?page=all
+
+
+Apa saja perusahaan teknologi lain yang mendapat dukungan dari Gates Foundation
+
+Bill & Melinda Gates Foundation mendukung dan berinvestasi dalam beberapa perusahaan teknologi dan inovasi yang berfokus pada energi bersih, teknologi nuklir, serta solusi kesehatan global. Beberapa perusahaan teknologi utama yang mendapat dukungan atau terkait dengan Bill Gates antara lain:
+
+- **TerraPower**: Perusahaan yang dikembangkan untuk mengembangkan reaktor nuklir generasi baru yang lebih aman dan efisien sebagai solusi energi bersih[2][5].
+
+- **Breakthrough Energy Ventures**: Perusahaan investasi yang mendanai startup dan proyek teknologi bersih, termasuk penyimpanan energi, transportasi hijau, dan teknologi penghilangan karbon dari atmosfer[2].
+
+- **Microsoft Corporation**: Perusahaan teknologi besar yang didirikan Bill Gates, tetap menjadi bagian penting dari portofolio teknologi terkait Gates meskipun Gates sudah tidak aktif di manajemen[1][2][5].
+
+Selain itu, Gates Foundation juga mendukung pemanfaatan teknologi di bidang kesehatan untuk memperluas akses layanan dan meningkatkan efektivitas intervensi, seperti kerja sama dengan Bio Farma di Indonesia untuk produksi vaksin dan pengembangan teknologi kesehatan[3][4].
+
+Perusahaan lain dalam portofolio investasi Bill Gates yang terkait teknologi dan keberlanjutan adalah:
+
+- **Cascade Investment**: Perusahaan investasi pribadi Bill Gates yang memiliki saham di berbagai sektor, termasuk teknologi dan energi[1][2][5].
+
+- **Ecolab Inc.**: Perusahaan yang fokus pada pengelolaan air, kebersihan, dan pengendalian infeksi, dengan solusi ramah lingkungan[5].
+
+Singkatnya, Gates Foundation dan Bill Gates secara pribadi mendukung dan berinvestasi dalam berbagai perusahaan teknologi yang berfokus pada inovasi energi bersih, teknologi kesehatan, dan solusi berkelanjutan untuk masalah global.
+
+Kutipan:
+[1] Daftar 6 Perusahaan Bill Gates, Bukan Cuma Microsoft - IDN Times https://www.idntimes.com/business/economy/yogama-wisnu-oktyandito/daftar-perusahaan-bill-gates-q9t03
+[2] 5 Perusahaan Besar Milik Bill Gates, Raja Teknologi Dunia https://www.rctiplus.com/news/detail/okezone/4750345/5-perusahaan-besar-milik-bill-gates--raja-teknologi-dunia
+[3] Bill Gates Bahas Kerja Sama Kesehatan dan Makan Bergizi Gratis https://sehatnegeriku.kemkes.go.id/baca/umum/20250508/3147695/bill-gates-bahas-kerja-sama-kesehatan-dan-makan-bergizi-gratis/
+[4] Bill Gates Berkomitmen Perkuat Filantropi di Indonesia - Kompas.id https://www.kompas.id/artikel/bill-gates-berkomitmen-perkuat-filantropi-di-indonesia
+[5] Intip 5 Perusahaan Bill Gates: Tajir Melintir! - HSB Investasi https://blog.hsb.co.id/profil/perusahaan-bill-gates/
+[6] Yayasan Bill & Melinda Gates - Wikipedia https://id.wikipedia.org/wiki/Yayasan_Bill_&_Melinda_Gates
+[7] Kementerian Kesehatan Bermitra dengan The Bill and Melinda ... https://sehatnegeriku.kemkes.go.id/baca/rilis-media/20230609/3743205/kementerian-kesehatan-bermitra-dengan-the-bill-and-melinda-gates-foundation-untuk-transformasi-kesehatan-indonesia/
+[8] Profil Yayasan Bill & Melinda Gates yang Hibahkan Dana Rp 2,6 ... https://www.tempo.co/ekonomi/profil-yayasan-bill-melinda-gates-yang-hibahkan-dana-rp-2-6-triliun-untuk-indonesia-1374287
