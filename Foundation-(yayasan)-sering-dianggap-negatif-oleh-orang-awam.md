@@ -247,21 +247,3 @@ Kutipan:
 [6] A Culture of Fear at the Firm That Manages Bill Gates's Fortune https://www.nytimes.com/2021/05/26/business/bill-gates-cascade-michael-larson.html
 [7] Foundation Trust https://www.gatesfoundation.org/about/financials/foundation-trust
 [8] Cascade Investments LLC - Top1000funds.com https://www.top1000funds.com/asset_owner/cascade-investments-llc/
-
-study kasus foundation billgates mendanai prusahaan pribadi nya
-
-Bill Gates tidak secara langsung mendanai perusahaan pribadinya melalui Bill & Melinda Gates Foundation karena yayasan ini beroperasi sebagai lembaga nirlaba yang terpisah secara hukum dan operasional dari bisnis pribadi Gates. Namun, Gates mengelola kekayaan pribadinya melalui Cascade Investment, sebuah perusahaan investasi pribadi yang mengelola lebih dari $40 miliar aset, termasuk saham di berbagai perusahaan seperti AutoNation dan Deere & Company[1][2][5].
-
-Cascade Investment dan Gates Foundation Trust adalah entitas yang berbeda: yayasan fokus pada kegiatan filantropi dan pendistribusian dana untuk program sosial, sementara Cascade mengelola investasi pribadi Gates. Meskipun ada beberapa investasi yang tumpang tindih antara Cascade dan yayasan, keduanya dipisahkan untuk menjaga transparansi dan kepatuhan hukum[3][7].
-
-Jadi, meskipun ada hubungan tidak langsung karena Gates mengelola kekayaan pribadi dan yayasan secara bersamaan, pendanaan yayasan tidak digunakan untuk mendanai bisnis pribadi secara langsung. Model ini legal dan umum digunakan oleh banyak filantropis kaya untuk memisahkan aset pribadi dan dana filantropi[1][3][7].
-
-Kutipan:
-[1] How Bill Gates uses Cascade Investment to manage his wealth https://andsimple.co/cases/cascade-investment-bill-gates/
-[2] Cascade Investment - Wikipedia https://en.wikipedia.org/wiki/Cascade_Investment
-[3] Frequently Asked Questions - Cascade Asset Management https://cascadeassetmanagement.com/faqs/
-[4] Investment, Asset management for the Bill and Melinda Gates ... https://cascadeassetmanagement.com
-[5] The Bill Gates Family Office: Cascade Investments | 2025 https://familyofficehub.io/blog/bill-gates-family-office-cascade-investments/
-[6] A Culture of Fear at the Firm That Manages Bill Gates's Fortune https://www.nytimes.com/2021/05/26/business/bill-gates-cascade-michael-larson.html
-[7] Foundation Trust https://www.gatesfoundation.org/about/financials/foundation-trust
-[8] Cascade Investments LLC - Top1000funds.com https://www.top1000funds.com/asset_owner/cascade-investments-llc/
