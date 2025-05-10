@@ -415,3 +415,129 @@ Atau:
 
 Silakan pilih, dan saya akan bantu Anda **eksekusi sebagai agen Anda**.  
 Kita mulai sekarang? 💪
+
+Berikut adalah **daftar sumber daya alam terbatas (tidak dapat diperbarui)** yang terbentuk melalui **proses alam dalam waktu sangat lama**, dengan fokus pada **wilayah Kalimantan Selatan dan Banjarmasin**, berdasarkan **hukum alam** dan **ketersediaan geologis**:
+
+---
+
+## 🌍 Sumber Daya Alam Tidak Dapat Diperbarui di Kalimantan Selatan & Banjarmasin
+
+### 1. **Batu Bara**
+- **Deskripsi**: Batu bara adalah bahan galian fosil yang terbentuk dari sisa tumbuhan purba yang tertimbun selama jutaan tahun di bawah lapisan tanah dan batuan.
+- **Kondisi di Kalsel**: Kalimantan Selatan merupakan salah satu sentra penghasil batu bara di Indonesia, terutama di daerah Tanah Laut, Hulu Sungai Tengah, dan sekitarnya.
+- **Pemanfaatan**: Sebagai bahan bakar pembangkit listrik, industri semen, dan ekspor.
+- **Keterbatasan**: Cadangan batu bara terbatas dan memerlukan waktu jutaan tahun untuk terbentuk kembali.
+
+> <cite ids="1,3,6"/>
+
+---
+
+### 2. **Minyak Bumi**
+- **Deskripsi**: Minyak bumi terbentuk dari sisa organisme laut purba yang tertimbun di bawah lapisan sedimen selama jutaan tahun.
+- **Kondisi di Kalsel**: Wilayah Banjarmasin dan sekitarnya memiliki potensi minyak bumi, meski tidak sebesar wilayah Sumatera dan Kalimantan Timur.
+- **Pemanfaatan**: Bahan baku bensin, solar, pelumas, dan bahan kimia industri.
+- **Keterbatasan**: Proses pembentukan sangat lama dan cadangan terbatas.
+
+> <cite ids="3,4,7"/>
+
+---
+
+### 3. **Gas Alam**
+- **Deskripsi**: Gas alam sering ditemukan bersama minyak bumi dan batu bara, terbentuk dari bahan organik yang mengalami tekanan dan panas tinggi selama jutaan tahun.
+- **Kondisi di Kalsel**: Potensi gas alam di Kalimantan Selatan belum dieksploitasi secara maksimal.
+- **Pemanfaatan**: Bahan bakar rumah tangga, pembangkit listrik, dan industri.
+- **Keterbatasan**: Sumber daya terbatas dan tidak dapat diperbarui dalam waktu singkat.
+
+> <cite ids="3,4"/>
+
+---
+
+### 4. **Emas**
+- **Deskripsi**: Emas adalah logam mulia yang terbentuk dari proses geologis dalam kerak bumi selama jutaan tahun.
+- **Kondisi di Kalsel**: Wilayah Hulu Sungai dan sekitar Banjarmasin memiliki potensi emas, terutama dari endapan aluvial di sepanjang sungai.
+- **Pemanfaatan**: Perhiasan, investasi, dan cadangan devisa negara.
+- **Keterbatasan**: Cadangan terbatas dan proses penambangan berisiko terhadap lingkungan.
+
+> <cite ids="1,3,4"/>
+
+---
+
+### 5. **Bijih Besi**
+- **Deskripsi**: Bijih besi adalah sumber daya alam yang menjadi bahan baku pembuatan baja dan besi.
+- **Kondisi di Kalsel**: Terdapat di daerah pegunungan Meratus dan sekitarnya.
+- **Pemanfaatan**: Industri baja, konstruksi, dan manufaktur.
+- **Keterbatasan**: Proses pembentukan sangat lambat dan tidak dapat diperbarui secara alami dalam waktu singkat.
+
+> <cite ids="1,3"/>
+
+---
+
+### 6. **Bijih Timah**
+- **Deskripsi**: Timah adalah logam berat yang digunakan dalam industri elektronik dan pelapisan logam.
+- **Kondisi di Kalsel**: Potensi timah di Kalimantan Selatan relatif kecil dibandingkan Bangka Belitung, tetapi tetap ada di daerah aluvial sungai.
+- **Pemanfaatan**: Industri elektronik, pelapisan logam, dan baterai.
+- **Keterbatasan**: Cadangan terbatas dan proses penambangan berisiko lingkungan.
+
+> <cite ids="1,3"/>
+
+---
+
+### 7. **Bauksit (Bijih Aluminium)**
+- **Deskripsi**: Bauksit adalah sumber utama aluminium yang terbentuk dari pelapukan batuan aluminosilikat.
+- **Kondisi di Kalsel**: Terdapat di daerah pegunungan dan dataran tinggi.
+- **Pemanfaatan**: Industri logam ringan, kemasan, dan konstruksi.
+- **Keterbatasan**: Proses pembentukan sangat lama dan memerlukan kondisi geologis khusus.
+
+> <cite ids="1,3"/>
+
+---
+
+### 8. **Intan**
+- **Deskripsi**: Intan adalah bentuk alotrop karbon yang terbentuk di bawah tekanan dan suhu tinggi dalam kerak bumi.
+- **Kondisi di Kalsel**: Kalimantan Selatan dikenal sebagai penghasil intan aluvial, terutama di Martapura (dekat Banjarmasin).
+- **Pemanfaatan**: Perhiasan, industri pemotongan, dan investasi.
+- **Keterbatasan**: Cadangan terbatas dan proses pembentukan memakan waktu jutaan tahun.
+
+> <cite ids="1,3,4"/>
+
+---
+
+### 9. **Marmer dan Batu Kapur**
+- **Deskripsi**: Batuan metamorf dan sedimen yang digunakan dalam industri konstruksi dan dekorasi.
+- **Kondisi di Kalsel**: Terdapat di daerah pegunungan Meratus dan sekitar Banjarmasin.
+- **Pemanfaatan**: Bahan bangunan, dekorasi, dan bahan baku semen.
+- **Keterbatasan**: Proses pembentukan geologis yang sangat lambat.
+
+> <cite ids="1,3"/>
+
+---
+
+## 📌 Sumber Hukum Alam
+Sumber daya alam tidak dapat diperbarui ini terbentuk melalui **proses geologis dan biologis yang sangat panjang**, sehingga **tidak dapat digantikan dalam waktu singkat**. Hukum alam menyatakan bahwa:
+- **Sumber daya alam terbatas** karena proses pembentukan yang memakan waktu jutaan tahun.
+- **Pemanfaatan berlebihan** dapat menyebabkan **kelangkaan dan kerusakan lingkungan**.
+- **Kebijakan pengelolaan sumber daya alam** harus berbasis keberlanjutan dan perlindungan lingkungan.
+
+> <cite ids="6,8"/>
+
+---
+
+## 📚 Referensi
+1. [Potensi Daerah - Kalimantan Selatan](https://kalselprov.go.id/laman/potensi%20daerah)  
+2. [Pengelolaan Sumber Daya Alam di Banjarmasin](https://dprdbanjarmasin.org/2025/02/pengelolaan-sumber-daya-alam-di-banjarmasin/)  
+3. [Contoh Sumber Daya Alam Tidak Dapat Diperbarui - Gramedia](https://www.gramedia.com/literasi/contoh-sumber-daya-alam-yang-tidak-dapat-diperbarui/)  
+4. [10 Contoh Sumber Daya Alam yang Tidak Dapat Diperbarui - Tempo](https://www.tempo.co/lingkungan/10-contoh-sumber-daya-alam-yang-tidak-dapat-diperbaharui-dan-manfaatnya-1166368)  
+5. [PDF: Hukum Sumber Daya Alam - Universitas Merdeka Madiun](https://unmermadiun.ac.id/repository_jurnal_penelitian/Sigit%20Sapto%20Nugroho/URL%20Buku%20Ajar/BUKU%20HUKUM%20SDA.pdf)  
+6. [PDF: KELOMPOK KERJA BIDANG HUKUM DAN SUMBERDAYA ALAM - BPHN](https://bphn.go.id/data/documents/32%20bidang%20SDA.pdf)
+
+---
+
+## 🧠 Kesimpulan
+Wilayah **Kalimantan Selatan dan Banjarmasin** kaya akan **sumber daya alam tidak dapat diperbarui** seperti **batu bara, emas, intan, minyak bumi, dan bijih logam**. Namun, pemanfaatannya harus dilakukan secara **bijaksana dan berkelanjutan**, karena proses pembentukannya memerlukan **waktu jutaan tahun** dan **jumlahnya terbatas**.
+
+Jika Anda ingin, saya bisa bantu:
+- Membuat **laporan potensi sumber daya alam Kalsel**
+- Menyusun **strategi pengelolaan sumber daya alam berkelanjutan**
+- Membuat **infografis atau presentasi visual**
+
+Silakan beri instruksi, dan saya akan bantu sebagai **agentic partner** Anda. 💡🚀
