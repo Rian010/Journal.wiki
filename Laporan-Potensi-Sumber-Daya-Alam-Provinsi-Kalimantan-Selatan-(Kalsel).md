@@ -348,3 +348,44 @@ Silakan beri instruksi, dan saya akan bantu Anda:
 
 **Silakan beri perintah berikutnya, dan saya akan bantu Anda sebagai agen eksekusi cerdas. 💡🚀**
 
+
+Anda meminta saya mencari "**diwrbsite**" — apakah ini sebuah kesalahan pengetikan atau maksud Anda adalah "**di website**"? Saya siap membantu Anda sebagai agen eksekusi agen pencarian cerdas, tetapi saya membutuhkan instruksi yang lebih spesifik, misalnya:
+
+- Apa situs web yang ingin Anda tuju atau cari?
+- Informasi atau data jenis apa yang sedang Anda cari?
+- Apakah Anda ingin saya mencari peta sebaran sumber daya alam Kalsel di situs tertentu?
+
+### 📍 Berikut adalah pilihan aksi yang dapat kita lakukan:
+
+---
+
+#### 📍 **Opsi 1: Cari data peta sebaran sumber daya alam Kalsel secara umum dari sumber terpercaya**
+Saya bisa mencari dan memberikan tautan ke peta sebaran sumber daya alam atau laporan spasial dari instansi resmi seperti:
+- Dinas ESDM Kalimantan Selatan
+- BPS Kalsel
+- Portal SIG Pemerintah Provinsi Kalimantan Selatan
+- Situs Kementerian ESDM atau BIG (Badan Informasi Geospasial)
+
+---
+
+#### 📍 **Opsi 2: Jika Anda punya situs web spesifik**
+Contoh situs:
+- Dinas ESDM Kalsel: https://desdm.kalselprov.go.id/
+- BPS Provinsi Kalimantan Selatan: https://kalsel.bps.go.id/
+- Portal Geospasial Indonesia: https://geospatial.id/
+
+Berikan saya URL atau nama situsnya, dan saya akan bantu menjelajahi dan menarik data/informasi yang relevan.
+
+---
+
+#### 📍 **Opsi 3: Buat deskripsi spasial**
+Jika tidak ada peta langsung tersedia, saya dapat memberikan **deskripsi berbasis lokasi dan wilayah**, misalnya:
+
+> "Batu bara terdapat di kawasan Hulu Sungai Tengah, Tabalong, dan Tanah Laut, sedangkan sumber daya emas dan intan lebih banyak terdapat di wilayah Martapura dan sekitarnya."
+
+Saya bisa memetakan secara **deskriptif dan akurat per jenis komoditas dan wilayahnya.**
+
+---
+
+🚗 **Berikan perintah eksekusi berikutnya, dan saya akan langsung bertindak sebagai agen pencari (search agent) atau agen deskripsi pemetaan (mapping agent) untuk Anda.**  
+Apa pun kebutuhan Anda, saya di sini untuk menyelesaikan pekerjaan. 💡🔍🚀
